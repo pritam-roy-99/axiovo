@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T04:14:47.601373+00:00",
+  "generated_at": "2026-11-29T19:10:35.159189+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -55968,6 +55968,29 @@
       "doi": ""
     },
     {
+      "id": "2611.32729",
+      "version": 1,
+      "title": "A Gauge Pathway to an Ultralight Axion through a Hidden Portal",
+      "abstract": "We study a gauge realization of an ultralight axion with a hidden $SU(2)$ interaction, an Abelian vector portal, a charged Higgs and a Stückelberg field. The vector absorbs one scalar combination and leaves a physical phase. Its normalization is fixed by the Higgs and Stückelberg scales, while hidden confinement generates its mass. Keeping this phase ultralight requires an additional symmetry: the displayed gauge charges alone allow large phase-dependent scalar interactions. We quantify the suppression required of these interactions. Pure-$SU(2)$ lattice results relate the susceptibility to physical confinement scales; one- and two-loop running illustrate the dependence on the chosen high-energy coupling. We derive the coherent radiation-era density and exhibit an initial angle giving the reference dark-matter abundance for $F_χ\\simeq10^{17}\\,\\GeV$ and zero-temperature mass $m_{χ,0}=3\\times10^{-20}\\,\\eV$. We follow the confined population through number-changing and number-conserving limits and bound its energy contribution. An illustrative inflaton background satisfies the stated vacuum and isocurvature tests, conditional on control of a large portal correction to its potential. Its cold hidden history requires a hidden-to-visible reheating fraction near $5\\times10^{-12}$, whose microscopic origin remains an input. A second, gauge-anomaly-free model gives the same physical phase scale using two charged Higgs singlets. These constructions specify conditional cosmological examples and the additional protection and reheating mechanisms needed to complete them.",
+      "authors": [
+        "Claudio Corianø`"
+      ],
+      "categories": [
+        "hep-ph",
+        "gr-qc"
+      ],
+      "primary_category": "hep-ph",
+      "published": "2026-11-24T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-11-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.32729",
+      "topics": [
+        "astrophysics"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
       "id": "2611.32670",
       "version": 1,
       "title": "Off-axis performance characterization of hard X-ray optics for the FOXSI-4 and FOXSI-5 sounding rocket missions",
@@ -88676,29 +88699,6 @@
       "published_date_precision": "day",
       "updated": "2026-11-25T00:00:00Z",
       "link": "https://arxiv.org/abs/2610.09566",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2610.09406",
-      "version": 1,
-      "title": "Plunge bounds for Fourier concentration operators: geometry, smoothing, and wave packets",
-      "abstract": "We prove a single-logarithm bound for the eigenvalues in the plunge region of Fourier concentration operators, removing the extra logarithmic factor in the Kulikov--Dam Larsen bound for two general admissible sets throughout each fixed exponential window. For bounded spatial and frequency sets $A,B\\subset\\mathbb{R}^d$ of positive measure with finite upper codimension-one Minkowski boundary content, the number $Λ_\\varepsilon(cA,B)$ of eigenvalues in $(\\varepsilon,1-\\varepsilon)$ satisfies $Λ_\\varepsilon(cA,B)\\le C(d,A,B,β)c^{d-1}D(1+\\log_+(c/D))$, where $D=\\log(1/(\\varepsilon(1-\\varepsilon)))$, for every fixed $β>0$, $c\\ge2$, $0<\\varepsilon<1/2$, and $D\\leβc$, with $\\log_+t=\\max(0,\\log t)$. The argument uses positive band-limited smoothing and requires no symmetry, convexity, or connectedness. In dimension two, the corresponding exponential-window estimate has a constant uniform in the window parameter. We also determine the optimal coordinate-Lipschitz constant $d-1$ for recursive decompositions of balls and standard simplices in every dimension, and obtain box-frequency estimates with explicit geometric constants. For $C^1$ convex bodies in three dimensions, the optimal infimum of recursive coordinate slopes is $2$. Uniform real-order Bessel estimates give independent disk and ball bounds at every spectral threshold, including an explicit deep-tail term. For smooth strictly convex planar frequency bodies with positive curvature, we prove correlation estimates for aligned Gaussian packets at arbitrary relative scales and quantitative lower bounds on the cost of estimating spatial blocks separately. Together these results connect the global spectral bound with sharp geometric constructions and the cancellation retained by grouping boundary interactions.",
-      "authors": [
-        "Ahmadreza Azimifard"
-      ],
-      "categories": [
-        "math.FA",
-        "math-ph",
-        "math.MP",
-        "math.SP"
-      ],
-      "primary_category": "math.FA",
-      "published": "2026-11-24T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-11-25T00:00:00Z",
-      "link": "https://arxiv.org/abs/2610.09406",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
