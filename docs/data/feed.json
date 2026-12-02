@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:47:37.587334+00:00",
+  "generated_at": "2026-12-02T16:44:46.782942+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -4342,215 +4342,6 @@
       "doi": ""
     },
     {
-      "id": "2611.41723",
-      "version": 1,
-      "title": "The second half of harness design: from agents to Bots",
-      "abstract": "The second half of harness design is moving AI from agents organized around tasks to Bots that keep taking part in work across tasks. Bots are able to actively accumulate and correct past experience, adjust goals within their authorization, and build long-term collaborative relationships with people and other Bots. Unlike agents, which people drive through conversation with a task in hand, Bots can be driven by a stream of pushed messages that carry no purpose of their own, and judge for themselves whether to act and what to do. AI may thus go beyond carrying out set research plans to shape how scientific questions form, how collaboration is organized, and how research resources are allocated. In this Perspective we propose four operational conditions for identifying Bots, with consciousness as a fifth condition for a mature Bot, and discuss their potential effects on research demand, collaborative networks, and research infrastructure, together with the questions of responsibility, risk, and evaluation that follow. We further offer three predictions that can be tested by 2029, explore how persistent AI individuals may take part in the research community, and suggest one possible path toward the formation of an AI society.",
-      "authors": [
-        "Zehua Zeng",
-        "Mengchen Wang",
-        "Yuesong Chérie Ding",
-        "Yingcheng Wu"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-11-30T17:42:48Z",
-      "updated": "2026-11-30T17:42:48Z",
-      "link": "https://arxiv.org/abs/2611.41723",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2611.41722",
-      "version": 1,
-      "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
-      "abstract": "Streaming 3D reconstruction has become a critical component for real-time applications. While recent advances have adapted large-scale offline feedforward models into streaming architectures via causal attention and KV-caching, we found they suffer from fundamental instability: the irreversible bias in early frames. This limitation stems from two coupled factors: (1) the existing KV-cache-based causal architecture strictly prohibits access to future information, resulting in information-poor early caches; and (2) current methods typically anchor the pose constraints to the initial frame, amplifying the early bias throughout the sequence. To address these challenges, we propose Stable3R, a holistic framework that establishes stable geometric references by refining historical caches and anchoring poses to prefixes rather than a single initial frame. Specifically, we first introduce a lookahead-augmented attention mechanism, integrating future observations into past caches. Second, we build on a frame-equivariant architecture and adapt relative-pose supervision to causal prefixes, alleviating the reliance on the biased initial frame. Extensive experiments across multiple benchmarks show that our method consistently boosts reconstruction quality within a strictly causal inference schedule.",
-      "authors": [
-        "Jincheng Xiong",
-        "Jiarong Han",
-        "Hang Zhang",
-        "Mu Xu",
-        "Ming Qian"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-11-30T17:42:46Z",
-      "updated": "2026-11-30T17:42:46Z",
-      "link": "https://arxiv.org/abs/2611.41722",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2611.41721",
-      "version": 1,
-      "title": "Checkerboard No More: Camera Self-Calibration from Robot Kinematics",
-      "abstract": "Robot-to-camera calibration is a prerequisite for relating what a robot sees to how it acts in 3D, yet it still largely relies on a manual checkerboard procedure that cannot be applied to recorded data. We present Hand-Eye Calibration from Kinematics (HECK), a calibration method that requires only depth images, joint configurations, and the robot model. HECK renders the robot model under candidate transforms and compares the result with the observed depth using networks trained entirely in simulation. Because the transform stays fixed while the shape of the robot changes with every configuration, HECK verifies the candidates across the configurations that the robot visits, and a policy trained with reinforcement learning selects informative configurations when the robot is free to move. Without any real training data, HECK attains a median error below 2 cm on three real-world settings with different depth sensors and raises the AUC by 8 to 29 points over the strongest RGB-based estimator of each setting. On a real robot, under the same observation budget, it brings 76% of 25 camera placements below 2 cm of error, compared with 40% for a checkerboard routine.",
-      "authors": [
-        "Yingjia Zhang",
-        "Meryl Zhang",
-        "Yunhao Cao",
-        "Yu Xiang",
-        "Kuan Fang"
-      ],
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-11-30T17:42:36Z",
-      "updated": "2026-11-30T17:42:36Z",
-      "link": "https://arxiv.org/abs/2611.41721",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2611.41719",
-      "version": 1,
-      "title": "Timed photon count can show deviation from classicality in coherent state photon counting",
-      "abstract": "Photon counting cannot certify any departure of coherent light from classicality: the counting record of coherent states, however time-resolved, is reproduced by a classical stochastic field. We first prove a sharper, state-independent obstruction: any observables jointly measurable with the photon numbers of two modes necessarily commute with one another, so the complete counting-compatible data of any input state admits a noncontextual hidden-variable model. We then attach to each of two photodetectors a quantum clock in the sense of Stoica, a system whose Hamiltonian generates translations and carries a self-adjoint time operator $\\hatτ_k$. We show that $\\hatτ_k$ is canonically conjugate, in Weyl form, to the station energy $E_k=H_{C,k}+ωN_k$ -- the clock dilates the Pauli-forbidden conjugate of the counting energy -- and each detected quantum is time-stamped by depositing its energy in the clock, so detection conserves $E_k$. The two pairs $(\\hatτ_k,E_k)$ replace the two canonical pairs of the continuous-variable state-independent contextuality construction of Plastino and Cabello. The resulting Peres-Mermin square consists of nine $\\pm1$ observables that commute with both photon counts and are conserved by the counting dynamics, yet attain $χ=6>4$ identically, for every input state and arbitrary, even thermal, clock states, while the counting marginals remain exactly Poissonian and undisturbed. The timed photon-count record of coherent light thus deviates maximally from noncontextual classicality, while the untimed record never can. Ideal clocks are not required: a cyclic $M$-level register, minimally one qubit per detector, realizes the square exactly; hard-wall registers converge exponentially; and one station already suffices algebraically. All operator identities are verified numerically.",
-      "authors": [
-        "Tahmeed Hossain"
-      ],
-      "categories": [
-        "quant-ph"
-      ],
-      "primary_category": "quant-ph",
-      "published": "2026-11-30T17:42:25Z",
-      "updated": "2026-11-30T17:42:25Z",
-      "link": "https://arxiv.org/abs/2611.41719",
-      "topics": [
-        "optics-optomechanics",
-        "contextuality",
-        "continuous-variables",
-        "foundations"
-      ],
-      "doi": ""
-    },
-    {
-      "id": "2611.41720",
-      "version": 1,
-      "title": "Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for Reasoning Models",
-      "abstract": "Prefix caching rarely hits when prompts share text chunks in varying orders. Position-independent caching (PIC) instead prefills each chunk separately offline, reuses these compiled KV caches at any position, and recomputes a small share of tokens online to restore cross-chunk attention. PIC cuts first-token latency on short answers, but with long reasoning chains, that latency no longer reflects the time saved. We therefore revisit eight PIC methods in a unified reimplementation on four reasoning models and three QA benchmarks. At 20% recompute or less, the published methods lose accuracy against full prefill and generate more tokens in most of the 12 model-benchmark cells. In serving, two of them can even finish requests later than full prefill. To trace how a PIC cache damages reasoning, we replay full prefill's output over the cache. The damage begins with standalone compilation, whose displacement is largely shared across prompts. Compiling behind one fixed text therefore offsets much of it offline, leaving the rest to online recomputation. Since the recomputed tokens reveal their chunk's shift, propagating their mean change reduces the damage further. We assemble these three steps into a training-free recipe that outscores each published method at the same 20% recompute in 10-12 of the 12 cells and generates fewer tokens in 9-11. In serving on an H20 GPU, the recipe reaches 1.6-2.5x full prefill's peak completion rate over the loads tested.",
-      "authors": [
-        "Shuxiao Xie",
-        "Shuyang Xie",
-        "Dezhi Ran",
-        "Wei Yang",
-        "Tao Xie"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-11-30T17:42:25Z",
-      "updated": "2026-11-30T17:42:25Z",
-      "link": "https://arxiv.org/abs/2611.41720",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2611.41718",
-      "version": 1,
-      "title": "Stability-by-Construction Approximate Dynamic Programming via Finite-Step Control Lyapunov Functions",
-      "abstract": "We consider the constrained optimal control of deterministic discrete-time nonlinear systems for which a finite-step control Lyapunov function is available. At each control update, a sequence of $M$ inputs is chosen and applied in full. Admissibility requires a decrease of the Lyapunov function after $M$ steps and bounds on the intermediate states. For known dynamics, these conditions guarantee asymptotic stability for every admissible choice of the input sequence. We minimize a discounted infinite-horizon cost over the resulting feedback laws and bound the loss of performance in terms of the value-function approximation error and the error in the numerical minimization. When only an approximate model is available, we give sufficient conditions for the true trajectory to satisfy the state constraints and for the origin to be practically asymptotically stable. We show how to preserve these guarantees when updating the model from measurements with bounded errors. Numerical examples include large-angle pendulum swing-up and planar trajectory tracking in the presence of obstacles.",
-      "authors": [
-        "Navid Noroozi"
-      ],
-      "categories": [
-        "math.OC"
-      ],
-      "primary_category": "math.OC",
-      "published": "2026-11-30T17:42:07Z",
-      "updated": "2026-11-30T17:42:07Z",
-      "link": "https://arxiv.org/abs/2611.41718",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2611.41717",
-      "version": 1,
-      "title": "Thin Accretion Disk around a Schwarzschild Black Hole immersed in a dark matter halo",
-      "abstract": "In realistic astrophysical environments, black holes are generally not isolated but may be immersed in dark matter halos. Therefore, investigating the effects of dark matter on black hole spacetimes and their surrounding accretion disks is important. We adopted the Einstein cluster model proposed by Cardoso et al and incorporated the Jaffe profile to describe the effects of dark matter on the spacetime geometry of a static and spherically symmetric black hole. We examined the radial epicyclic and Keplerian orbital frequencies and calculated the energy flux, temperature, and emission spectrum of the thin accretion disk using the Novikov Thorne model. Increasing the halo mass reduces both frequencies, whereas increasing the halo scale radius brings them closer to their Schwarzschild values. Finally, we found that the influence of the dark matter halo on the accretion disk is negligible for the adopted astrophysically relevant parameter scales. However, decreasing the halo scale radius or increasing its mass leads to more pronounced modifications of the accretion disk properties.",
-      "authors": [
-        "Dengyu Zhao",
-        "Hamza Rehman",
-        "Tao Zhu"
-      ],
-      "categories": [
-        "gr-qc"
-      ],
-      "primary_category": "gr-qc",
-      "published": "2026-11-30T17:41:54Z",
-      "updated": "2026-11-30T17:41:54Z",
-      "link": "https://arxiv.org/abs/2611.41717",
-      "topics": [
-        "astrophysics"
-      ],
-      "doi": ""
-    },
-    {
-      "id": "2611.41716",
-      "version": 1,
-      "title": "Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application",
-      "abstract": "As error-corrected quantum computers develop beyond early demonstrations, they are expected to evolve through a series of breakthrough systems at different scales. In this paper, we study error-corrected quantum computing at the MegaQuOp scale, defined informally as the regime where a QEC code can support on the order of a million quantum operations. We develop a quantum simulation to probe magnetic excitations of strongly correlated two-dimensional materials using Trotterised dynamics, taking the transition between Lieb and kagome lattice Hubbard models as a case study, and defining an example of a useful condensed matter simulation for early error-corrected quantum computers. Considering superconducting qubits and the planar surface code, we perform resource estimation by full compilation to lattice-surgery-based computation. We study the range of applicability of the partially fault-tolerant STAR architecture, using logical state tomography with improved non-Clifford simulation techniques. We then perform end-to-end resource estimation using the quasi-probability Clifford+T methodology [arXiv:2605.31544] and magic state cultivation. It is estimated that useful magnetic spectral properties of non-trivial Hubbard models can be obtained by circuits with an expected 4.5 million quantum operations of space-time volume $d \\times d \\times d$ each, roughly corresponding to the MegaQuOp regime. For a superconducting noise model with $p=10^{-3}$, we estimate this can be achieved with $d=15$ and 77,000 physical qubits and an expected 0.55 seconds per shot, or 15.3 hours per 100,000 shots. This is reduced to $d=11$ and 43,000 physical qubits under more optimistic noise model and Trotter error assumptions. This case study defines a benchmark for assessing emerging QEC architectures in the early fault-tolerant era.",
-      "authors": [
-        "Christopher Erickson",
-        "Annie Ray",
-        "Aleksei V. Ivanov",
-        "Jonathan Kunjummen",
-        "Andreas Juul Bay-Smidt",
-        "Joonas Majaniemi",
-        "Marius Bothe",
-        "Christoph Sünderhauf",
-        "Marco Radaelli",
-        "Modesto Orozco-Ruiz",
-        "Róbert Izsák",
-        "Erik G. C. P. van Loon",
-        "Ophelia Crawford",
-        "Earl T. Campbell",
-        "Nick S. Blunt"
-      ],
-      "categories": [
-        "quant-ph",
-        "physics.chem-ph"
-      ],
-      "primary_category": "quant-ph",
-      "published": "2026-11-30T17:41:38Z",
-      "updated": "2026-11-30T17:41:38Z",
-      "link": "https://arxiv.org/abs/2611.41716",
-      "topics": [
-        "cond-mat",
-        "quantum-computing",
-        "error-correction",
-        "hardware",
-        "many-body"
-      ],
-      "doi": ""
-    },
-    {
-      "id": "2611.41715",
-      "version": 1,
-      "title": "Bounds for Sidon-Ramsey and van der Waerden numbers",
-      "abstract": "A set of integers is a Sidon set if all its sums $a+b$ with $a\\leq b$ are distinct. The Sidon-Ramsey number $\\mathrm{SR}(k)$ is the least $n$ such that $\\{1,\\ldots,n\\}$ cannot be partitioned into $k$ Sidon sets. It is roughly $k^2$, but its exact value is known only for $k\\leq7$. We improve the known bounds for $8\\leq k\\leq20$. For example, $82\\leq\\mathrm{SR}(8)$, improving $81$, and $103\\leq\\mathrm{SR}(9)\\leq109$, improving $97$ and $111$. The upper bounds, for $9\\leq k\\leq12$, rest on a counting observation: a partition of $\\{1,\\ldots,n\\}$ into $k$ Sidon sets must contain several classes of the largest possible size, and there are very few such sets. For eleven and twelve colors not enough of them are pairwise disjoint; for nine and ten colors, integer weights on the points show that the rest of the partition cannot be completed. The lower bounds are explicit partitions, found by an exact search (eight and nine colors), by a local search that extends known partitions and removes conflicts, or from cyclic constructions. A partition of $\\mathbb Z_v$ into Sidon sets gives one of $\\{1,\\ldots,v\\}$, and we observe that under a simple condition it can be read slightly past one period. This gives $\\mathrm{SR}(q+1)\\geq q^2+q+2+m$ for every prime power $q$ and $m(m-1)\\leq2q$, and $\\mathrm{SR}(p)\\geq p^2-p+1+m$ for every prime $p$ and $m(m-1)<2(p-1)$, about $\\sqrt{2k}$ more than the classical constructions. We also improve the lower bounds for the van der Waerden number $W(r,3)$, the least $n$ such that $\\{1,\\ldots,n\\}$ cannot be partitioned into $r$ sets without $3$-term arithmetic progressions, for $13\\leq r\\leq17$, partly through a product construction. Every result comes with a certificate that a short program checks.",
-      "authors": [
-        "Edgardo Roldán-Pensado",
-        "Miguel Raggi",
-        "Tania Garibay"
-      ],
-      "categories": [
-        "math.CO"
-      ],
-      "primary_category": "math.CO",
-      "published": "2026-11-30T17:41:36Z",
-      "updated": "2026-11-30T17:41:36Z",
-      "link": "https://arxiv.org/abs/2611.41715",
-      "topics": [],
-      "doi": ""
-    },
-    {
       "id": "2611.41669",
       "version": 1,
       "title": "On the Limits and Value of Targeting Rate-Optimal Sample Allocations in Fixed-Budget Ranking and Selection",
@@ -4680,6 +4471,233 @@
       "link": "https://arxiv.org/abs/2611.41577",
       "topics": [],
       "doi": ""
+    },
+    {
+      "id": "2611.41723",
+      "version": 1,
+      "title": "The second half of harness design: from agents to Bots",
+      "abstract": "The second half of harness design is moving AI from agents organized around tasks to Bots that keep taking part in work across tasks. Bots are able to actively accumulate and correct past experience, adjust goals within their authorization, and build long-term collaborative relationships with people and other Bots. Unlike agents, which people drive through conversation with a task in hand, Bots can be driven by a stream of pushed messages that carry no purpose of their own, and judge for themselves whether to act and what to do. AI may thus go beyond carrying out set research plans to shape how scientific questions form, how collaboration is organized, and how research resources are allocated. In this Perspective we propose four operational conditions for identifying Bots, with consciousness as a fifth condition for a mature Bot, and discuss their potential effects on research demand, collaborative networks, and research infrastructure, together with the questions of responsibility, risk, and evaluation that follow. We further offer three predictions that can be tested by 2029, explore how persistent AI individuals may take part in the research community, and suggest one possible path toward the formation of an AI society.",
+      "authors": [
+        "Zehua Zeng",
+        "Mengchen Wang",
+        "Yuesong Chérie Ding",
+        "Yingcheng Wu"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.41723",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.41722",
+      "version": 1,
+      "title": "Stable3R: Streaming 3D Reconstruction with Stable Geometric References",
+      "abstract": "Streaming 3D reconstruction has become a critical component for real-time applications. While recent advances have adapted large-scale offline feedforward models into streaming architectures via causal attention and KV-caching, we found they suffer from fundamental instability: the irreversible bias in early frames. This limitation stems from two coupled factors: (1) the existing KV-cache-based causal architecture strictly prohibits access to future information, resulting in information-poor early caches; and (2) current methods typically anchor the pose constraints to the initial frame, amplifying the early bias throughout the sequence. To address these challenges, we propose Stable3R, a holistic framework that establishes stable geometric references by refining historical caches and anchoring poses to prefixes rather than a single initial frame. Specifically, we first introduce a lookahead-augmented attention mechanism, integrating future observations into past caches. Second, we build on a frame-equivariant architecture and adapt relative-pose supervision to causal prefixes, alleviating the reliance on the biased initial frame. Extensive experiments across multiple benchmarks show that our method consistently boosts reconstruction quality within a strictly causal inference schedule.",
+      "authors": [
+        "Jincheng Xiong",
+        "Jiarong Han",
+        "Hang Zhang",
+        "Mu Xu",
+        "Ming Qian"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.41722",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.41721",
+      "version": 1,
+      "title": "Checkerboard No More: Camera Self-Calibration from Robot Kinematics",
+      "abstract": "Robot-to-camera calibration is a prerequisite for relating what a robot sees to how it acts in 3D, yet it still largely relies on a manual checkerboard procedure that cannot be applied to recorded data. We present Hand-Eye Calibration from Kinematics (HECK), a calibration method that requires only depth images, joint configurations, and the robot model. HECK renders the robot model under candidate transforms and compares the result with the observed depth using networks trained entirely in simulation. Because the transform stays fixed while the shape of the robot changes with every configuration, HECK verifies the candidates across the configurations that the robot visits, and a policy trained with reinforcement learning selects informative configurations when the robot is free to move. Without any real training data, HECK attains a median error below 2 cm on three real-world settings with different depth sensors and raises the AUC by 8 to 29 points over the strongest RGB-based estimator of each setting. On a real robot, under the same observation budget, it brings 76% of 25 camera placements below 2 cm of error, compared with 40% for a checkerboard routine.",
+      "authors": [
+        "Yingjia Zhang",
+        "Meryl Zhang",
+        "Yunhao Cao",
+        "Yu Xiang",
+        "Kuan Fang"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.41721",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.41719",
+      "version": 1,
+      "title": "Timed photon count can show deviation from classicality in coherent state photon counting",
+      "abstract": "Photon counting cannot certify any departure of coherent light from classicality: the counting record of coherent states, however time-resolved, is reproduced by a classical stochastic field. We first prove a sharper, state-independent obstruction: any observables jointly measurable with the photon numbers of two modes necessarily commute with one another, so the complete counting-compatible data of any input state admits a noncontextual hidden-variable model. We then attach to each of two photodetectors a quantum clock in the sense of Stoica, a system whose Hamiltonian generates translations and carries a self-adjoint time operator $\\hatτ_k$. We show that $\\hatτ_k$ is canonically conjugate, in Weyl form, to the station energy $E_k=H_{C,k}+ωN_k$ -- the clock dilates the Pauli-forbidden conjugate of the counting energy -- and each detected quantum is time-stamped by depositing its energy in the clock, so detection conserves $E_k$. The two pairs $(\\hatτ_k,E_k)$ replace the two canonical pairs of the continuous-variable state-independent contextuality construction of Plastino and Cabello. The resulting Peres-Mermin square consists of nine $\\pm1$ observables that commute with both photon counts and are conserved by the counting dynamics, yet attain $χ=6>4$ identically, for every input state and arbitrary, even thermal, clock states, while the counting marginals remain exactly Poissonian and undisturbed. The timed photon-count record of coherent light thus deviates maximally from noncontextual classicality, while the untimed record never can. Ideal clocks are not required: a cyclic $M$-level register, minimally one qubit per detector, realizes the square exactly; hard-wall registers converge exponentially; and one station already suffices algebraically. All operator identities are verified numerically.",
+      "authors": [
+        "Tahmeed Hossain"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "primary_category": "quant-ph",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.41719",
+      "topics": [
+        "optics-optomechanics",
+        "contextuality",
+        "continuous-variables",
+        "foundations"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.41720",
+      "version": 1,
+      "title": "Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for Reasoning Models",
+      "abstract": "Prefix caching rarely hits when prompts share text chunks in varying orders. Position-independent caching (PIC) instead prefills each chunk separately offline, reuses these compiled KV caches at any position, and recomputes a small share of tokens online to restore cross-chunk attention. PIC cuts first-token latency on short answers, but with long reasoning chains, that latency no longer reflects the time saved. We therefore revisit eight PIC methods in a unified reimplementation on four reasoning models and three QA benchmarks. At 20% recompute or less, the published methods lose accuracy against full prefill and generate more tokens in most of the 12 model-benchmark cells. In serving, two of them can even finish requests later than full prefill. To trace how a PIC cache damages reasoning, we replay full prefill's output over the cache. The damage begins with standalone compilation, whose displacement is largely shared across prompts. Compiling behind one fixed text therefore offsets much of it offline, leaving the rest to online recomputation. Since the recomputed tokens reveal their chunk's shift, propagating their mean change reduces the damage further. We assemble these three steps into a training-free recipe that outscores each published method at the same 20% recompute in 10-12 of the 12 cells and generates fewer tokens in 9-11. In serving on an H20 GPU, the recipe reaches 1.6-2.5x full prefill's peak completion rate over the loads tested.",
+      "authors": [
+        "Shuxiao Xie",
+        "Shuyang Xie",
+        "Dezhi Ran",
+        "Wei Yang",
+        "Tao Xie"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.41720",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.41718",
+      "version": 1,
+      "title": "Stability-by-Construction Approximate Dynamic Programming via Finite-Step Control Lyapunov Functions",
+      "abstract": "We consider the constrained optimal control of deterministic discrete-time nonlinear systems for which a finite-step control Lyapunov function is available. At each control update, a sequence of $M$ inputs is chosen and applied in full. Admissibility requires a decrease of the Lyapunov function after $M$ steps and bounds on the intermediate states. For known dynamics, these conditions guarantee asymptotic stability for every admissible choice of the input sequence. We minimize a discounted infinite-horizon cost over the resulting feedback laws and bound the loss of performance in terms of the value-function approximation error and the error in the numerical minimization. When only an approximate model is available, we give sufficient conditions for the true trajectory to satisfy the state constraints and for the origin to be practically asymptotically stable. We show how to preserve these guarantees when updating the model from measurements with bounded errors. Numerical examples include large-angle pendulum swing-up and planar trajectory tracking in the presence of obstacles.",
+      "authors": [
+        "Navid Noroozi"
+      ],
+      "categories": [
+        "math.OC"
+      ],
+      "primary_category": "math.OC",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.41718",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.41717",
+      "version": 1,
+      "title": "Thin Accretion Disk around a Schwarzschild Black Hole immersed in a dark matter halo",
+      "abstract": "In realistic astrophysical environments, black holes are generally not isolated but may be immersed in dark matter halos. Therefore, investigating the effects of dark matter on black hole spacetimes and their surrounding accretion disks is important. We adopted the Einstein cluster model proposed by Cardoso et al and incorporated the Jaffe profile to describe the effects of dark matter on the spacetime geometry of a static and spherically symmetric black hole. We examined the radial epicyclic and Keplerian orbital frequencies and calculated the energy flux, temperature, and emission spectrum of the thin accretion disk using the Novikov Thorne model. Increasing the halo mass reduces both frequencies, whereas increasing the halo scale radius brings them closer to their Schwarzschild values. Finally, we found that the influence of the dark matter halo on the accretion disk is negligible for the adopted astrophysically relevant parameter scales. However, decreasing the halo scale radius or increasing its mass leads to more pronounced modifications of the accretion disk properties.",
+      "authors": [
+        "Dengyu Zhao",
+        "Hamza Rehman",
+        "Tao Zhu"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "primary_category": "gr-qc",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.41717",
+      "topics": [
+        "astrophysics"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.41716",
+      "version": 1,
+      "title": "Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application",
+      "abstract": "As error-corrected quantum computers develop beyond early demonstrations, they are expected to evolve through a series of breakthrough systems at different scales. In this paper, we study error-corrected quantum computing at the MegaQuOp scale, defined informally as the regime where a QEC code can support on the order of a million quantum operations. We develop a quantum simulation to probe magnetic excitations of strongly correlated two-dimensional materials using Trotterised dynamics, taking the transition between Lieb and kagome lattice Hubbard models as a case study, and defining an example of a useful condensed matter simulation for early error-corrected quantum computers. Considering superconducting qubits and the planar surface code, we perform resource estimation by full compilation to lattice-surgery-based computation. We study the range of applicability of the partially fault-tolerant STAR architecture, using logical state tomography with improved non-Clifford simulation techniques. We then perform end-to-end resource estimation using the quasi-probability Clifford+T methodology [arXiv:2605.31544] and magic state cultivation. It is estimated that useful magnetic spectral properties of non-trivial Hubbard models can be obtained by circuits with an expected 4.5 million quantum operations of space-time volume $d \\times d \\times d$ each, roughly corresponding to the MegaQuOp regime. For a superconducting noise model with $p=10^{-3}$, we estimate this can be achieved with $d=15$ and 77,000 physical qubits and an expected 0.55 seconds per shot, or 15.3 hours per 100,000 shots. This is reduced to $d=11$ and 43,000 physical qubits under more optimistic noise model and Trotter error assumptions. This case study defines a benchmark for assessing emerging QEC architectures in the early fault-tolerant era.",
+      "authors": [
+        "Christopher Erickson",
+        "Annie Ray",
+        "Aleksei V. Ivanov",
+        "Jonathan Kunjummen",
+        "Andreas Juul Bay-Smidt",
+        "Joonas Majaniemi",
+        "Marius Bothe",
+        "Christoph Sünderhauf",
+        "Marco Radaelli",
+        "Modesto Orozco-Ruiz",
+        "Róbert Izsák",
+        "Erik G. C. P. van Loon",
+        "Ophelia Crawford",
+        "Earl T. Campbell",
+        "Nick S. Blunt"
+      ],
+      "categories": [
+        "quant-ph",
+        "physics.chem-ph"
+      ],
+      "primary_category": "quant-ph",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.41716",
+      "topics": [
+        "cond-mat",
+        "quantum-computing",
+        "error-correction",
+        "hardware",
+        "many-body"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.41715",
+      "version": 1,
+      "title": "Bounds for Sidon-Ramsey and van der Waerden numbers",
+      "abstract": "A set of integers is a Sidon set if all its sums $a+b$ with $a\\leq b$ are distinct. The Sidon-Ramsey number $\\mathrm{SR}(k)$ is the least $n$ such that $\\{1,\\ldots,n\\}$ cannot be partitioned into $k$ Sidon sets. It is roughly $k^2$, but its exact value is known only for $k\\leq7$. We improve the known bounds for $8\\leq k\\leq20$. For example, $82\\leq\\mathrm{SR}(8)$, improving $81$, and $103\\leq\\mathrm{SR}(9)\\leq109$, improving $97$ and $111$. The upper bounds, for $9\\leq k\\leq12$, rest on a counting observation: a partition of $\\{1,\\ldots,n\\}$ into $k$ Sidon sets must contain several classes of the largest possible size, and there are very few such sets. For eleven and twelve colors not enough of them are pairwise disjoint; for nine and ten colors, integer weights on the points show that the rest of the partition cannot be completed. The lower bounds are explicit partitions, found by an exact search (eight and nine colors), by a local search that extends known partitions and removes conflicts, or from cyclic constructions. A partition of $\\mathbb Z_v$ into Sidon sets gives one of $\\{1,\\ldots,v\\}$, and we observe that under a simple condition it can be read slightly past one period. This gives $\\mathrm{SR}(q+1)\\geq q^2+q+2+m$ for every prime power $q$ and $m(m-1)\\leq2q$, and $\\mathrm{SR}(p)\\geq p^2-p+1+m$ for every prime $p$ and $m(m-1)<2(p-1)$, about $\\sqrt{2k}$ more than the classical constructions. We also improve the lower bounds for the van der Waerden number $W(r,3)$, the least $n$ such that $\\{1,\\ldots,n\\}$ cannot be partitioned into $r$ sets without $3$-term arithmetic progressions, for $13\\leq r\\leq17$, partly through a product construction. Every result comes with a certificate that a short program checks.",
+      "authors": [
+        "Edgardo Roldán-Pensado",
+        "Miguel Raggi",
+        "Tania Garibay"
+      ],
+      "categories": [
+        "math.CO"
+      ],
+      "primary_category": "math.CO",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.41715",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41714",
