@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:53:10.725630+00:00",
+  "generated_at": "2026-12-02T10:47:37.587334+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -4551,6 +4551,137 @@
       "doi": ""
     },
     {
+      "id": "2611.41669",
+      "version": 1,
+      "title": "On the Limits and Value of Targeting Rate-Optimal Sample Allocations in Fixed-Budget Ranking and Selection",
+      "abstract": "Fixed-budget ranking and selection (best-arm identification) seeks to identify the best alternative using a given sampling budget. Large deviations theory identifies the static sample allocation ratios that maximize the exponential decay rate (exponent) of the probability of incorrect selection (PICS), motivating many adaptive procedures that learn and track these ratios or attain them asymptotically. We study the performance of procedures that attain rate-optimal sample allocations and identify both the limits and the value of targeting them. We show that, in many scenarios, large deviations theory itself prevents such procedures from achieving exponential decay of PICS, let alone the optimal rate. Specifically, we find that for independent normal alternatives with variances, every consistent procedure that attains the problem-specific rate-optimal allocation ratios has zero PICS exponent for any problem with a unique best alternative; consequently, PICS does not decay exponentially. Motivated by this finding, we establish a general necessary and sufficient condition under which attaining predefined allocation ratios forces a zero exponent. Using this condition, we then obtain a complete characterization when all alternatives belong to a common one-parameter natural exponential family. Whether exponential decay of PICS is possible depends on the number of alternatives, the distributional family, and whether there are tied inferior alternatives. These limits do not make rate-optimal allocations uninformative. We show that by reserving a nonzero fraction of the budget for uniform exploration, allocation-tracking procedures can preserve exponential convergence of PICS and strictly improve on uniform exploration alone. The results may clarify what achieving a rate-optimal sample allocation can and cannot imply for adaptive selection performance and offer insights for procedure design.",
+      "authors": [
+        "Zaile Li",
+        "Yuchen Wan"
+      ],
+      "categories": [
+        "stat.ME"
+      ],
+      "primary_category": "stat.ME",
+      "published": "2026-11-30T17:18:08Z",
+      "updated": "2026-11-30T17:18:08Z",
+      "link": "https://arxiv.org/abs/2611.41669",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2611.41662",
+      "version": 1,
+      "title": "Kaon isospin-symmetry difference in $pp$ and $AA$ collisions",
+      "abstract": "The energy dependence of the charged-to-neutral kaon production ratio, $R_K=(σ_{K^+}+σ_{K^-})/(2σ_{K^0_S})$, is investigated in $pp$ and $AA$ collisions. In $pp$ collisions, $R_K$ decreases with increasing centre-of-mass energy $\\sqrt{s}$ from threshold to about 20--30 GeV and approaches unity at higher energies. Calculations based on the BMLZ similarity approach, which incorporates the gluon transverse-momentum-dependent distribution at low QCD scales, and the Lund model (PYTHIA) are compatible with the NA61/SHINE $pp$ data. Similar calculations for Ar+Sc (BMLZ) and Pb+Pb (PYTHIA) exhibit comparable energy dependences. Many experimental results for nuclear collisions lie above unity, although their uncertainties vary substantially among experiments; the NA61/SHINE Ar+Sc measurement is considerably more precise than many of the older measurements. The discrepancy between the calculations and the nuclear-collision data may reflect nuclear effects not included in the calculations or possible isospin-symmetry violation. Further precise measurements and theoretical studies are needed to distinguish these possibilities.",
+      "authors": [
+        "A. V. Guskov",
+        "G. I. Lykasov",
+        "A. I. Malakhov",
+        "A. A. Zaitsev"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "primary_category": "hep-ph",
+      "published": "2026-11-30T17:15:24Z",
+      "updated": "2026-11-30T17:15:24Z",
+      "link": "https://arxiv.org/abs/2611.41662",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2611.41630",
+      "version": 1,
+      "title": "Vortex-Like Patterns in Coupled-Oscillator Networks and Neuronal Networks",
+      "abstract": "The dynamics of brain networks include complex and coordinated spatiotemporal patterns, and it is thus common to model brain dynamics using coupled phase oscillators on networks. They provide an important lens to study vortex-like dynamics in the human brain. Approaches to identify vortices in neuronal dynamics have relied on a geometric picture of the brain, and they have approximated the cortex as a regular grid of plaquettes (i.e., the small regions of a regular lattice), rather than as a network of interconnected regions. The reason for this is that traditional approaches to identify vortices rely on a regular organization of plaquettes. In this paper, we introduce a framework that is based on discrete Hodge theory to identify and quantify the amount of vortex-like dynamics on networks with general undirected topologies. We evaluate our approach, in which we calculate a generalized notion of vorticity that we call \\emph{Hodge vorticity}, using Monte-Carlo (MC) simulations of the XY model on a two-dimensional square lattice, MC simulations on structural brain networks of different sizes, and comparisons of} our results with a traditional vortex-identification approach. We then apply our vortex-identification approach to human functional neuroimaging data and provide evidence that task-activated dynamics have higher vorticities than the resting state. Finally, we expand the neuroimaging data in eigenmodes of a normalized Hodge Laplacian, and we use them to calculate a measure of the complexity of the dynamics. We thereby illustrate that task-activated vortex-like neuronal dynamics are more complex than resting-state neuronal dynamics.",
+      "authors": [
+        "Ramón Nartallo-Kaluarachchi",
+        "David Beers",
+        "Elvira G. Guzmán",
+        "Gustavo Deco",
+        "Morten L. Kringelbach",
+        "Renaud Lambiotte",
+        "Alain Goriely",
+        "Mason A. Porter"
+      ],
+      "categories": [
+        "q-bio.NC",
+        "cond-mat.stat-mech"
+      ],
+      "primary_category": "q-bio.NC",
+      "published": "2026-11-30T17:00:07Z",
+      "updated": "2026-11-30T17:00:07Z",
+      "link": "https://arxiv.org/abs/2611.41630",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2611.41598",
+      "version": 1,
+      "title": "Infrared bound for the $O(N)$ model with Villain-type interaction on the torus of dimension $d\\geq3$",
+      "abstract": "We prove the long-range order for the $O(N)$ model with Villain-type interaction on the torus with dimension $d\\geq3$ in the low-temperature regime through the infrared bound. When $N=2$, this provides another proof for the long-range order of the Villain model. Our proof is suitable for more general positive definite rotation-invariant kernels on the sphere with some regularity conditions. The proof follows the classical strategy of Fröhlich, Simon and Spencer in 1976, but replaces Fourier analysis on $\\mathbb{R}$ with harmonic analysis on the sphere, where spherical harmonics play the role of the Fourier basis.",
+      "authors": [
+        "Xiao Han"
+      ],
+      "categories": [
+        "math-ph"
+      ],
+      "primary_category": "math-ph",
+      "published": "2026-11-30T16:45:12Z",
+      "updated": "2026-11-30T16:45:12Z",
+      "link": "https://arxiv.org/abs/2611.41598",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2611.41578",
+      "version": 1,
+      "title": "From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation",
+      "abstract": "Next Point-of-Interest (POI) recommendation is a fundamental task in location-based services. Recently, large language model (LLM)-based generative methods have shown promising progress. However, existing LLM-based methods often overlook POI categories as direct carriers of user mobility intents and neglect collaborative semantics between users and POIs, leading to a disconnect between users' mobility intents and their behavioral patterns. To address this issue, we propose AlignGPR, a progressive collaborative-semantic aligned framework for LLM-based generative POI recommendation, which captures the deep semantic association of POI category $\\rightarrow$ mobility intent $\\rightarrow$ behavioral pattern. AlignGPR introduces Dual Category-Collaborative Tokenization to encode category knowledge and collaborative signals into POI and user semantic identifiers (SIDs) via residual quantization. The resulting SID prefixes largely preserve category semantics, while collaborative signals enable fine-grained discrimination for autoregressive generation from user intent to specific POIs. AlignGPR further introduces Progressive Multi-level LLM Alignment, which extends the LLM vocabulary with SIDs and progressively aligns the LLM through concept-level index-language grounding, knowledge-level trajectory preference understanding, and task-level generative POI prediction. Experiments on three real-world datasets show that AlignGPR consistently outperforms the strongest baseline, improving MRR by up to 15.99% with only supervised fine-tuning on a 1.5B LLM.",
+      "authors": [
+        "Yuxi Huang",
+        "Silin Zhou",
+        "Wenwen Zhao",
+        "Shen Gao",
+        "Shuo Shang"
+      ],
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.IR",
+      "published": "2026-11-30T16:37:47Z",
+      "updated": "2026-11-30T16:37:47Z",
+      "link": "https://arxiv.org/abs/2611.41578",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2611.41577",
+      "version": 1,
+      "title": "A Partial Correlation Spike-and-Slab Estimator for Sparse Gaussian Graphical Models",
+      "abstract": "We propose the partial correlation spike-and-slab (PCSS) estimator of a sparse Gaussian graphical model, which places a spike-and-slab prior on the partial correlations. Because partial correlations are bounded, the slab can be uniform, leaving a single hyperparameter, while the mixture weight of the slab is inferred from the data. Large partial correlations are then nearly unpenalized, and the estimated graph is invariant to rescaling the variables. We select the hyperparameter so that, when the variables are independent, the estimator favours the empty graph. The selected value depends only on the sample size and the number of variables, so a single fit suffices. Under a weak-coupling condition, and from an initial estimate that separates true edges from other pairs, the fitting algorithm recovers the support with errors bounded by a multiple of the sampling error that does not depend on the hyperparameter. In simulations on three random graph models, wherever PCSS recovers part of the support, its precision stays above 0.97, and none of six other estimators has both higher precision and higher recall. PCSS is implemented in the Julia package PartialCorrelationSpikeSlab.jl.",
+      "authors": [
+        "Bautista Arenaza",
+        "Inés Samengo",
+        "Sebastián Risau-Gusman"
+      ],
+      "categories": [
+        "stat.ME",
+        "math.ST",
+        "stat.CO",
+        "stat.ML"
+      ],
+      "primary_category": "stat.ME",
+      "published": "2026-11-30T16:37:07Z",
+      "updated": "2026-11-30T16:37:07Z",
+      "link": "https://arxiv.org/abs/2611.41577",
+      "topics": [],
+      "doi": ""
+    },
+    {
       "id": "2611.41714",
       "version": 1,
       "title": "Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation",
@@ -4568,11 +4699,13 @@
         "cs.CR"
       ],
       "primary_category": "cs.CR",
-      "published": "2026-11-30T17:40:50Z",
-      "updated": "2026-11-30T17:40:50Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41714",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41713",
@@ -4586,20 +4719,23 @@
         "Sadegh Soudjani"
       ],
       "categories": [
-        "eess.SY"
+        "eess.SY",
+        "cs.SY"
       ],
       "primary_category": "eess.SY",
-      "published": "2026-11-30T17:40:42Z",
-      "updated": "2026-11-30T17:40:42Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41713",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41712",
       "version": 1,
       "title": "Cut Rank of Coalitional Value Tensors Counts Cross-Cut Harsanyi Interactions",
-      "abstract": "Shapley-type explanations of machine learning models, including large language models (LLMs), are computed from a value function on the $2^N$ coalitions of $N$ players, stored as an order-$N$ tensor. In a tensor-train or matrix product state representation, the smallest bond dimension at a cut $L|R$ is the Schmidt rank $χ$ of the unfolding. We show that $χ$ counts, to within two, the linearly independent interaction patterns that cross the cut: $\\mathrm{rank}\\,C\\leχ\\le\\mathrm{rank}\\,C+2$, where $C$ is the matrix of Harsanyi dividends of coalitions with players on both sides. For dividends supported on a given family of coalitions the generic $χ$ is a bipartite matching number, which gives closed forms for games of degree at most $k$. Symmetric, threshold and glove games have $χ\\le\\min(|L|,|R|)+1$ although their dividends can be dense, additive games with nonzero weights on both sides have $χ=2$, and pairwise games are fixed to within two by their cross-cut interaction matrix. As quantum states, nondegenerate additive and multiplicative games are locally equivalent to the W and Greenberger-Horne-Zeilinger states. Numerical ranks obey the sandwich up to factors $\\varphi^{\\pm N}$, with $\\varphi$ the golden ratio, and losslessly in the Walsh-Hadamard (Fourier) basis, where the cross-cut block is a rescaled Banzhaf interaction matrix. Let $γ$ be the variance share of the Fourier coefficients that straddle the cut. For $γ\\le1-2^{1-\\min(|L|,|R|)}$ we give the largest Rényi-$α$ entropy compatible with $γ$ and the cut size. For $γ>0$ it is bounded uniformly in $N$ for $α>1$ and unbounded for $α\\le1$, and no lower bound in terms of $γ$ exists. All bounds were checked on 6,720 random games and structured families. Exact value tensors of six LLMs on sentiment sentences have moderate ranks, smaller in the word order than in random orders.",
+      "abstract": "Shapley-type explanations of machine learning models, including large language models (LLMs), are computed from a value function on the $2^N$ coalitions of $N$ players, stored as an order-$N$ tensor. In a tensor-train or matrix product state representation, the smallest bond dimension at a cut $L|R$ is the Schmidt rank $χ$ of the unfolding. We show that $χ$ counts, to within two, the linearly independent interaction patterns that cross the cut: $\\mathrm{rank}\\,C\\leχ\\le\\mathrm{rank}\\,C+2$, where $C$ is the matrix of Harsanyi dividends of coalitions with players on both sides. For dividends supported on a given family of coalitions the generic $χ$ is a bipartite matching number, which gives closed forms for games of degree at most $k$. Symmetric, threshold and glove games have $χ\\le\\min(|L|,|R|)+1$ although their dividends can be dense, additive games with nonzero weights on both sides have $χ=2$, and pairwise games are fixed to within two by their cross-cut interaction matrix. As quantum states, nondegenerate additive and multiplicative games are locally equivalent to the W and Greenberger-Horne-Zeilinger states. Numerical ranks obey the sandwich up to factors $φ^{\\pm N}$, with $φ$ the golden ratio, and losslessly in the Walsh-Hadamard (Fourier) basis, where the cross-cut block is a rescaled Banzhaf interaction matrix. Let $γ$ be the variance share of the Fourier coefficients that straddle the cut. For $γ\\le1-2^{1-\\min(|L|,|R|)}$ we give the largest Rényi-$α$ entropy compatible with $γ$ and the cut size. For $γ>0$ it is bounded uniformly in $N$ for $α>1$ and unbounded for $α\\le1$, and no lower bound in terms of $γ$ exists. All bounds were checked on 6,720 random games and structured families. Exact value tensors of six LLMs on sentiment sentences have moderate ranks, smaller in the word order than in random orders.",
       "authors": [
         "Oguzhan Katar"
       ],
@@ -4608,14 +4744,16 @@
         "cs.GT"
       ],
       "primary_category": "cs.LG",
-      "published": "2026-11-30T17:40:25Z",
-      "updated": "2026-11-30T17:40:25Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41712",
       "topics": [
         "computer-ai",
         "many-body"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41711",
@@ -4634,11 +4772,13 @@
         "cs.AI"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-11-30T17:40:11Z",
-      "updated": "2026-11-30T17:40:11Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41711",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41710",
@@ -4654,11 +4794,13 @@
         "math.RA"
       ],
       "primary_category": "math.GR",
-      "published": "2026-11-30T17:37:35Z",
-      "updated": "2026-11-30T17:37:35Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41710",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41709",
@@ -4678,11 +4820,13 @@
         "astro-ph.IM"
       ],
       "primary_category": "physics.ed-ph",
-      "published": "2026-11-30T17:37:05Z",
-      "updated": "2026-11-30T17:37:05Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41709",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41708",
@@ -4696,11 +4840,13 @@
         "math.DG"
       ],
       "primary_category": "math.DG",
-      "published": "2026-11-30T17:36:57Z",
-      "updated": "2026-11-30T17:36:57Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41708",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41707",
@@ -4715,11 +4861,13 @@
         "cs.RO"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-11-30T17:36:42Z",
-      "updated": "2026-11-30T17:36:42Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41707",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41706",
@@ -4738,11 +4886,13 @@
         "stat.ML"
       ],
       "primary_category": "cs.LG",
-      "published": "2026-11-30T17:36:30Z",
-      "updated": "2026-11-30T17:36:30Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41706",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41705",
@@ -4760,11 +4910,13 @@
         "cond-mat.stat-mech"
       ],
       "primary_category": "quant-ph",
-      "published": "2026-11-30T17:35:50Z",
-      "updated": "2026-11-30T17:35:50Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41705",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41704",
@@ -4784,11 +4936,13 @@
         "math.CO"
       ],
       "primary_category": "cs.CG",
-      "published": "2026-11-30T17:35:16Z",
-      "updated": "2026-11-30T17:35:16Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41704",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41703",
@@ -4802,13 +4956,15 @@
         "hep-ph"
       ],
       "primary_category": "hep-ph",
-      "published": "2026-11-30T17:35:14Z",
-      "updated": "2026-11-30T17:35:14Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41703",
       "topics": [
         "optics-optomechanics"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41702",
@@ -4824,11 +4980,13 @@
         "cs.LG"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-11-30T17:35:02Z",
-      "updated": "2026-11-30T17:35:02Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41702",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41701",
@@ -4846,11 +5004,13 @@
         "eess.SP"
       ],
       "primary_category": "cs.NI",
-      "published": "2026-11-30T17:34:16Z",
-      "updated": "2026-11-30T17:34:16Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41701",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41700",
@@ -4866,11 +5026,13 @@
         "math.CO"
       ],
       "primary_category": "math.CO",
-      "published": "2026-11-30T17:33:16Z",
-      "updated": "2026-11-30T17:33:16Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41700",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41699",
@@ -4886,11 +5048,13 @@
         "math.AP"
       ],
       "primary_category": "math.AP",
-      "published": "2026-11-30T17:32:46Z",
-      "updated": "2026-11-30T17:32:46Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41699",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41698",
@@ -4905,14 +5069,17 @@
       ],
       "categories": [
         "eess.SY",
+        "cs.SY",
         "math.OC"
       ],
       "primary_category": "eess.SY",
-      "published": "2026-11-30T17:32:16Z",
-      "updated": "2026-11-30T17:32:16Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41698",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41697",
@@ -4937,11 +5104,13 @@
         "cs.RO"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-11-30T17:32:10Z",
-      "updated": "2026-11-30T17:32:10Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41697",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41696",
@@ -4959,11 +5128,13 @@
         "stat.AP"
       ],
       "primary_category": "cs.AI",
-      "published": "2026-11-30T17:31:59Z",
-      "updated": "2026-11-30T17:31:59Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41696",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41695",
@@ -4988,11 +5159,13 @@
         "cs.AI"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-11-30T17:31:44Z",
-      "updated": "2026-11-30T17:31:44Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41695",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41694",
@@ -5009,14 +5182,17 @@
       "categories": [
         "math.ST",
         "q-fin.RM",
-        "stat.ME"
+        "stat.ME",
+        "stat.TH"
       ],
       "primary_category": "math.ST",
-      "published": "2026-11-30T17:31:31Z",
-      "updated": "2026-11-30T17:31:31Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41694",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41693",
@@ -5031,11 +5207,13 @@
         "math.GT"
       ],
       "primary_category": "math.GT",
-      "published": "2026-11-30T17:31:27Z",
-      "updated": "2026-11-30T17:31:27Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41693",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41692",
@@ -5052,11 +5230,13 @@
         "cs.CL"
       ],
       "primary_category": "cs.CL",
-      "published": "2026-11-30T17:29:31Z",
-      "updated": "2026-11-30T17:29:31Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41692",
       "topics": [],
-      "doi": "10.1007/978-3-032-47180-2_4"
+      "doi": "10.1007/978-3-032-47180-2_4",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41691",
@@ -5078,11 +5258,13 @@
         "cs.CL"
       ],
       "primary_category": "cs.AI",
-      "published": "2026-11-30T17:29:27Z",
-      "updated": "2026-11-30T17:29:27Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41691",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41690",
@@ -5100,13 +5282,15 @@
         "physics.flu-dyn"
       ],
       "primary_category": "cs.LG",
-      "published": "2026-11-30T17:29:19Z",
-      "updated": "2026-11-30T17:29:19Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41690",
       "topics": [
         "open-systems"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41689",
@@ -5125,11 +5309,13 @@
         "math.CO"
       ],
       "primary_category": "cs.DS",
-      "published": "2026-11-30T17:28:47Z",
-      "updated": "2026-11-30T17:28:47Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41689",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41688",
@@ -5142,14 +5328,17 @@
       ],
       "categories": [
         "math.ST",
-        "q-fin.ST"
+        "q-fin.ST",
+        "stat.TH"
       ],
       "primary_category": "math.ST",
-      "published": "2026-11-30T17:28:02Z",
-      "updated": "2026-11-30T17:28:02Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41688",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41687",
@@ -5161,14 +5350,17 @@
       ],
       "categories": [
         "cs.RO",
+        "cs.SY",
         "eess.SY"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-11-30T17:27:31Z",
-      "updated": "2026-11-30T17:27:31Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41687",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41686",
@@ -5184,11 +5376,13 @@
         "cs.CV"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-11-30T17:27:24Z",
-      "updated": "2026-11-30T17:27:24Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41686",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41685",
@@ -5211,11 +5405,13 @@
         "cs.CL"
       ],
       "primary_category": "cs.CL",
-      "published": "2026-11-30T17:26:47Z",
-      "updated": "2026-11-30T17:26:47Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41685",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41684",
@@ -5234,11 +5430,13 @@
         "math.RA"
       ],
       "primary_category": "math.RT",
-      "published": "2026-11-30T17:26:28Z",
-      "updated": "2026-11-30T17:26:28Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41684",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41683",
@@ -5252,14 +5450,17 @@
       "categories": [
         "cs.LG",
         "cs.AI",
-        "cs.IT"
+        "cs.IT",
+        "math.IT"
       ],
       "primary_category": "cs.LG",
-      "published": "2026-11-30T17:26:05Z",
-      "updated": "2026-11-30T17:26:05Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41683",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41682",
@@ -5274,11 +5475,13 @@
         "math.AT"
       ],
       "primary_category": "math.AT",
-      "published": "2026-11-30T17:25:27Z",
-      "updated": "2026-11-30T17:25:27Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41682",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41681",
@@ -5294,11 +5497,13 @@
         "math.AG"
       ],
       "primary_category": "math.KT",
-      "published": "2026-11-30T17:24:22Z",
-      "updated": "2026-11-30T17:24:22Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41681",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41680",
@@ -5313,11 +5518,13 @@
         "math.CO"
       ],
       "primary_category": "math.CO",
-      "published": "2026-11-30T17:24:09Z",
-      "updated": "2026-11-30T17:24:09Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41680",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41679",
@@ -5334,13 +5541,15 @@
         "cs.AI"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-11-30T17:24:08Z",
-      "updated": "2026-11-30T17:24:08Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41679",
       "topics": [
         "error-correction"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41678",
@@ -5354,13 +5563,15 @@
         "quant-ph"
       ],
       "primary_category": "quant-ph",
-      "published": "2026-11-30T17:23:16Z",
-      "updated": "2026-11-30T17:23:16Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41678",
       "topics": [
         "open-systems"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41677",
@@ -5376,17 +5587,19 @@
         "math.AP"
       ],
       "primary_category": "math.AP",
-      "published": "2026-11-30T17:21:50Z",
-      "updated": "2026-11-30T17:21:50Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41677",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41676",
       "version": 1,
       "title": "Inverting $ω$-model reflection",
-      "abstract": "For a theory $T$, the $ω$-model reflection principle $ω\\mathsf{RFN}(T)$ says that every set is contained in a countable coded $ω$-model of $T$. We ask which $Π^1_2$-sentences are provably equivalent over $\\mathsf{ACA}_0$ to $ω\\mathsf{RFN}(\\mathsf{ACA}_0+ψ)$ for some sentence $ψ$. Every such sentence implies $\\mathsf{ACA}_0^+$. Using an analogue of the Friedman-Goldfarb-Harrington theorem for $ω$-provability, in which witnesses are compared via well-orderings, we show that every $Π^1_2$-sentence implying $\\mathsf{ATR}_0$ is of this form, uniformly in the sentence. On the other hand, theories of the form $\\mathsf{ACA}_0+ω\\mathsf{RFN}(T)$ are closed under a rule form of $Π^1_3$ $ω$-model reflection for sentences $\\forall n\\exists Y\\varphi$, and hence under a rule of $Σ^1_1$-choice. As a consequence, for every $Π^1_2$-sentence $χ$ that holds in the $ω$-model of the hyperarithmetical sets, some $Π^1_2$-sentence implying $χ$ is not of this form; this covers $\\mathsf{ACA}_0^+$, $Π^0_β\\text{-}\\mathsf{CA}_0$ for computable well-orderings $β\\ge1$, the iterations of $ω$-model reflection over $\\mathsf{ACA}_0$ along computable well-orderings, and the sentences $\\forall X\\exists Yθ(X,Y)$ with $θ$ arithmetical such that every $X$ has a solution hyperarithmetic in $X$, including the true sentences $\\forall X\\exists!Yθ(X,Y)$. Finally, we show that $\\mathsf{ATR}_0$ is equivalent to $ω\\mathsf{RFN}(\\mathsf{ACA}_0+\\mathsf I)$ for a natural $Π^1_2$-sentence $\\mathsf I$ built from the Veblen functions.",
+      "abstract": "For a theory $T$, the $ω$-model reflection principle $ω\\mathsf{RFN}(T)$ says that every set is contained in a countable coded $ω$-model of $T$. We ask which $Π^1_2$-sentences are provably equivalent over $\\mathsf{ACA}_0$ to $ω\\mathsf{RFN}(\\mathsf{ACA}_0+ψ)$ for some sentence $ψ$. Every such sentence implies $\\mathsf{ACA}_0^+$. Using an analogue of the Friedman-Goldfarb-Harrington theorem for $ω$-provability, in which witnesses are compared via well-orderings, we show that every $Π^1_2$-sentence implying $\\mathsf{ATR}_0$ is of this form, uniformly in the sentence. On the other hand, theories of the form $\\mathsf{ACA}_0+ω\\mathsf{RFN}(T)$ are closed under a rule form of $Π^1_3$ $ω$-model reflection for sentences $\\forall n\\exists Yφ$, and hence under a rule of $Σ^1_1$-choice. As a consequence, for every $Π^1_2$-sentence $χ$ that holds in the $ω$-model of the hyperarithmetical sets, some $Π^1_2$-sentence implying $χ$ is not of this form; this covers $\\mathsf{ACA}_0^+$, $Π^0_β\\text{-}\\mathsf{CA}_0$ for computable well-orderings $β\\ge1$, the iterations of $ω$-model reflection over $\\mathsf{ACA}_0$ along computable well-orderings, and the sentences $\\forall X\\exists Yθ(X,Y)$ with $θ$ arithmetical such that every $X$ has a solution hyperarithmetic in $X$, including the true sentences $\\forall X\\exists!Yθ(X,Y)$. Finally, we show that $\\mathsf{ATR}_0$ is equivalent to $ω\\mathsf{RFN}(\\mathsf{ACA}_0+\\mathsf I)$ for a natural $Π^1_2$-sentence $\\mathsf I$ built from the Veblen functions.",
       "authors": [
         "Koshiro Ichikawa"
       ],
@@ -5394,11 +5607,13 @@
         "math.LO"
       ],
       "primary_category": "math.LO",
-      "published": "2026-11-30T17:21:18Z",
-      "updated": "2026-11-30T17:21:18Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41676",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41675",
@@ -5413,11 +5628,13 @@
         "cs.LG"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-11-30T17:20:21Z",
-      "updated": "2026-11-30T17:20:21Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41675",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41674",
@@ -5431,14 +5648,16 @@
         "hep-th"
       ],
       "primary_category": "hep-th",
-      "published": "2026-11-30T17:20:17Z",
-      "updated": "2026-11-30T17:20:17Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41674",
       "topics": [
         "entanglement-steering",
         "many-body"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41673",
@@ -5454,11 +5673,13 @@
         "math.AG"
       ],
       "primary_category": "math.KT",
-      "published": "2026-11-30T17:20:10Z",
-      "updated": "2026-11-30T17:20:10Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41673",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41672",
@@ -5481,11 +5702,13 @@
         "cs.CV"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-11-30T17:19:54Z",
-      "updated": "2026-11-30T17:19:54Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41672",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41671",
@@ -5714,11 +5937,13 @@
         "hep-ex"
       ],
       "primary_category": "hep-ex",
-      "published": "2026-11-30T17:19:43Z",
-      "updated": "2026-11-30T17:19:43Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41671",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41670",
@@ -5735,30 +5960,13 @@
         "math.MG"
       ],
       "primary_category": "math.CO",
-      "published": "2026-11-30T17:18:35Z",
-      "updated": "2026-11-30T17:18:35Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41670",
       "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2611.41669",
-      "version": 1,
-      "title": "On the Limits and Value of Targeting Rate-Optimal Sample Allocations in Fixed-Budget Ranking and Selection",
-      "abstract": "Fixed-budget ranking and selection (best-arm identification) seeks to identify the best alternative using a given sampling budget. Large deviations theory identifies the static sample allocation ratios that maximize the exponential decay rate (exponent) of the probability of incorrect selection (PICS), motivating many adaptive procedures that learn and track these ratios or attain them asymptotically. We study the performance of procedures that attain rate-optimal sample allocations and identify both the limits and the value of targeting them. We show that, in many scenarios, large deviations theory itself prevents such procedures from achieving exponential decay of PICS, let alone the optimal rate. Specifically, we find that for independent normal alternatives with variances, every consistent procedure that attains the problem-specific rate-optimal allocation ratios has zero PICS exponent for any problem with a unique best alternative; consequently, PICS does not decay exponentially. Motivated by this finding, we establish a general necessary and sufficient condition under which attaining predefined allocation ratios forces a zero exponent. Using this condition, we then obtain a complete characterization when all alternatives belong to a common one-parameter natural exponential family. Whether exponential decay of PICS is possible depends on the number of alternatives, the distributional family, and whether there are tied inferior alternatives. These limits do not make rate-optimal allocations uninformative. We show that by reserving a nonzero fraction of the budget for uniform exploration, allocation-tracking procedures can preserve exponential convergence of PICS and strictly improve on uniform exploration alone. The results may clarify what achieving a rate-optimal sample allocation can and cannot imply for adaptive selection performance and offer insights for procedure design.",
-      "authors": [
-        "Zaile Li",
-        "Yuchen Wan"
-      ],
-      "categories": [
-        "stat.ME"
-      ],
-      "primary_category": "stat.ME",
-      "published": "2026-11-30T17:18:08Z",
-      "updated": "2026-11-30T17:18:08Z",
-      "link": "https://arxiv.org/abs/2611.41669",
-      "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41668",
@@ -5775,11 +5983,13 @@
         "hep-th"
       ],
       "primary_category": "hep-ph",
-      "published": "2026-11-30T17:17:37Z",
-      "updated": "2026-11-30T17:17:37Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41668",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41667",
@@ -5796,11 +6006,13 @@
         "math.RA"
       ],
       "primary_category": "math.RA",
-      "published": "2026-11-30T17:17:11Z",
-      "updated": "2026-11-30T17:17:11Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41667",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41666",
@@ -5820,11 +6032,13 @@
         "cs.RO"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-11-30T17:17:00Z",
-      "updated": "2026-11-30T17:17:00Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41666",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41665",
@@ -5842,13 +6056,15 @@
         "physics.flu-dyn"
       ],
       "primary_category": "physics.flu-dyn",
-      "published": "2026-11-30T17:16:35Z",
-      "updated": "2026-11-30T17:16:35Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41665",
       "topics": [
         "open-systems"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41664",
@@ -5867,11 +6083,13 @@
         "cs.CV"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-11-30T17:16:20Z",
-      "updated": "2026-11-30T17:16:20Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41664",
       "topics": [],
-      "doi": "10.1145/3829340.3842303"
+      "doi": "10.1145/3829340.3842303",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41663",
@@ -5887,32 +6105,13 @@
         "math.AG"
       ],
       "primary_category": "math.KT",
-      "published": "2026-11-30T17:16:03Z",
-      "updated": "2026-11-30T17:16:03Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41663",
       "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2611.41662",
-      "version": 1,
-      "title": "Kaon isospin-symmetry difference in $pp$ and $AA$ collisions",
-      "abstract": "The energy dependence of the charged-to-neutral kaon production ratio, $R_K=(σ_{K^+}+σ_{K^-})/(2σ_{K^0_S})$, is investigated in $pp$ and $AA$ collisions. In $pp$ collisions, $R_K$ decreases with increasing centre-of-mass energy $\\sqrt{s}$ from threshold to about 20--30 GeV and approaches unity at higher energies. Calculations based on the BMLZ similarity approach, which incorporates the gluon transverse-momentum-dependent distribution at low QCD scales, and the Lund model (PYTHIA) are compatible with the NA61/SHINE $pp$ data. Similar calculations for Ar+Sc (BMLZ) and Pb+Pb (PYTHIA) exhibit comparable energy dependences. Many experimental results for nuclear collisions lie above unity, although their uncertainties vary substantially among experiments; the NA61/SHINE Ar+Sc measurement is considerably more precise than many of the older measurements. The discrepancy between the calculations and the nuclear-collision data may reflect nuclear effects not included in the calculations or possible isospin-symmetry violation. Further precise measurements and theoretical studies are needed to distinguish these possibilities.",
-      "authors": [
-        "A. V. Guskov",
-        "G. I. Lykasov",
-        "A. I. Malakhov",
-        "A. A. Zaitsev"
-      ],
-      "categories": [
-        "hep-ph"
-      ],
-      "primary_category": "hep-ph",
-      "published": "2026-11-30T17:15:24Z",
-      "updated": "2026-11-30T17:15:24Z",
-      "link": "https://arxiv.org/abs/2611.41662",
-      "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41661",
@@ -5928,14 +6127,16 @@
         "math.AP"
       ],
       "primary_category": "math.AP",
-      "published": "2026-11-30T17:15:09Z",
-      "updated": "2026-11-30T17:15:09Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41661",
       "topics": [
         "open-systems",
         "thermodynamics"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41660",
@@ -5951,11 +6152,13 @@
         "physics.ao-ph"
       ],
       "primary_category": "cs.LG",
-      "published": "2026-11-30T17:14:35Z",
-      "updated": "2026-11-30T17:14:35Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41660",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41659",
@@ -5980,11 +6183,13 @@
         "cs.AI"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-11-30T17:14:17Z",
-      "updated": "2026-11-30T17:14:17Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41659",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41658",
@@ -6007,11 +6212,13 @@
         "cs.RO"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-11-30T17:13:35Z",
-      "updated": "2026-11-30T17:13:35Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41658",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41657",
@@ -6025,14 +6232,17 @@
       "categories": [
         "cs.DM",
         "math.PR",
-        "math.ST"
+        "math.ST",
+        "stat.TH"
       ],
       "primary_category": "cs.DM",
-      "published": "2026-11-30T17:13:26Z",
-      "updated": "2026-11-30T17:13:26Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41657",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41656",
@@ -6049,11 +6259,13 @@
         "math.PR"
       ],
       "primary_category": "cs.LG",
-      "published": "2026-11-30T17:13:17Z",
-      "updated": "2026-11-30T17:13:17Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41656",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41655",
@@ -6068,11 +6280,13 @@
         "gr-qc"
       ],
       "primary_category": "hep-th",
-      "published": "2026-11-30T17:12:17Z",
-      "updated": "2026-11-30T17:12:17Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41655",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41654",
@@ -6094,17 +6308,19 @@
         "physics.med-ph"
       ],
       "primary_category": "physics.med-ph",
-      "published": "2026-11-30T17:12:07Z",
-      "updated": "2026-11-30T17:12:07Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41654",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41653",
       "version": 1,
       "title": "Surface measurements of horizontal Reynolds stresses associated with solar inertial modes",
-      "abstract": "Whether solar inertial modes play a dynamical role in the Sun's convection zone is a topic of growing interest. We aim to measure the horizontal Reynolds stresses near the solar surface associated with the inertial modes, $\\langle u_θ' u_φ' \\rangle$, where $u_θ'$ and $u_φ'$ are the colatitudinal and longitudinal velocity components of each mode. We consider retrograde propagating equatorial Rossby (ER) modes and high-latitude (HL) inertial modes. We used 15 years of horizontal flow maps near the Sun's surface obtained from $5^\\circ$-tile ring-diagram analysis applied to HMI/SDO Doppler maps. Fourier analysis, frequency filtering, and singular value decomposition were used to extract the mode profiles of the 16 strongest known inertial modes. Among these modes, the $m=1$ HL mode at frequency $-89.1$ nHz in the Carrington frame contributes most strongly to the total Reynolds stress, reaching $44$ m$^2$s$^{-2}$ near latitude $75^\\circ$ during solar minimum, above the latitude of its critical layer. In contrast, the ER modes fall into two regimes: the Reynolds stress of modes with $3\\leq m\\leq5$ peaks above their critical layers, whereas that of modes with $m\\geq6$ switches sign around their critical layers. The cumulative Reynolds stress from all the ER modes reaches $2$ m$^2$s$^{-2}$ near a latitude of $\\sim 8^\\circ$ during solar maximum. The Reynolds stresses associated with the inertial modes oppose those produced by turbulent convection and active-region inflows. While the surface Reynolds stresses from the ER modes are much weaker than those of the convective flows, those from the HL modes are comparable to or even exceed the Reynolds stresses from turbulent convection during solar minimum, indicating that the HL modes may play an important dynamical role in the transport of angular momentum in the polar regions.",
+      "abstract": "Whether solar inertial modes play a dynamical role in the Sun's convection zone is a topic of growing interest. We aim to measure the horizontal Reynolds stresses near the solar surface associated with the inertial modes, $\\langle u_θ' u_ϕ' \\rangle$, where $u_θ'$ and $u_ϕ'$ are the colatitudinal and longitudinal velocity components of each mode. We consider retrograde propagating equatorial Rossby (ER) modes and high-latitude (HL) inertial modes. We used 15 years of horizontal flow maps near the Sun's surface obtained from $5^\\circ$-tile ring-diagram analysis applied to HMI/SDO Doppler maps. Fourier analysis, frequency filtering, and singular value decomposition were used to extract the mode profiles of the 16 strongest known inertial modes. Among these modes, the $m=1$ HL mode at frequency $-89.1$ nHz in the Carrington frame contributes most strongly to the total Reynolds stress, reaching $44$ m$^2$s$^{-2}$ near latitude $75^\\circ$ during solar minimum, above the latitude of its critical layer. In contrast, the ER modes fall into two regimes: the Reynolds stress of modes with $3\\leq m\\leq5$ peaks above their critical layers, whereas that of modes with $m\\geq6$ switches sign around their critical layers. The cumulative Reynolds stress from all the ER modes reaches $2$ m$^2$s$^{-2}$ near a latitude of $\\sim 8^\\circ$ during solar maximum. The Reynolds stresses associated with the inertial modes oppose those produced by turbulent convection and active-region inflows. While the surface Reynolds stresses from the ER modes are much weaker than those of the convective flows, those from the HL modes are comparable to or even exceed the Reynolds stresses from turbulent convection during solar minimum, indicating that the HL modes may play an important dynamical role in the transport of angular momentum in the polar regions.",
       "authors": [
         "Yash Mandowara",
         "Zhi-Chao Liang",
@@ -6116,11 +6332,13 @@
         "astro-ph.SR"
       ],
       "primary_category": "astro-ph.SR",
-      "published": "2026-11-30T17:11:34Z",
-      "updated": "2026-11-30T17:11:34Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41653",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41652",
@@ -6137,13 +6355,15 @@
         "econ.EM"
       ],
       "primary_category": "econ.EM",
-      "published": "2026-11-30T17:11:27Z",
-      "updated": "2026-11-30T17:11:27Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41652",
       "topics": [
         "metrology"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41651",
@@ -6164,11 +6384,13 @@
         "cs.AR"
       ],
       "primary_category": "cs.AR",
-      "published": "2026-11-30T17:11:08Z",
-      "updated": "2026-11-30T17:11:08Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41651",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41650",
@@ -6180,14 +6402,17 @@
       ],
       "categories": [
         "math.AP",
+        "cs.NA",
         "math.NA"
       ],
       "primary_category": "math.AP",
-      "published": "2026-11-30T17:10:53Z",
-      "updated": "2026-11-30T17:10:53Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41650",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41649",
@@ -6205,13 +6430,15 @@
         "astro-ph.SR"
       ],
       "primary_category": "astro-ph.GA",
-      "published": "2026-11-30T17:09:06Z",
-      "updated": "2026-11-30T17:09:06Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41649",
       "topics": [
         "astrophysics"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41648",
@@ -6227,13 +6454,15 @@
         "cond-mat.str-el"
       ],
       "primary_category": "cond-mat.str-el",
-      "published": "2026-11-30T17:09:05Z",
-      "updated": "2026-11-30T17:09:05Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41648",
       "topics": [
         "cond-mat"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41647",
@@ -6258,15 +6487,17 @@
         "physics.optics"
       ],
       "primary_category": "quant-ph",
-      "published": "2026-11-30T17:08:41Z",
-      "updated": "2026-11-30T17:08:41Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41647",
       "topics": [
         "entanglement-steering",
         "networks",
         "optics-optomechanics"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41646",
@@ -6287,13 +6518,15 @@
         "physics.comp-ph"
       ],
       "primary_category": "physics.comp-ph",
-      "published": "2026-11-30T17:07:55Z",
-      "updated": "2026-11-30T17:07:55Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41646",
       "topics": [
         "computer-ai"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41645",
@@ -6311,13 +6544,15 @@
         "astro-ph.SR"
       ],
       "primary_category": "astro-ph.SR",
-      "published": "2026-11-30T17:06:29Z",
-      "updated": "2026-11-30T17:06:29Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41645",
       "topics": [
         "astrophysics"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41644",
@@ -6332,11 +6567,13 @@
         "math.AC"
       ],
       "primary_category": "math.AG",
-      "published": "2026-11-30T17:05:26Z",
-      "updated": "2026-11-30T17:05:26Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41644",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41643",
@@ -6360,11 +6597,13 @@
         "cs.AI"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-11-30T17:05:10Z",
-      "updated": "2026-11-30T17:05:10Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41643",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41642",
@@ -6384,17 +6623,19 @@
         "cs.LG"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-11-30T17:05:07Z",
-      "updated": "2026-11-30T17:05:07Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41642",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41641",
       "version": 1,
       "title": "Maximum total distance under radius and diameter constraints: algorithms, asymptotics, and structure",
-      "abstract": "We present an algorithm that determines a graph with the maximum total distance given order $n$ and radius $r$, with time complexity $O(n^2r)$. The same approach immediately yields a modified algorithm for the corresponding problem on trees of given order and diameter, and also gives an algorithm for clique-rooted trees of given order and diameter. For fixed radius or diameter, we also obtain precise asymptotic estimates for the maximum total distance. We investigate the structure of extremal trees and give examples in which branches have different skeletons and unequal orders. We further conjecture that, for fixed diameter $d$ and sufficiently large order $n$, the maximum total distance is attained by a tree when $d$ is even and by a clique-rooted tree when $d$ is odd. Together with our algorithms, this conjecture would yield a practical resolution of the problem of Plesník for sufficiently large order. We obtain such a resolution for the radius variant and for the diameter problem at small order.",
+      "abstract": "We present an algorithm that determines a graph with the maximum total distance given order $n$ and radius $r$, with time complexity $O(n^2r)$. The same approach immediately yields a modified algorithm for the corresponding problem on trees of given order and diameter, and also gives an algorithm for clique-rooted trees of given order and diameter. For fixed radius or diameter, we also obtain precise asymptotic estimates for the maximum total distance. We investigate the structure of extremal trees and give examples in which branches have different skeletons and unequal orders. We further conjecture that, for fixed diameter $d$ and sufficiently large order $n$, the maximum total distance is attained by a tree when $d$ is even and by a clique-rooted tree when $d$ is odd. Together with our algorithms, this conjecture would yield a practical resolution of the problem of Plesn\\'ık for sufficiently large order. We obtain such a resolution for the radius variant and for the diameter problem at small order.",
       "authors": [
         "Stijn Cambie",
         "Jorik Jooken",
@@ -6404,11 +6645,13 @@
         "math.CO"
       ],
       "primary_category": "math.CO",
-      "published": "2026-11-30T17:03:39Z",
-      "updated": "2026-11-30T17:03:39Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41641",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41640",
@@ -6426,13 +6669,15 @@
         "cs.RO"
       ],
       "primary_category": "cs.CL",
-      "published": "2026-11-30T17:03:14Z",
-      "updated": "2026-11-30T17:03:14Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41640",
       "topics": [
         "astrophysics"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41639",
@@ -6450,13 +6695,15 @@
         "stat.AP"
       ],
       "primary_category": "stat.ME",
-      "published": "2026-11-30T17:02:56Z",
-      "updated": "2026-11-30T17:02:56Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41639",
       "topics": [
         "error-correction"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41638",
@@ -6474,11 +6721,13 @@
         "cond-mat.mes-hall"
       ],
       "primary_category": "quant-ph",
-      "published": "2026-11-30T17:02:55Z",
-      "updated": "2026-11-30T17:02:55Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41638",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41637",
@@ -6494,11 +6743,13 @@
         "math.PR"
       ],
       "primary_category": "q-bio.PE",
-      "published": "2026-11-30T17:02:50Z",
-      "updated": "2026-11-30T17:02:50Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41637",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41635",
@@ -6510,14 +6761,17 @@
         "Fabian Heimann"
       ],
       "categories": [
-        "math.NA"
+        "math.NA",
+        "cs.NA"
       ],
       "primary_category": "math.NA",
-      "published": "2026-11-30T17:01:58Z",
-      "updated": "2026-11-30T17:01:58Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41635",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41636",
@@ -6532,13 +6786,15 @@
         "hep-ph"
       ],
       "primary_category": "hep-th",
-      "published": "2026-11-30T17:01:58Z",
-      "updated": "2026-11-30T17:01:58Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41636",
       "topics": [
         "high-energy"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41634",
@@ -6557,11 +6813,13 @@
         "cs.RO"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-11-30T17:01:33Z",
-      "updated": "2026-11-30T17:01:33Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41634",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41633",
@@ -6577,11 +6835,13 @@
         "math.NT"
       ],
       "primary_category": "math.AG",
-      "published": "2026-11-30T17:01:32Z",
-      "updated": "2026-11-30T17:01:32Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41633",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41632",
@@ -6597,11 +6857,13 @@
         "cs.CY"
       ],
       "primary_category": "cs.MA",
-      "published": "2026-11-30T17:00:12Z",
-      "updated": "2026-11-30T17:00:12Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41632",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41631",
@@ -6618,37 +6880,13 @@
         "cs.AI"
       ],
       "primary_category": "cs.HC",
-      "published": "2026-11-30T17:00:09Z",
-      "updated": "2026-11-30T17:00:09Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41631",
       "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2611.41630",
-      "version": 1,
-      "title": "Vortex-Like Patterns in Coupled-Oscillator Networks and Neuronal Networks",
-      "abstract": "The dynamics of brain networks include complex and coordinated spatiotemporal patterns, and it is thus common to model brain dynamics using coupled phase oscillators on networks. They provide an important lens to study vortex-like dynamics in the human brain. Approaches to identify vortices in neuronal dynamics have relied on a geometric picture of the brain, and they have approximated the cortex as a regular grid of plaquettes (i.e., the small regions of a regular lattice), rather than as a network of interconnected regions. The reason for this is that traditional approaches to identify vortices rely on a regular organization of plaquettes. In this paper, we introduce a framework that is based on discrete Hodge theory to identify and quantify the amount of vortex-like dynamics on networks with general undirected topologies. We evaluate our approach, in which we calculate a generalized notion of vorticity that we call \\emph{Hodge vorticity}, using Monte-Carlo (MC) simulations of the XY model on a two-dimensional square lattice, MC simulations on structural brain networks of different sizes, and comparisons of} our results with a traditional vortex-identification approach. We then apply our vortex-identification approach to human functional neuroimaging data and provide evidence that task-activated dynamics have higher vorticities than the resting state. Finally, we expand the neuroimaging data in eigenmodes of a normalized Hodge Laplacian, and we use them to calculate a measure of the complexity of the dynamics. We thereby illustrate that task-activated vortex-like neuronal dynamics are more complex than resting-state neuronal dynamics.",
-      "authors": [
-        "Ramón Nartallo-Kaluarachchi",
-        "David Beers",
-        "Elvira G. Guzmán",
-        "Gustavo Deco",
-        "Morten L. Kringelbach",
-        "Renaud Lambiotte",
-        "Alain Goriely",
-        "Mason A. Porter"
-      ],
-      "categories": [
-        "q-bio.NC",
-        "cond-mat.stat-mech"
-      ],
-      "primary_category": "q-bio.NC",
-      "published": "2026-11-30T17:00:07Z",
-      "updated": "2026-11-30T17:00:07Z",
-      "link": "https://arxiv.org/abs/2611.41630",
-      "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41629",
@@ -6665,11 +6903,13 @@
         "physics.optics"
       ],
       "primary_category": "physics.optics",
-      "published": "2026-11-30T16:59:38Z",
-      "updated": "2026-11-30T16:59:38Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41629",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41628",
@@ -6685,11 +6925,13 @@
         "physics.ao-ph"
       ],
       "primary_category": "physics.ao-ph",
-      "published": "2026-11-30T16:58:21Z",
-      "updated": "2026-11-30T16:58:21Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41628",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41627",
@@ -6705,11 +6947,13 @@
         "stat.ML"
       ],
       "primary_category": "cs.LG",
-      "published": "2026-11-30T16:58:04Z",
-      "updated": "2026-11-30T16:58:04Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41627",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41626",
@@ -6728,11 +6972,13 @@
         "q-fin.TR"
       ],
       "primary_category": "cs.GT",
-      "published": "2026-11-30T16:57:59Z",
-      "updated": "2026-11-30T16:57:59Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41626",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41625",
@@ -6749,21 +6995,23 @@
         "cond-mat.str-el"
       ],
       "primary_category": "quant-ph",
-      "published": "2026-11-30T16:57:03Z",
-      "updated": "2026-11-30T16:57:03Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41625",
       "topics": [
         "entanglement-steering",
         "hardware",
         "many-body"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41624",
       "version": 1,
       "title": "Drag, lift and torque correlations for monodispersed suspensions of oblate particles in linear shear flow at low Reynolds numbers",
-      "abstract": "The fidelity of unresolved CFD--DEM simulations of particle-laden flows is subordinate to the closures describing the hydrodynamic loads on each particle, yet no closure is currently available for oblate particles in crowded suspensions under linear shear flow at low Reynolds numbers. In this work, particle-resolved lattice Boltzmann simulations were performed on fixed, isotropic random suspensions of oblate ellipsoids of aspect ratio $0.25$, with solid volume fractions from $0.2\\%$ to $15\\%$ and slip Reynolds numbers between $0.1$ and $1$, complemented by isolated oblate simulations. Moving the isolated particle across the domain height allowed the effects of slip and shear to be separated: the force was found to depend on the local slip alone, whereas slip inertia gives rise to a pitching torque agreeing with exact theory. In suspension, the drag retains the $\\cos^2θ$ dependence on the incidence angle of the isolated oblate, but crowding raises the axial resistance more strongly than the transverse one: the face-on to edge-on drag ratio grows from $1.27$ (isolated oblate) to $1.66$ at $φ=15\\%$, an orientation-dependent drag enhancement that conventional spherical voidage corrections fail to capture, even at low solid volume fractions. The lift follows directly from the drag anisotropy without any fitted constant, while crowding affects the viscous Jeffery torque and the inertial pitching torque differently. The resulting closure is anchored on the exact Stokes resistances, to which it reduces as $Re$ and $φ$ approach $0$, requires eleven fitted constants, reproduces the mean drag within $1.7\\%$ for $φ\\ge2\\%$ and is ready to be used in CFD--DEM simulations of particle-laden flows.",
+      "abstract": "The fidelity of unresolved CFD--DEM simulations of particle-laden flows is subordinate to the closures describing the hydrodynamic loads on each particle, yet no closure is currently available for oblate particles in crowded suspensions under linear shear flow at low Reynolds numbers. In this work, particle-resolved lattice Boltzmann simulations were performed on fixed, isotropic random suspensions of oblate ellipsoids of aspect ratio $0.25$, with solid volume fractions from $0.2\\%$ to $15\\%$ and slip Reynolds numbers between $0.1$ and $1$, complemented by isolated oblate simulations. Moving the isolated particle across the domain height allowed the effects of slip and shear to be separated: the force was found to depend on the local slip alone, whereas slip inertia gives rise to a pitching torque agreeing with exact theory. In suspension, the drag retains the $\\cos^2θ$ dependence on the incidence angle of the isolated oblate, but crowding raises the axial resistance more strongly than the transverse one: the face-on to edge-on drag ratio grows from $1.27$ (isolated oblate) to $1.66$ at $ϕ=15\\%$, an orientation-dependent drag enhancement that conventional spherical voidage corrections fail to capture, even at low solid volume fractions. The lift follows directly from the drag anisotropy without any fitted constant, while crowding affects the viscous Jeffery torque and the inertial pitching torque differently. The resulting closure is anchored on the exact Stokes resistances, to which it reduces as $Re$ and $ϕ$ approach $0$, requires eleven fitted constants, reproduces the mean drag within $1.7\\%$ for $ϕ\\ge2\\%$ and is ready to be used in CFD--DEM simulations of particle-laden flows.",
       "authors": [
         "Francesca Zucchelli",
         "Bastien Chopard",
@@ -6774,11 +7022,13 @@
         "physics.flu-dyn"
       ],
       "primary_category": "physics.comp-ph",
-      "published": "2026-11-30T16:56:30Z",
-      "updated": "2026-11-30T16:56:30Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41624",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41623",
@@ -6795,11 +7045,13 @@
         "astro-ph.GA"
       ],
       "primary_category": "astro-ph.HE",
-      "published": "2026-11-30T16:56:21Z",
-      "updated": "2026-11-30T16:56:21Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41623",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41622",
@@ -6816,11 +7068,13 @@
         "q-fin.PR"
       ],
       "primary_category": "q-fin.TR",
-      "published": "2026-11-30T16:55:52Z",
-      "updated": "2026-11-30T16:55:52Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41622",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41621",
@@ -6849,11 +7103,13 @@
         "eess.AS"
       ],
       "primary_category": "cs.SD",
-      "published": "2026-11-30T16:55:51Z",
-      "updated": "2026-11-30T16:55:51Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41621",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41620",
@@ -6872,11 +7128,13 @@
         "astro-ph.SR"
       ],
       "primary_category": "astro-ph.EP",
-      "published": "2026-11-30T16:54:11Z",
-      "updated": "2026-11-30T16:54:11Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41620",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41619",
@@ -6890,11 +7148,13 @@
         "cs.AI"
       ],
       "primary_category": "cs.AI",
-      "published": "2026-11-30T16:52:04Z",
-      "updated": "2026-11-30T16:52:04Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41619",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41618",
@@ -6909,11 +7169,13 @@
         "astro-ph.EP"
       ],
       "primary_category": "astro-ph.EP",
-      "published": "2026-11-30T16:51:50Z",
-      "updated": "2026-11-30T16:51:50Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41618",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41617",
@@ -6929,11 +7191,13 @@
         "math.NT"
       ],
       "primary_category": "math.CO",
-      "published": "2026-11-30T16:51:19Z",
-      "updated": "2026-11-30T16:51:19Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41617",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41616",
@@ -6948,11 +7212,13 @@
         "math.AP"
       ],
       "primary_category": "math.AP",
-      "published": "2026-11-30T16:50:57Z",
-      "updated": "2026-11-30T16:50:57Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41616",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41615",
@@ -6966,11 +7232,13 @@
         "math.AG"
       ],
       "primary_category": "math.AG",
-      "published": "2026-11-30T16:50:09Z",
-      "updated": "2026-11-30T16:50:09Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41615",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41614",
@@ -6983,14 +7251,17 @@
       ],
       "categories": [
         "cs.DM",
-        "math.ST"
+        "math.ST",
+        "stat.TH"
       ],
       "primary_category": "cs.DM",
-      "published": "2026-11-30T16:50:00Z",
-      "updated": "2026-11-30T16:50:00Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41614",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41613",
@@ -7008,11 +7279,13 @@
         "cond-mat.mtrl-sci"
       ],
       "primary_category": "cond-mat.mtrl-sci",
-      "published": "2026-11-30T16:49:46Z",
-      "updated": "2026-11-30T16:49:46Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41613",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41612",
@@ -7032,13 +7305,15 @@
         "cond-mat.supr-con"
       ],
       "primary_category": "cond-mat.supr-con",
-      "published": "2026-11-30T16:49:36Z",
-      "updated": "2026-11-30T16:49:36Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41612",
       "topics": [
         "cond-mat"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41611",
@@ -7052,11 +7327,13 @@
         "math.AP"
       ],
       "primary_category": "math.AP",
-      "published": "2026-11-30T16:49:23Z",
-      "updated": "2026-11-30T16:49:23Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41611",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41610",
@@ -7077,14 +7354,17 @@
       ],
       "categories": [
         "cs.ET",
-        "cs.IT"
+        "cs.IT",
+        "math.IT"
       ],
       "primary_category": "cs.ET",
-      "published": "2026-11-30T16:48:14Z",
-      "updated": "2026-11-30T16:48:14Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41610",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41609",
@@ -7101,11 +7381,13 @@
         "cs.LG"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-11-30T16:47:57Z",
-      "updated": "2026-11-30T16:47:57Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41609",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41608",
@@ -7122,11 +7404,13 @@
         "astro-ph.EP"
       ],
       "primary_category": "astro-ph.SR",
-      "published": "2026-11-30T16:47:48Z",
-      "updated": "2026-11-30T16:47:48Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41608",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41607",
@@ -7140,11 +7424,13 @@
         "hep-th"
       ],
       "primary_category": "hep-th",
-      "published": "2026-11-30T16:47:17Z",
-      "updated": "2026-11-30T16:47:17Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41607",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41606",
@@ -7159,11 +7445,13 @@
         "math.DS"
       ],
       "primary_category": "math.DS",
-      "published": "2026-11-30T16:46:54Z",
-      "updated": "2026-11-30T16:46:54Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41606",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41605",
@@ -7180,11 +7468,13 @@
         "astro-ph.CO"
       ],
       "primary_category": "astro-ph.HE",
-      "published": "2026-11-30T16:46:34Z",
-      "updated": "2026-11-30T16:46:34Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41605",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41604",
@@ -7199,11 +7489,13 @@
         "math.OC"
       ],
       "primary_category": "math.OC",
-      "published": "2026-11-30T16:46:22Z",
-      "updated": "2026-11-30T16:46:22Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41604",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41603",
@@ -7220,11 +7512,13 @@
         "cs.RO"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-11-30T16:45:59Z",
-      "updated": "2026-11-30T16:45:59Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41603",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41602",
@@ -7242,11 +7536,13 @@
         "cs.DS"
       ],
       "primary_category": "cs.DS",
-      "published": "2026-11-30T16:45:41Z",
-      "updated": "2026-11-30T16:45:41Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41602",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41601",
@@ -7262,11 +7558,13 @@
         "math.AG"
       ],
       "primary_category": "math.KT",
-      "published": "2026-11-30T16:45:22Z",
-      "updated": "2026-11-30T16:45:22Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41601",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41600",
@@ -7283,11 +7581,13 @@
         "cs.AI"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-11-30T16:45:15Z",
-      "updated": "2026-11-30T16:45:15Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41600",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41599",
@@ -7306,29 +7606,13 @@
         "cs.CR"
       ],
       "primary_category": "cs.SE",
-      "published": "2026-11-30T16:45:14Z",
-      "updated": "2026-11-30T16:45:14Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41599",
       "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2611.41598",
-      "version": 1,
-      "title": "Infrared bound for the $O(N)$ model with Villain-type interaction on the torus of dimension $d\\geq3$",
-      "abstract": "We prove the long-range order for the $O(N)$ model with Villain-type interaction on the torus with dimension $d\\geq3$ in the low-temperature regime through the infrared bound. When $N=2$, this provides another proof for the long-range order of the Villain model. Our proof is suitable for more general positive definite rotation-invariant kernels on the sphere with some regularity conditions. The proof follows the classical strategy of Fröhlich, Simon and Spencer in 1976, but replaces Fourier analysis on $\\mathbb{R}$ with harmonic analysis on the sphere, where spherical harmonics play the role of the Fourier basis.",
-      "authors": [
-        "Xiao Han"
-      ],
-      "categories": [
-        "math-ph"
-      ],
-      "primary_category": "math-ph",
-      "published": "2026-11-30T16:45:12Z",
-      "updated": "2026-11-30T16:45:12Z",
-      "link": "https://arxiv.org/abs/2611.41598",
-      "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41597",
@@ -7346,11 +7630,13 @@
         "cs.AI"
       ],
       "primary_category": "cs.HC",
-      "published": "2026-11-30T16:45:07Z",
-      "updated": "2026-11-30T16:45:07Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41597",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41596",
@@ -7370,11 +7656,13 @@
         "math.OC"
       ],
       "primary_category": "math.CO",
-      "published": "2026-11-30T16:44:50Z",
-      "updated": "2026-11-30T16:44:50Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41596",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41595",
@@ -7391,11 +7679,13 @@
         "astro-ph.GA"
       ],
       "primary_category": "astro-ph.EP",
-      "published": "2026-11-30T16:44:45Z",
-      "updated": "2026-11-30T16:44:45Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41595",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41594",
@@ -7412,11 +7702,13 @@
         "cs.SE"
       ],
       "primary_category": "cs.SE",
-      "published": "2026-11-30T16:43:59Z",
-      "updated": "2026-11-30T16:43:59Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41594",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41593",
@@ -7436,11 +7728,13 @@
         "cs.CV"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-11-30T16:43:58Z",
-      "updated": "2026-11-30T16:43:58Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41593",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41592",
@@ -7461,13 +7755,15 @@
         "physics.ao-ph"
       ],
       "primary_category": "physics.space-ph",
-      "published": "2026-11-30T16:42:46Z",
-      "updated": "2026-11-30T16:42:46Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41592",
       "topics": [
         "computer-ai"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41591",
@@ -7490,11 +7786,13 @@
         "cs.AI"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-11-30T16:42:29Z",
-      "updated": "2026-11-30T16:42:29Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41591",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41590",
@@ -7511,13 +7809,15 @@
         "physics.med-ph"
       ],
       "primary_category": "physics.med-ph",
-      "published": "2026-11-30T16:42:21Z",
-      "updated": "2026-11-30T16:42:21Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41590",
       "topics": [
         "medicine"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41589",
@@ -7533,11 +7833,13 @@
         "cs.CV"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-11-30T16:41:50Z",
-      "updated": "2026-11-30T16:41:50Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41589",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41588",
@@ -7552,11 +7854,13 @@
         "cs.AI"
       ],
       "primary_category": "cs.LG",
-      "published": "2026-11-30T16:39:58Z",
-      "updated": "2026-11-30T16:39:58Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41588",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41587",
@@ -7572,11 +7876,13 @@
         "math.NT"
       ],
       "primary_category": "math.CO",
-      "published": "2026-11-30T16:39:47Z",
-      "updated": "2026-11-30T16:39:47Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41587",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41586",
@@ -7592,13 +7898,15 @@
         "quant-ph"
       ],
       "primary_category": "quant-ph",
-      "published": "2026-11-30T16:39:22Z",
-      "updated": "2026-11-30T16:39:22Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41586",
       "topics": [
         "optics-optomechanics"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41585",
@@ -7615,11 +7923,13 @@
         "math.AG"
       ],
       "primary_category": "math.AG",
-      "published": "2026-11-30T16:38:59Z",
-      "updated": "2026-11-30T16:38:59Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41585",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41583",
@@ -7639,11 +7949,13 @@
         "eess.IV"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-11-30T16:38:48Z",
-      "updated": "2026-11-30T16:38:48Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41583",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41584",
@@ -7659,11 +7971,13 @@
         "math.FA"
       ],
       "primary_category": "math.PR",
-      "published": "2026-11-30T16:38:48Z",
-      "updated": "2026-11-30T16:38:48Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41584",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41582",
@@ -7681,11 +7995,13 @@
         "cs.LG"
       ],
       "primary_category": "cs.LG",
-      "published": "2026-11-30T16:38:30Z",
-      "updated": "2026-11-30T16:38:30Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41582",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41581",
@@ -7702,13 +8018,15 @@
         "hep-ph"
       ],
       "primary_category": "astro-ph.CO",
-      "published": "2026-11-30T16:38:26Z",
-      "updated": "2026-11-30T16:38:26Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41581",
       "topics": [
         "astrophysics"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41580",
@@ -7732,11 +8050,13 @@
         "cs.AI"
       ],
       "primary_category": "cs.AI",
-      "published": "2026-11-30T16:38:12Z",
-      "updated": "2026-11-30T16:38:12Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41580",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41579",
@@ -7753,60 +8073,15 @@
         "q-bio.QM"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-11-30T16:37:50Z",
-      "updated": "2026-11-30T16:37:50Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41579",
       "topics": [
         "computer-ai"
       ],
-      "doi": ""
-    },
-    {
-      "id": "2611.41578",
-      "version": 1,
-      "title": "From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation",
-      "abstract": "Next Point-of-Interest (POI) recommendation is a fundamental task in location-based services. Recently, large language model (LLM)-based generative methods have shown promising progress. However, existing LLM-based methods often overlook POI categories as direct carriers of user mobility intents and neglect collaborative semantics between users and POIs, leading to a disconnect between users' mobility intents and their behavioral patterns. To address this issue, we propose AlignGPR, a progressive collaborative-semantic aligned framework for LLM-based generative POI recommendation, which captures the deep semantic association of POI category $\\rightarrow$ mobility intent $\\rightarrow$ behavioral pattern. AlignGPR introduces Dual Category-Collaborative Tokenization to encode category knowledge and collaborative signals into POI and user semantic identifiers (SIDs) via residual quantization. The resulting SID prefixes largely preserve category semantics, while collaborative signals enable fine-grained discrimination for autoregressive generation from user intent to specific POIs. AlignGPR further introduces Progressive Multi-level LLM Alignment, which extends the LLM vocabulary with SIDs and progressively aligns the LLM through concept-level index-language grounding, knowledge-level trajectory preference understanding, and task-level generative POI prediction. Experiments on three real-world datasets show that AlignGPR consistently outperforms the strongest baseline, improving MRR by up to 15.99% with only supervised fine-tuning on a 1.5B LLM.",
-      "authors": [
-        "Yuxi Huang",
-        "Silin Zhou",
-        "Wenwen Zhao",
-        "Shen Gao",
-        "Shuo Shang"
-      ],
-      "categories": [
-        "cs.IR",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "primary_category": "cs.IR",
-      "published": "2026-11-30T16:37:47Z",
-      "updated": "2026-11-30T16:37:47Z",
-      "link": "https://arxiv.org/abs/2611.41578",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2611.41577",
-      "version": 1,
-      "title": "A Partial Correlation Spike-and-Slab Estimator for Sparse Gaussian Graphical Models",
-      "abstract": "We propose the partial correlation spike-and-slab (PCSS) estimator of a sparse Gaussian graphical model, which places a spike-and-slab prior on the partial correlations. Because partial correlations are bounded, the slab can be uniform, leaving a single hyperparameter, while the mixture weight of the slab is inferred from the data. Large partial correlations are then nearly unpenalized, and the estimated graph is invariant to rescaling the variables. We select the hyperparameter so that, when the variables are independent, the estimator favours the empty graph. The selected value depends only on the sample size and the number of variables, so a single fit suffices. Under a weak-coupling condition, and from an initial estimate that separates true edges from other pairs, the fitting algorithm recovers the support with errors bounded by a multiple of the sampling error that does not depend on the hyperparameter. In simulations on three random graph models, wherever PCSS recovers part of the support, its precision stays above 0.97, and none of six other estimators has both higher precision and higher recall. PCSS is implemented in the Julia package PartialCorrelationSpikeSlab.jl.",
-      "authors": [
-        "Bautista Arenaza",
-        "Inés Samengo",
-        "Sebastián Risau-Gusman"
-      ],
-      "categories": [
-        "stat.ME",
-        "math.ST",
-        "stat.CO",
-        "stat.ML"
-      ],
-      "primary_category": "stat.ME",
-      "published": "2026-11-30T16:37:07Z",
-      "updated": "2026-11-30T16:37:07Z",
-      "link": "https://arxiv.org/abs/2611.41577",
-      "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41576",
@@ -7823,11 +8098,13 @@
         "cs.CV"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-11-30T16:37:06Z",
-      "updated": "2026-11-30T16:37:06Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41576",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41575",
@@ -7842,11 +8119,13 @@
         "math.PR"
       ],
       "primary_category": "math.PR",
-      "published": "2026-11-30T16:36:48Z",
-      "updated": "2026-11-30T16:36:48Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41575",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41574",
@@ -7864,13 +8143,15 @@
         "cs.HC"
       ],
       "primary_category": "cs.CY",
-      "published": "2026-11-30T16:36:17Z",
-      "updated": "2026-11-30T16:36:17Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41574",
       "topics": [
         "computer-ai"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41573",
@@ -7887,11 +8168,13 @@
         "cond-mat.soft"
       ],
       "primary_category": "astro-ph.EP",
-      "published": "2026-11-30T16:35:35Z",
-      "updated": "2026-11-30T16:35:35Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41573",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41572",
@@ -7908,11 +8191,13 @@
         "cs.LG"
       ],
       "primary_category": "cs.NE",
-      "published": "2026-11-30T16:35:04Z",
-      "updated": "2026-11-30T16:35:04Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41572",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41571",
@@ -7928,14 +8213,16 @@
         "quant-ph"
       ],
       "primary_category": "quant-ph",
-      "published": "2026-11-30T16:34:35Z",
-      "updated": "2026-11-30T16:34:35Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41571",
       "topics": [
         "optics-optomechanics",
         "entanglement-steering"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41570",
@@ -7951,13 +8238,15 @@
         "hep-th"
       ],
       "primary_category": "math.CO",
-      "published": "2026-11-30T16:33:31Z",
-      "updated": "2026-11-30T16:33:31Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41570",
       "topics": [
         "astrophysics"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41569",
@@ -7971,14 +8260,17 @@
         "Sukumar Kamalasadan"
       ],
       "categories": [
-        "eess.SY"
+        "eess.SY",
+        "cs.SY"
       ],
       "primary_category": "eess.SY",
-      "published": "2026-11-30T16:33:08Z",
-      "updated": "2026-11-30T16:33:08Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41569",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41568",
@@ -7989,16 +8281,19 @@
         "Tien Dat Vu"
       ],
       "categories": [
-        "eess.SY"
+        "eess.SY",
+        "cs.SY"
       ],
       "primary_category": "eess.SY",
-      "published": "2026-11-30T16:33:05Z",
-      "updated": "2026-11-30T16:33:05Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41568",
       "topics": [
         "computer-ai"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41567",
@@ -8013,13 +8308,15 @@
         "astro-ph.GA"
       ],
       "primary_category": "astro-ph.GA",
-      "published": "2026-11-30T16:32:49Z",
-      "updated": "2026-11-30T16:32:49Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41567",
       "topics": [
         "astrophysics"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41566",
@@ -8038,13 +8335,15 @@
         "cs.CC"
       ],
       "primary_category": "quant-ph",
-      "published": "2026-11-30T16:32:45Z",
-      "updated": "2026-11-30T16:32:45Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41566",
       "topics": [
         "quantum-computing"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41565",
@@ -8067,17 +8366,19 @@
         "cs.AI"
       ],
       "primary_category": "cs.CL",
-      "published": "2026-11-30T16:32:22Z",
-      "updated": "2026-11-30T16:32:22Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41565",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41564",
       "version": 1,
       "title": "Characterisation of Rate-Preserving Perturbations of First-Order Sublinear Differential Equations",
-      "abstract": "We study positive solutions of $x'(t)=-f(x(t))+g(t)$, where $g$ is a nonnegative forcing and $f$ is sublinear at zero. The unperturbed equation has a non-hyperbolic stable equilibrium, and its decay is described by the escape-time transform $F(x)=\\int_x^1 f(u)^{-1}\\,du$. We characterise preservation of this decay rate through the condition $F(x(t))/t\\to1$. When the transformed nonlinearity $\\varphi=f\\circ F^{-1}$ is weakly asymptotic preserving (WAP), we prove necessary and sufficient conditions on $g$: a Cesàro condition, an equivalent finite-window integral condition, and, under a two-sided elasticity hypothesis, an equivalent tail-integral condition. We also characterise simultaneous preservation of the asymptotic behaviour of the solution and its derivative. The proofs use two Cesàro--Tauberian equivalences for monotone functions. Finally, we give checkable sufficient conditions for WAP in terms of $Q=ff''/(f')^2$ and construct examples showing how the characterisation changes when the structural hypotheses fail.",
+      "abstract": "We study positive solutions of $x'(t)=-f(x(t))+g(t)$, where $g$ is a nonnegative forcing and $f$ is sublinear at zero. The unperturbed equation has a non-hyperbolic stable equilibrium, and its decay is described by the escape-time transform $F(x)=\\int_x^1 f(u)^{-1}\\,du$. We characterise preservation of this decay rate through the condition $F(x(t))/t\\to1$. When the transformed nonlinearity $φ=f\\circ F^{-1}$ is weakly asymptotic preserving (WAP), we prove necessary and sufficient conditions on $g$: a Cesàro condition, an equivalent finite-window integral condition, and, under a two-sided elasticity hypothesis, an equivalent tail-integral condition. We also characterise simultaneous preservation of the asymptotic behaviour of the solution and its derivative. The proofs use two Cesàro--Tauberian equivalences for monotone functions. Finally, we give checkable sufficient conditions for WAP in terms of $Q=ff''/(f')^2$ and construct examples showing how the characterisation changes when the structural hypotheses fail.",
       "authors": [
         "John A. D. Appleby",
         "Subham Pal"
@@ -8086,11 +8387,13 @@
         "math.CA"
       ],
       "primary_category": "math.CA",
-      "published": "2026-11-30T16:32:10Z",
-      "updated": "2026-11-30T16:32:10Z",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.41564",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2611.41563",
@@ -45399,6 +45702,107 @@
       "published_date_precision": "day",
       "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.11015",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.34442",
+      "version": 1,
+      "title": "The Weak Negotiation Function",
+      "abstract": "Subgame-perfect equilibria (SPEs) constitute a refinement of Nash equilibria, where the players are not allowed to resort to non-credible threats to discourage deviations. In graph games equipped with a broad class of objectives, SPEs are captured by a tool called the negotiation function. After giving a quick overview of what has already been achieved using this tool, we define a variant of it: the weak negotiation function. We show that weak SPEs, a standard relaxation of SPEs, can be captured by the weak negotiation function exactly like SPEs are captured by the negotiation function. This characterisation yields a new computational result: deciding whether a given game contains a weak SPE where each player's payoff lies in a given interval is an NP-complete problem if the game has mean-payoff objectives. The proof reuses many arguments from its SPE counterpart, demonstrating the robustness of the tool. We also use the weak negotiation function to present a new proof, significantly shorter than the known one, of the existence of weak SPEs in mean-payoff games. We argue that those new techniques should be reusable in other settings, in particular to prove an open conjecture about the existence of randomised $ε$-SPEs in mean-payoff games.",
+      "authors": [
+        "Léonard Brice"
+      ],
+      "categories": [
+        "cs.GT"
+      ],
+      "primary_category": "cs.GT",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.34442",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.34051",
+      "version": 1,
+      "title": "KDA+: Understanding and Mitigating Recurrent State Instability",
+      "abstract": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry between reading and modification directions during erasure, which yields non-normal erase operators whose directional gains accumulate across tokens, triggering exponential state growth even without new writes. To resolve this, we draw on the symmetric delta update of Kimi Delta Attention (KDA) to develop KDA+, which introduces independent channel-wise erase and write gates while preserving non-expansive state propagation and uses decay-regulated residual writing to preserve flexibility. Theoretically, we establish an $O(\\sqrt{T})$ upper bound on recurrent state growth while retaining chunkwise parallel computation. Experiments on 1.6B parameter models show that KDA+ achieves stable training alongside improved long-context retrieval. Compared to GDN-2, it boosts the 128K average RULER score by 6.80 points in the recurrent setting and average accuracy across nine downstream tasks by 0.62 points in the hybrid setting.",
+      "authors": [
+        "Xichong Zhang",
+        "Xixuan Hao",
+        "Zhichen Liu",
+        "Le Zhou",
+        "Zeyu Zhang",
+        "Boyu Chen",
+        "Mingfei Lu",
+        "Zehao Lin",
+        "Bo Tang",
+        "Yonggang Zhang",
+        "Linyun Liu",
+        "Feiyu Xiong",
+        "Jianlin Su",
+        "Zhiyu Li"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.34051",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.28973",
+      "version": 1,
+      "title": "Handed Ultrafast Dynamics in Chiral Cyanine Nanotubes",
+      "abstract": "We detect helicity-dependent excited state relaxation in a chiral exciton system. Using L-histidine as a chiral inducer, we prepared unbundled, double-walled J-aggregrate nanotubes of an amphiphilic cyanine dye with a net handedness, which gives a large circular dichroism dissymmetry factor ($g_{abs} = 3.6 \\times 10^{-2}$). With two-dimensional electronic spectroscopy and circularly polarized pump pulses, we find that the relaxation rates of longitudinal excitons depend on pump helicity (4.5 $ps^{-1}$ for $\\langle \\textit{RRXX} \\rangle$ vs 6 $ps^{-1}$ for $\\langle \\textit{LLXX} \\rangle$, a difference of about 30%) and is the same in the inner and outer tubes. Transverse excitons show no significant dependence. Chirality and pump helicity therefore bias exciton relaxation on the femtosecond timescale for excitons delocalized along the helical structure.",
+      "authors": [
+        "Indranil Ghosh",
+        "Keerthi Vaasan Mani",
+        "Caitlin C. Bellora",
+        "Gregory S. Engel"
+      ],
+      "categories": [
+        "physics.chem-ph",
+        "physics.optics",
+        "quant-ph"
+      ],
+      "primary_category": "physics.chem-ph",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.28973",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.27280",
+      "version": 1,
+      "title": "Bridging Badiou's Gaps: Topos Theory and the Bodies of Mathematical Expression",
+      "abstract": "This article develops a second stage of an argument begun in 2013, revisiting Alain Badiou's use of topos theory in Being and Event and Logics of Worlds. The previous article diagnosed Badiou's reduction of topos theory to its atomistic, localic form as the scientific scapegoat in his attack on 'democratic materialism' (arXiv:1301.1203). Now I ask what follows when this logicist illusion is dispelled and the categorical alternative is taken seriously, particularly with respect to forcing, semantic expression, and subjectification that constitute the key elements of Badiou's earlier work. I thus reconstruct Badiou's own arguments in a corrected form, while transferring them to a categorical framework. The aim is not to introduce new mathematical results, but to identify what is conceptually lost through their reduction to set-theoretic formalism. In particular, I describe Cohen's forcing argument in the context of Grothendieck topoi and Kripke-Joyal semantics, thereby explicating the geometric structures implicit in Badiou's thinking. This reconstruction further brings into view a different way of understanding Badiou's concepts of subject, body, and change. Rather than treating a topos as merely a formal container for mathematical objects, I propose reading it as a body of mathematical expression, aligning with Johnstone's characterization of a topos as a 'universe of discourse'. At the same time, the geometrization of logic allows Badiou's own four-fold typology of change - when applied to topos theory itself as a mathematical 'event' - to be anchored to various historical definitions of a topos. In this way, the article bridges Badiou's two major works while clarifying how his own limited expression of mathematical formalism embodies his 'dialectical', ultimately singular concept of the event, and the way it clouds his philosophical understanding of locality and temporality.",
+      "authors": [
+        "Antti Veilahti"
+      ],
+      "categories": [
+        "math.CT",
+        "math.HO",
+        "math.LO"
+      ],
+      "primary_category": "math.CT",
+      "published": "2026-11-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-01T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.27280",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
@@ -84700,114 +85104,6 @@
       "published_date_precision": "day",
       "updated": "2026-12-01T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.38673",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.38672",
-      "version": 1,
-      "title": "An Introduction to Discrete Mathematics",
-      "abstract": "This is a rigorous undergraduate-level introduction to discrete mathematics, covering mathematical induction, finite sums and products, elementary number theory, maps and basic enumerative combinatorics. A familiarity with logic and proofs is assumed of the reader. The text is written for a quarter-long course; it will likely be extended with further topics (e.g., equivalence relations, games) as Drexel University introduces the semester schedule. Over 90 exercises (without solutions) are scattered through the text.",
-      "authors": [
-        "Darij Grinberg"
-      ],
-      "categories": [
-        "math.HO",
-        "math.CO",
-        "math.NT"
-      ],
-      "primary_category": "math.HO",
-      "published": "2026-11-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-01T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.38672",
-      "topics": [
-        "mathematics"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.38671",
-      "version": 1,
-      "title": "Stacking-ratio-tuned interlayer coupling in $\\text{EuCu}_2\\text{ZnAs}_2$ and $\\text{Eu}_3\\text{Cu}_4\\text{Zn}_4\\text{As}_6$ intergrowths",
-      "abstract": "Function-oriented materials design increasingly relies on modular construction. Using a bottom-up block-layer (BL) strategy, two layered intergrowth compounds, $\\text{EuCu}_2\\text{ZnAs}_2$ (1212 phase) and $\\text{Eu}_3\\text{Cu}_4\\text{Zn}_4\\text{As}_6$ (3446 phase), are designed and grown from Pb flux. Both structures stack alternating Zintl-type $[\\text{EuZn}_2\\text{As}_2]$ and metallic $[\\text{EuCu}_4\\text{As}_2]$ blocks along the $c$-axis and retain the rhombohedral symmetry ($R\\bar{3}m$) of the Cu-rich parent. Varying the BL stacking ratio from $1:1$ to $1:2$ tunes interlayer magnetic coupling and carrier density. $\\text{EuCu}_2\\text{ZnAs}_2$ orders antiferromagnetically at $T_{\\text{N}} = 22.5\\text{ K}$ and, on further cooling, undergoes an AFM-to-AFM spin reorientation, whereas $\\text{Eu}_3\\text{Cu}_4\\text{Zn}_4\\text{As}_6$ enters a canted AFM state at $T_{\\text{N}} = 20.5\\text{ K}$ that carries a weak ferromagnetic moment arising from inequivalent Eu sublattices. Both compounds show metallic transport dominated by the $[\\text{EuCu}_4\\text{As}_2]$ sublattices, with negative magnetoresistance above $T_{\\text{N}}$ that reverses to a large positive MR in the ordered state; the extra Zintl spacer in the 3446 phase dilutes the carrier concentration and lowers the conductivity. These results establish the block-layer stacking ratio as a direct, disorder-free control parameter for tuning magnetic order and carrier density, and point to a general route to functional magnetic intergrowths.",
-      "authors": [
-        "Zhiyu Zhou",
-        "Xiyu Chen",
-        "Xin-Yu Zhao",
-        "Yaran Duan",
-        "Shiran Tao",
-        "Guang-Han Cao",
-        "Shuai Dong",
-        "Zhi-Cheng Wang"
-      ],
-      "categories": [
-        "cond-mat.mtrl-sci",
-        "cond-mat.str-el"
-      ],
-      "primary_category": "cond-mat.mtrl-sci",
-      "published": "2026-11-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-01T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.38671",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.38670",
-      "version": 1,
-      "title": "Sparse Sufficient Dimension Reduction for Block-Missing Multimodal Data",
-      "abstract": "Integrating multiple data modalities increases predictor dimensionality, highlighting the need for dimension reduction. However, blockwise missingness complicates the application of many dimension reduction methods formulated as generalized eigenvalue problems. We propose a sparse dimension reduction framework for block-missing multimodal data. Our framework uses separate covariance shrinkage to construct method-specific matrices for the corresponding generalized eigenvalue problems, which are subsequently reformulated as penalized regression problems to induce sparsity. We further propose a prediction-based criterion for jointly selecting the covariance shrinkage and solver penalty parameters. Simulation studies across a range of dimension reduction methods, covariance structures, and missingness patterns demonstrate improved performance in both dimension reduction and variable selection. Finally, we apply the proposed framework to data from the Alzheimer's Disease Neuroimaging Initiative (ADNI) to illustrate its practical utility.",
-      "authors": [
-        "Kim Jiyeop",
-        "Seung Jun Shin"
-      ],
-      "categories": [
-        "stat.ME"
-      ],
-      "primary_category": "stat.ME",
-      "published": "2026-11-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-01T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.38670",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.38669",
-      "version": 1,
-      "title": "Pruned or Rewritten? Tracing Declarations Across Three Versions of a 17-Million-Line Lean Proof of the Riemann Hypothesis, Based on Eduinformatics",
-      "abstract": "A Lean 4 proof of the Riemann Hypothesis was released on 20 November 2026 with 175,187 files and 17.4 million lines. Within a week it existed in three versions: the original release, a branch consolidated by volunteers (47,885 modules, 14.6 million lines), and a condensed rewriting that became the community's main line (802 files, 0.48 million lines, 2.8% of the original). We ask whether the reduction came from pruning or from rewriting, and how far pruning alone could have gone. Using compiled indexes and declaration-level dependency graphs, we trace declarations across the versions. Consolidation kept the names: 92% of the consolidated branch's real declarations have a counterpart of the same name in the original. The condensed version shares almost nothing with the consolidated branch: only 47 of its 26,018 real declarations in the dependency graph (0.18%) match one by name and statement, and the nine full names common to all three versions are the fixed statements of the challenge. The declarations dropped were not the unused ones; their use profile is close to that of the whole branch. Removing every declaration of the consolidated branch that is unreachable from the five main theorems would cut its declaration lines by only 2.8% (deleting whole declarations, without changing the others), whereas the condensed version has 2.7% of the reachable lines. At the level of declaration text, the reduction is therefore almost entirely due to rewriting, not to pruning. The condensed version is also organised differently: it separates a library with no counted use of the proof-specific part, whereas the top-level namespaces of the consolidated branch all depend on one another. We discuss what this implies for checking and maintaining very large AI-written formal artifacts.",
-      "authors": [
-        "Kunihiko Takamatsu",
-        "Katsuhiko Murakami",
-        "Sayaka Matsumoto",
-        "Tomohiro Akiyama",
-        "Shimpei Matsumoto",
-        "Katsuyuki Kunida",
-        "Satoshi Takahashi",
-        "Tokuro Matsuo",
-        "Sachio Hirokawa",
-        "Kazuya Tsuruta",
-        "Ryosuke Kozaki",
-        "Shuto Nishida",
-        "Koma Takamatsu",
-        "Ford Lumban Gaol",
-        "Masao Mori"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.LO"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-11-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-01T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.38669",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
