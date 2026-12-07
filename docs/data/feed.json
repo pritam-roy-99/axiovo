@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:55:40.508275+00:00",
+  "generated_at": "2026-12-07T00:06:54.046524+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -60548,6 +60548,150 @@
       "metadata_source": "arXiv OAI-PMH"
     },
     {
+      "id": "2611.41729",
+      "version": 1,
+      "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+      "abstract": "Embodied navigation requires grounded spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning. Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where mode collapse and limited cross-domain generalization remain persistent challenges. We introduce Navigation Code World Model (NavCWM), a training-free framework that decouples semantic path planning from visual rendering through executable 3D scene code. Given causal egocentric observations and a language instruction, its front end synthesizes, visually refines, and verifies a metric scene program against observed views before planning a collision-free path toward the instructed target. This front end drives two interchangeable back ends: frozen video generators steered by untextured 3D proxies and 3D Gaussian Splatting (3DGS) for direct novel-view synthesis. On Target-Bench, NavCWM lifts frozen MiniMax-H3 from 0.277 to 0.503 in weighted overall (WO) score, leading all zero-shot baselines and surpassing the fine-tuned reference (0.478 WO). The same scene code and proxies transfer zero-shot to SolarRenderer (0.496 WO) and EdenLive (0.494 WO). Proxy ablations trace these gains to complete untextured 3D geometry rather than sparse landmarks, single-plane motion, or colored meshes. In real-world indoor and outdoor 3DGS scans, executable spatial memory outperforms episodic memory in long-horizon arrival and enables instruction-driven data generation. To our knowledge, NavCWM is the first code world model for navigation, pointing toward interpretable, verifiable, and renderer-agnostic world representations for mobile robots.",
+      "authors": [
+        "Hongjin Chen",
+        "Liangwei Qin",
+        "Weicheng Feng",
+        "Shaojie Ren",
+        "Jingwen Sun",
+        "Zezhi Liu",
+        "Liang Xu",
+        "Tonghua Su",
+        "Chen Gao",
+        "Yong Li",
+        "Zhibo Chen"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-03T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-04T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.41729",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.41578",
+      "version": 1,
+      "title": "From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation",
+      "abstract": "Next Point-of-Interest (POI) recommendation is a fundamental task in location-based services. Recently, large language model (LLM)-based generative methods have shown promising progress. However, existing LLM-based methods often overlook POI categories as direct carriers of user mobility intents and neglect collaborative semantics between users and POIs, leading to a disconnect between users' mobility intents and their behavioral patterns. To address this issue, we propose AlignGPR, a progressive collaborative-semantic aligned framework for LLM-based generative POI recommendation, which captures the deep semantic association of POI category $\\rightarrow$ mobility intent $\\rightarrow$ behavioral pattern. AlignGPR introduces Dual Category-Collaborative Tokenization to encode category knowledge and collaborative signals into POI and user semantic identifiers (SIDs) via residual quantization. The resulting SID prefixes largely preserve category semantics, while collaborative signals enable fine-grained discrimination for autoregressive generation from user intent to specific POIs. AlignGPR further introduces Progressive Multi-level LLM Alignment, which extends the LLM vocabulary with SIDs and progressively aligns the LLM through concept-level index-language grounding, knowledge-level trajectory preference understanding, and task-level generative POI prediction. Experiments on three real-world datasets show that AlignGPR consistently outperforms the strongest baseline, improving MRR by up to 15.99% with only supervised fine-tuning on a 1.5B LLM.",
+      "authors": [
+        "Yuxi Huang",
+        "Silin Zhou",
+        "Wenwen Zhao",
+        "Shen Gao",
+        "Shuo Shang"
+      ],
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.IR",
+      "published": "2026-12-03T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-04T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.41578",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.41331",
+      "version": 1,
+      "title": "Approximation of sections over real curves",
+      "abstract": "We study approximation of sections over smooth projective real curves for proper flat regular models with smooth, geometrically rationally connected generic fiber. Conjugation-equivariant holomorphic sections defined near the real locus can be approximated on compact subsets of their domains by algebraic sections matching prescribed finite jets. The construction uses holomorphic disk replacement with rational spheres inserted in conjugate pairs. On smooth projective models it gives polynomial degree bounds in the inverse approximation error for fixed approximation and interpolation data. For smooth projective, geometrically rationally connected varieties over function fields of real curves without real points,we obtain a degree isomorphism for zero-cycles. We also give a transfer result for real integral Hodge classes of one-cycles along fibrations with geometrically rationally connected generic fiber.",
+      "authors": [
+        "Peihan Wu"
+      ],
+      "categories": [
+        "math.AG"
+      ],
+      "primary_category": "math.AG",
+      "published": "2026-12-03T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-04T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.41331",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.41031",
+      "version": 1,
+      "title": "Automorphism groups of models of set theory",
+      "abstract": "Assuming the consistency of $\\mathsf{ZF}$, we study the groups that arise as full automorphism groups of models of set theory, both in the presence and in the absence of Foundation. Our principal results are as follows. Theorem A. Let $\\mathsf{Grp}$ be the class of all groups and $\\mathsf{Grp}_{\\mathrm r}$ the class of right-orderable groups. (1) The groups realizable as automorphism groups of models of any of the theories $\\mathsf{ZFC}$, $\\mathsf{ZF}+\\mathsf{LM}$, and $\\mathsf{ZF}+\\mathsf{V=OD}$ are precisely the members of $\\mathsf{Grp}_{\\mathrm r}$ (the corresponding class for $\\mathsf{ZF}$ is strictly larger). Here $\\mathsf{LM}$ is the Leibniz--Mycielski axiom. (2) If $\\mathcal M$ is a model of $\\mathsf{ZF}+\\mathsf{V=OD}$ and $G\\in\\mathsf{Grp}_{\\mathrm r}$, there is $\\mathcal N\\equiv\\mathcal M$ with $\\operatorname{Aut}(\\mathcal N)\\cong G$ such that the canonically interpreted arithmetic structure of $\\mathcal M$ admits an elementary end embedding into that of $\\mathcal N$, preserving all relations induced by parameter-free formulas of set theory. Theorem B. If $κ$ is strongly inaccessible, then for every group $G$ of cardinality less than $κ$, there is a model of $\\mathsf{ZFC}$ without the axiom of Foundation (also known as Regularity) whose cardinality is $κ$ and whose automorphism group is isomorphic to $G$.",
+      "authors": [
+        "Ali Enayat"
+      ],
+      "categories": [
+        "math.LO"
+      ],
+      "primary_category": "math.LO",
+      "published": "2026-12-03T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-04T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.41031",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.40970",
+      "version": 1,
+      "title": "Towards True Multispectral Vision-Language Models for Earth Observation",
+      "abstract": "Vision-language models (VLMs) are highly attractive for Earth Observation (EO), where labeled data are scarce and tasks are diverse, as they allow downstream tasks to be specified in natural language. However, general-purpose VLMs such as dino-txt operate only on RGB inputs, ignoring the rich spectral information captured by EO sensors. Moreover, we show that existing multispectral (MS) EO VLMs perform no better with MS than with RGB inputs alone. To address this, we propose LEO, a multispectral EO VLM. We first train an MS visual backbone aligned with DINOv3 during pretraining, so that its MS features can be interpreted by the frozen dino-txt text encoder without any image-text alignment. We then adapt only the vision-side class projection heads on MS image-text pairs, improving zero-shot classification while preserving dense capabilities. Optionally, a patch loss derived from land-cover maps adds dense guidance, yielding LEO$_\\text{LC}$. On seven MS open-vocabulary semantic segmentation and zero-shot classification datasets, LEO outperforms the best competing method trained without auxiliary semantic guidance by 7.8 points and DOFA-CLIP, the best competing method trained with it, by 3.1 points, while gaining 5.2 points from MS over RGB inputs. LEO$_\\text{LC}$ further extends this lead. Code and models will be released upon acceptance.",
+      "authors": [
+        "Filip Wolf",
+        "Blaž Rolih",
+        "Luka Čehovin Zajc"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-03T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-04T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.40970",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.40722",
+      "version": 1,
+      "title": "FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry",
+      "abstract": "This paper presents FAST-LIVO-RS, a rolling-shutter~(RS) aware direct LiDAR-inertial-visual odometry system that addresses the row-dependent geometric inconsistency arising when RS images are processed under global-shutter~(GS) assumptions. In direct LIVO pipelines, this inconsistency degrades photometric optimization, point-cloud colorization, and robustness under fast motion. To capture intra-frame motion over the RS readout time, FAST-LIVO-RS introduces adaptive state augmentation within a sequential error-state iterated Kalman filter (ESIKF), dynamically inserting clone states during IMU propagation based on estimated angular and linear acceleration to provide a motion-adaptive piecewise-linear trajectory approximation. Building on this representation, a row-consistent direct visual update is formulated through fixed-point row-time projection and Jacobian distribution to clone-segment endpoints, ensuring that each photometric residual is linearized at the correct row-specific camera pose. RS-consistent visual map management keeps patch maintenance and reference-frame updates consistent with row-specific RS geometry rather than single end pose assumptions. We evaluate FAST-LIVO-RS on a self-collected RS dataset and four GrandTour tasks, together with a comparison using synchronized RS and GS cameras and 3D reconstruction. The results show that row-time modeling improves robustness on RS sequences and provides localization and reconstruction quality comparable to FAST-LIVO2 using the synchronized GS camera.",
+      "authors": [
+        "Haoda Zhu",
+        "Xiangyu Hong",
+        "Chunran Zheng",
+        "Haotian Li",
+        "Fu Zhang"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-03T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-04T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.40722",
+      "topics": [],
+      "doi": "10.1109/LRA.2026.3747596",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
       "id": "2612.04355",
       "version": 2,
       "title": "Coalitional Rank Manipulation under Linear Social Influence: Complexity and Approximation",
@@ -89953,149 +90097,6 @@
       "published_date_precision": "day",
       "updated": "2026-12-04T00:00:00Z",
       "link": "https://arxiv.org/abs/2503.11719",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2503.08987",
-      "version": 1,
-      "title": "Multilevel Primary Aim Analyses of Clustered SMARTs: With Applications in Health Policy",
-      "abstract": "In many health policy settings, adaptive interventions target a population of clusters (e.g., schools), with the ultimate intent of impacting outcomes at the level of individuals within the clusters. Health policy researchers can use clustered, sequential, multiple assignment, randomized trials (SMARTs) to answer important scientific questions concerning clustered adaptive interventions. A common primary aim is to compare the mean of a nested, end-of-study outcome between two clustered adaptive interventions. However, existing methods are not suitable when the primary outcome in a clustered SMART is nested and longitudinal (e.g., repeated outcome measures nested within mental healthcare providers, and mental healthcare providers nested within schools). This manuscript proposes a three-level marginal mean modeling and estimation approach for comparing adaptive interventions in a clustered SMART. The proposed method enables policy analysts to answer a wider array of scientific questions in the marginal comparison of clustered adaptive interventions. Further, relative to using an existing two-level method with a nested end-of-study outcome, the proposed method benefits from improved statistical efficiency. With this approach, we examine longitudinal comparisons of adaptive interventions for improving school-based mental healthcare and contrast its performance with existing approaches for studying static end-of-study outcomes. Methods were motivated by the Adaptive School-Based Implementation of CBT (ASIC) study, a clustered SMART designed to construct an adaptive health policy to improve the adoption of evidence-based CBT by mental healthcare professionals in high schools across Michigan.",
-      "authors": [
-        "Gabriel Durham",
-        "Anil Battalahalli",
-        "Amy Kilbourne",
-        "Andrew Quanbeck",
-        "Wenchu Pan",
-        "Tim Lycurgus",
-        "Daniel Almirall"
-      ],
-      "categories": [
-        "stat.ME",
-        "stat.AP"
-      ],
-      "primary_category": "stat.ME",
-      "published": "2026-12-02T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-04T00:00:00Z",
-      "link": "https://arxiv.org/abs/2503.08987",
-      "topics": [],
-      "doi": "10.1214/26-AOAS2200",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2502.10523",
-      "version": 1,
-      "title": "Quantum Mechanics as a Reversible Diffusion Theory",
-      "abstract": "This paper proposes an interpretation of quantum mechanics, relying on the time-symmetric stochastic dynamics of quantum particles and on non-classical probability theory. Our main purpose is to demonstrate that the wave function and its complex conjugate can be interpreted as complex probability distributions in two complex diffusion equations related to non-real forward and backward in time stochastic motions respectively. We say non-real because Schroedinger forward and backward diffusions describe both reversible (real trajectories) and irreversible trajectories (non-real trajectories). The reversible trajectories are the only real trajectories and are given by the intersection of those forward and backward processes. It turns out that if we translate this intersection using set-theoretic language, we are led to a reversible diffusion described by Born rule probabilities. This proposal is useful also for explaining more about the role of complex numbers in quantum mechanics that produces this so-called \"wave-like\" nature of quantum reality. Our perspective also challenges the notion of physical superposition and aims at a derivation of superposition principle not based on the linearity of Schroedinger's equation but relying on pure probability theory. Moreover, it is suggested that, embracing the idea of stochastic processes in quantum theory, explains the reasons for the appearance of classical behavior in large objects, in contrast to the quantum behavior of small ones. In other words, we claim that a combination of a probabilistic and no-ontic view (neither epistemic though) of the wave function with a stochastic hidden-variables approach, may provide some insight into the quantum physical reality and potentially establish the groundwork for a novel interpretation of quantum mechanics.",
-      "authors": [
-        "Charalampos Antonakos"
-      ],
-      "categories": [
-        "quant-ph"
-      ],
-      "primary_category": "quant-ph",
-      "published": "2026-12-02T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-04T00:00:00Z",
-      "link": "https://arxiv.org/abs/2502.10523",
-      "topics": [
-        "foundations",
-        "mathematics"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2501.17250",
-      "version": 1,
-      "title": "Weihrauch problems as containers",
-      "abstract": "We note that Weihrauch problems can be regarded as containers over the category of projective represented spaces and that Weihrauch reductions correspond exactly to container morphisms. We also show that Bauer's extended Weihrauch degrees and the posetal reflection of containers over partition assemblies are equivalent. Using this characterization, we show how a number of operators over Weihrauch degrees, such as the composition product, also arise naturally from the abstract theory of polynomial functors.",
-      "authors": [
-        "Cécilia Pradic",
-        "Ian Price"
-      ],
-      "categories": [
-        "cs.LO",
-        "math.LO"
-      ],
-      "primary_category": "cs.LO",
-      "published": "2026-12-02T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-04T00:00:00Z",
-      "link": "https://arxiv.org/abs/2501.17250",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2501.04159",
-      "version": 1,
-      "title": "Dual Numbers for Arbitrary Order Automatic Differentiation",
-      "abstract": "We present DNAOAD-FPM, a modern Fortran package for univariate automatic differentiation with arbitrary-order dual numbers. Its complex-valued components store ordinary derivatives through a user-selected order within a compiled capacity. A generic composition routine computes all requested orders using one table of partial Bell polynomials per composition. For $\\exp(\\sin x)$ at $x=0.5$, DNAOAD-FPM had lower median evaluation times at the tested orders through 8, and ADOL-C's higher-order forward sweep with a reused tape had lower medians at the tested orders from 12 to 24. Two applications illustrate how dual results pass between routines. In the first, a Newton--Raphson solver for Kepler's equation returns the dual eccentric anomaly to a routine that computes orbital position. Checking every active residual component prevents premature termination at a converged scalar root. An eighth-order expansion met a position tolerance of $10^{-12}$ times the semimajor axis at all 256 query points at each of two centers. Including construction, the ratio of direct scalar solution time to expansion time ranged from 1.03 to 3.33 across the two centers and two compilers. In the second application, a geometry routine returns an orthonormal frame attached to the coupler of a spherical four-bar linkage. A single evaluation of this frame through order eight supplies the coupler's angular velocity and its first seven time derivatives. All components through angular snap reproduce published values to their reported precision. At the tested configuration, the four higher-order vectors agree with an independent calculation to within $1.2\\times10^{-15}$ in relative Euclidean norm.",
-      "authors": [
-        "F. Peñuñuri",
-        "K. B. Cantún-Avila",
-        "R. Peón-Escalante"
-      ],
-      "categories": [
-        "math.NA",
-        "cs.NA"
-      ],
-      "primary_category": "math.NA",
-      "published": "2026-12-02T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-04T00:00:00Z",
-      "link": "https://arxiv.org/abs/2501.04159",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2412.04410",
-      "version": 1,
-      "title": "Spin distribution of fission fragments involving transverse vibrational modes",
-      "abstract": "We present a closed-form analytical description of fragment spin distributions in low-energy neutron-induced and spontaneous fission. We assume that the fragment spins and relative orbital angular momentum arise from zero-point bending and wriggling oscillations of the prefragments near the scission point. The model yields the joint spin distribution, the spin distribution for each fragment, and its mean value. Fragment moments of inertia are estimated with a hydrodynamic model using nonequilibrium scission deformations inferred from prompt-neutron multiplicities. For $^{232}\\mathrm{Th}(n,f)$, $^{238}\\mathrm{U}(n,f)$, and spontaneous fission of $^{252}\\mathrm{Cf}$, the calculated mean spins reproduce the observed scale and sawtooth dependence on fragment mass. The zero-point approximation concerns the population of the two transverse modes and is compatible with dissipation during the descent from saddle to scission.",
-      "authors": [
-        "D. E. Lyubashevsky",
-        "A. A. Pisklyukov",
-        "Yu. D. Shcherbina",
-        "T. Yu. Shashkina",
-        "P. V. Kostryukov"
-      ],
-      "categories": [
-        "nucl-th",
-        "nucl-ex"
-      ],
-      "primary_category": "nucl-th",
-      "published": "2026-12-02T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-04T00:00:00Z",
-      "link": "https://arxiv.org/abs/2412.04410",
-      "topics": [
-        "open-systems"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2410.08401",
-      "version": 1,
-      "title": "Gan--Gross--Prasad cycles and derivatives of $p$-adic $L$-functions",
-      "abstract": "We study the p-adic analogue of the arithmetic Gan-Gross-Prasad (GGP) conjectures for unitary groups. Let $Π$ be a conjugate-selfdual cuspidal automorphic representation of GL_{n} x GL_{n+1} over a CM field, which is algebraic of minimal regular weight at infinity. We first show the rationality of twists of the ratio of L-values of $Π$ appearing in the GGP conjectures. Then, when $Π$ is p-ordinary at a prime p, we construct a cyclotomic p-adic L-function $L_p(M_Π)$ interpolating those twists. Finally, under some local assumptions, we prove a precise formula relating the first derivative of $L_p(M_Π)$ to the p-adic heights of Selmer classes arising from arithmetic diagonal cycles on unitary Shimura varieties. We deduce applications to the p-adic Beilinson-Bloch-Kato conjecture for the motive attached to $Π$. All proofs are based on some relative-trace formulas in p-adic coefficients.",
-      "authors": [
-        "Daniel Disegni",
-        "Wei Zhang"
-      ],
-      "categories": [
-        "math.NT"
-      ],
-      "primary_category": "math.NT",
-      "published": "2026-12-02T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-04T00:00:00Z",
-      "link": "https://arxiv.org/abs/2410.08401",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
