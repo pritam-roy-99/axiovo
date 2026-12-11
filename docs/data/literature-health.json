@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T08:58:55.962280+00:00",
+  "checked_at": "2026-12-11T06:01:45.691969+00:00",
   "warning": "Completeness is proved only for named source windows. No source-wide recall is asserted.",
   "arxiv": {
     "status": "recent_window_verified",
     "scope": "UTC submission dates; certified against arXiv Atom totalResults captured during harvesting",
-    "verified_days": 215,
-    "verified_latest": "2026-12-09",
+    "verified_days": 218,
+    "verified_latest": "2026-12-10",
     "checked_recent_closed_days": 21,
     "missing_recent_dates": [],
     "invalid_shards": [],
@@ -16,19 +16,19 @@
   },
   "biorxiv": {
     "status": "window_verified",
-    "official_window_total": 1012,
-    "paginated_records": 1012,
+    "official_window_total": 1132,
+    "paginated_records": 1132,
     "cached_unique_records": 5000,
     "requested_from": "2026-12-06",
     "requested_through": "2026-12-10",
-    "last_success": "2026-12-10T08:16:02.143719+00:00",
+    "last_success": "2026-12-10T19:58:40.257770+00:00",
     "not_a_full_archive": true
   },
   "chemrxiv": {
     "status": "prefix_incomplete",
     "cached_unique_records": 3000,
     "prefix_pages_checked": 8,
-    "last_success": "2026-12-10T08:16:42.915494+00:00",
+    "last_success": "2026-12-11T02:01:46.944707+00:00",
     "scope": "Crossref ChemRxiv DOI-prefix results; not official full ChemRxiv totals",
     "not_a_full_archive": true
   }
