@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:43:03.635543+00:00",
+  "generated_at": "2026-12-11T18:01:09.414684+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -63382,99 +63382,6 @@
       "doi": ""
     },
     {
-      "id": "2612.14489",
-      "version": 1,
-      "title": "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection",
-      "abstract": "Distillation from large pretrained vision transformers (ViTs) has made compact ViT backbones competitive for real-time object detection. Yet among the real-time DETRs we compare, ViT-based models tend to lag behind their CNN-based counterparts on small objects at comparable overall accuracy. This gap motivates us to rethink the feature hierarchy of compact ViTs, given the importance of multi-scale representations, particularly high-resolution features, for small-object detection. We introduce H2-DETR, a real-time detector built upon a hierarchical hybrid ViT backbone, which learns fine-scale features directly through high-resolution convolutions and uses global self-attention at coarser resolutions to capture context efficiently. To distill this multi-scale backbone from a plain ViT teacher operating on a single spatial grid, we interpolate features from multiple backbone stages to a common spatial resolution and jointly align them with those of the teacher. On VisDrone, where small objects predominate, the small and medium variants improve AP over ECDet by 3.0 and 3.6 points, respectively. H2-DETR establishes a new state of the art in real-time object detection on COCO. With Objects365 pretraining, H2-DETR improves COCO small-object AP (AP$_S$) over ECDet by 2.1--3.0 points across four model sizes. Notably, H2-DETR-X achieves 61.0 box AP on COCO, surpassing RF-DETR-2X by 0.9 points with only 41% as many parameters and 1.68$\\times$ faster inference speed. It also achieves 51.1 mask AP on COCO instance segmentation, surpassing all existing real-time methods.Code and pretrained models are available at https://intellindust-ai-lab.github.io/projects/H2-DETR/.",
-      "authors": [
-        "Longfei Liu",
-        "Yuting Li",
-        "Zhe Feng",
-        "Ke Ye",
-        "Shixiong Kai",
-        "Dexiong Chen",
-        "Weiran Huang",
-        "Xuanlong Yu",
-        "Xi Shen"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-09T07:24:32Z",
-      "updated": "2026-12-09T07:24:32Z",
-      "link": "https://arxiv.org/abs/2612.14489",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.14488",
-      "version": 1,
-      "title": "ViewLA: Recovering Frozen VLA Performance through Active Camera Control",
-      "abstract": "Vision-language-action (VLA) policies can fail familiar manipulation tasks when camera orientation or focal length changes. We propose ViewLA, a camera control framework that recovers task performance by aligning observations with the training camera geometry while keeping the VLA policy frozen. Assuming known training camera parameters and a fixed camera center, ViewLA uses the robot as a geometric reference. A lightweight prediction module reuses frozen VLA features to estimate image keypoint locations and a focal length correction factor, while proprioception provides the corresponding 3D keypoint positions. These measurements guide pan, tilt, and zoom control through PreAlign before manipulation and ChunkAlign during execution. Experiments with VLA policies across LIBERO suites show the highest average success for each policy under combined rotation and focal length perturbations, reaching 92.6-96.2% compared with 21.7-88.1% without correction. Through physical recapture, ViewLA also recovers task performance when both the gripper and target object are initially outside the external camera's field of view. These results show that active camera control can improve the robustness of frozen VLA policies.",
-      "authors": [
-        "Woojin Jang",
-        "Seojin Ji",
-        "Junseo Park",
-        "Seungchan Kim",
-        "Hyung-Sin Kim"
-      ],
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-12-09T07:23:49Z",
-      "updated": "2026-12-09T07:23:49Z",
-      "link": "https://arxiv.org/abs/2612.14488",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.14487",
-      "version": 1,
-      "title": "Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation",
-      "abstract": "Heart-rate (HR) feedback is widely used to regulate running intensity, yet runners may still exceed prescribed intensity during low-intensity training. Conventional wearables present physiological and pacing information but leave runners to interpret it and execute pace changes, creating an experience-dependent feedback-to-action gap. We present a closed-loop, HR-adaptive humanoid pacing system that converts physiological feedback into a physical pace reference that runners can directly follow. The system measures ECG, estimates HR relative to an individualized target zone, and uses a model-informed PI controller to adjust the speed of a Unitree G1. By following the robot, the runner closes a physiological loop in which HR drives robot pacing and the resulting response is fed back to the controller. We evaluated the system in a within-subject field study with 16 participants. Both conditions provided the same visual HR feedback and auditory pacing cues; robot-mediated regulation (R-HR) additionally provided a moving physical pace reference, compared with smartphone-based self-regulation (self-HR). Outcomes included target-zone tracking, cognitive load, immersion, and system acceptance. Compared with self-HR, R-HR increased time in the target HR zone by 23.1 percentage points and reduced target-zone RMSE by 4.89 bpm. R-HR reached the target zone more slowly but reduced HR overshoot and improved post-entry tracking. It also reduced cognitive load by 1.69 points on a seven-point scale, while immersion and system acceptance did not differ significantly. These findings suggest that adding a physical robotic pace reference to digital guidance can improve target-HR regulation and reduce the effort required to translate feedback into running actions.",
-      "authors": [
-        "Jinghao Huang",
-        "Haozhe Li",
-        "Mary Lin",
-        "Jiyao Wang",
-        "Dengbo He"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.HC"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-12-09T07:23:37Z",
-      "updated": "2026-12-09T07:23:37Z",
-      "link": "https://arxiv.org/abs/2612.14487",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.14486",
-      "version": 1,
-      "title": "When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions",
-      "abstract": "Training a neural forecaster with a hindsight teacher -- refining a sparse latent code from realized future targets while an amortized encoder predicts it from history -- instantiates privileged-information learning in time series. We test whether this improves deployed commodity futures forecasts or yields valid latent factors across 15 public daily futures markets (2007-2026; 3 development, 12 transfer) using purged splits, matched direct controls, and exact diagnostics. On copper, WTI, and gold, revealing targets cuts reconstruction RMSE by 67.6-74.8% (within 1.22-1.47% of the convex optimum). At deployment, matched direct supervision beats the compact teacher in 8/9 historical cells, persistence beats both in all 18 historical and 2026 cells, and zeroing the code lowers error in 7/9 historical and 9/9 later cells. Benchmark choices reverse rankings: the teacher beats joint-channel patch attention in 9/9 cells but loses to channel-independent patches in 9/9, and expanding the Ridge grid flips wins from 4/9 to 0/9. Factor audits fail out of sample (axis r=0.166-0.189; WTI inventory r=0.079, [-0.033, 0.191]; sign flips across refits). Across 12 transfer markets (756 fits), a +0.25% edge vanishes under shrinkage (-0.004%), trailing persistence by 6.16%. In a 421,075-parameter dual-LSTM, a +22.22% WTI gain flips to -4.71% under amplitude matching; joint calibration leaves +8.30% in WTI but -0.31% across 216 transfer fits. On 5,472 protected 2026 outcomes, a pooled model (+0.19% excess RMSE) and Chronos-Bolt-Tiny (+8.22%) trail persistence, and Hansen's MCS eliminates both compact arms and Chronos-Bolt-Tiny (p=0.0070). A synthetic experiment reconciles these results via SNR reversal below R^2_true approx 0.01 and parallel-bypass starvation alongside a 75-89% oracle mirage.",
-      "authors": [
-        "Abhijit Gupta"
-      ],
-      "categories": [
-        "cs.CE",
-        "cs.LG",
-        "econ.EM",
-        "q-fin.ST",
-        "stat.AP"
-      ],
-      "primary_category": "cs.CE",
-      "published": "2026-12-09T07:22:23Z",
-      "updated": "2026-12-09T07:22:23Z",
-      "link": "https://arxiv.org/abs/2612.14486",
-      "topics": [],
-      "doi": ""
-    },
-    {
       "id": "2612.14455",
       "version": 2,
       "title": "EXSM: A Compiled Physical Self-Model Framework for Embodied Foundation Models",
@@ -63765,6 +63672,107 @@
       "link": "https://arxiv.org/abs/2612.15606",
       "topics": [],
       "doi": ""
+    },
+    {
+      "id": "2612.14489",
+      "version": 1,
+      "title": "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection",
+      "abstract": "Distillation from large pretrained vision transformers (ViTs) has made compact ViT backbones competitive for real-time object detection. Yet among the real-time DETRs we compare, ViT-based models tend to lag behind their CNN-based counterparts on small objects at comparable overall accuracy. This gap motivates us to rethink the feature hierarchy of compact ViTs, given the importance of multi-scale representations, particularly high-resolution features, for small-object detection. We introduce H2-DETR, a real-time detector built upon a hierarchical hybrid ViT backbone, which learns fine-scale features directly through high-resolution convolutions and uses global self-attention at coarser resolutions to capture context efficiently. To distill this multi-scale backbone from a plain ViT teacher operating on a single spatial grid, we interpolate features from multiple backbone stages to a common spatial resolution and jointly align them with those of the teacher. On VisDrone, where small objects predominate, the small and medium variants improve AP over ECDet by 3.0 and 3.6 points, respectively. H2-DETR establishes a new state of the art in real-time object detection on COCO. With Objects365 pretraining, H2-DETR improves COCO small-object AP (AP$_S$) over ECDet by 2.1--3.0 points across four model sizes. Notably, H2-DETR-X achieves 61.0 box AP on COCO, surpassing RF-DETR-2X by 0.9 points with only 41% as many parameters and 1.68$\\times$ faster inference speed. It also achieves 51.1 mask AP on COCO instance segmentation, surpassing all existing real-time methods.Code and pretrained models are available at https://intellindust-ai-lab.github.io/projects/H2-DETR/.",
+      "authors": [
+        "Longfei Liu",
+        "Yuting Li",
+        "Zhe Feng",
+        "Ke Ye",
+        "Shixiong Kai",
+        "Dexiong Chen",
+        "Weiran Huang",
+        "Xuanlong Yu",
+        "Xi Shen"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-09T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-10T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.14489",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.14488",
+      "version": 1,
+      "title": "ViewLA: Recovering Frozen VLA Performance through Active Camera Control",
+      "abstract": "Vision-language-action (VLA) policies can fail familiar manipulation tasks when camera orientation or focal length changes. We propose ViewLA, a camera control framework that recovers task performance by aligning observations with the training camera geometry while keeping the VLA policy frozen. Assuming known training camera parameters and a fixed camera center, ViewLA uses the robot as a geometric reference. A lightweight prediction module reuses frozen VLA features to estimate image keypoint locations and a focal length correction factor, while proprioception provides the corresponding 3D keypoint positions. These measurements guide pan, tilt, and zoom control through PreAlign before manipulation and ChunkAlign during execution. Experiments with VLA policies across LIBERO suites show the highest average success for each policy under combined rotation and focal length perturbations, reaching 92.6-96.2% compared with 21.7-88.1% without correction. Through physical recapture, ViewLA also recovers task performance when both the gripper and target object are initially outside the external camera's field of view. These results show that active camera control can improve the robustness of frozen VLA policies.",
+      "authors": [
+        "Woojin Jang",
+        "Seojin Ji",
+        "Junseo Park",
+        "Seungchan Kim",
+        "Hyung-Sin Kim"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-09T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-10T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.14488",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.14487",
+      "version": 1,
+      "title": "Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation",
+      "abstract": "Heart-rate (HR) feedback is widely used to regulate running intensity, yet runners may still exceed prescribed intensity during low-intensity training. Conventional wearables present physiological and pacing information but leave runners to interpret it and execute pace changes, creating an experience-dependent feedback-to-action gap. We present a closed-loop, HR-adaptive humanoid pacing system that converts physiological feedback into a physical pace reference that runners can directly follow. The system measures ECG, estimates HR relative to an individualized target zone, and uses a model-informed PI controller to adjust the speed of a Unitree G1. By following the robot, the runner closes a physiological loop in which HR drives robot pacing and the resulting response is fed back to the controller. We evaluated the system in a within-subject field study with 16 participants. Both conditions provided the same visual HR feedback and auditory pacing cues; robot-mediated regulation (R-HR) additionally provided a moving physical pace reference, compared with smartphone-based self-regulation (self-HR). Outcomes included target-zone tracking, cognitive load, immersion, and system acceptance. Compared with self-HR, R-HR increased time in the target HR zone by 23.1 percentage points and reduced target-zone RMSE by 4.89 bpm. R-HR reached the target zone more slowly but reduced HR overshoot and improved post-entry tracking. It also reduced cognitive load by 1.69 points on a seven-point scale, while immersion and system acceptance did not differ significantly. These findings suggest that adding a physical robotic pace reference to digital guidance can improve target-HR regulation and reduce the effort required to translate feedback into running actions.",
+      "authors": [
+        "Jinghao Huang",
+        "Haozhe Li",
+        "Mary Lin",
+        "Jiyao Wang",
+        "Dengbo He"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.HC"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-09T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-10T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.14487",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.14486",
+      "version": 1,
+      "title": "When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions",
+      "abstract": "Training a neural forecaster with a hindsight teacher -- refining a sparse latent code from realized future targets while an amortized encoder predicts it from history -- instantiates privileged-information learning in time series. We test whether this improves deployed commodity futures forecasts or yields valid latent factors across 15 public daily futures markets (2007-2026; 3 development, 12 transfer) using purged splits, matched direct controls, and exact diagnostics. On copper, WTI, and gold, revealing targets cuts reconstruction RMSE by 67.6-74.8% (within 1.22-1.47% of the convex optimum). At deployment, matched direct supervision beats the compact teacher in 8/9 historical cells, persistence beats both in all 18 historical and 2026 cells, and zeroing the code lowers error in 7/9 historical and 9/9 later cells. Benchmark choices reverse rankings: the teacher beats joint-channel patch attention in 9/9 cells but loses to channel-independent patches in 9/9, and expanding the Ridge grid flips wins from 4/9 to 0/9. Factor audits fail out of sample (axis r=0.166-0.189; WTI inventory r=0.079, [-0.033, 0.191]; sign flips across refits). Across 12 transfer markets (756 fits), a +0.25% edge vanishes under shrinkage (-0.004%), trailing persistence by 6.16%. In a 421,075-parameter dual-LSTM, a +22.22% WTI gain flips to -4.71% under amplitude matching; joint calibration leaves +8.30% in WTI but -0.31% across 216 transfer fits. On 5,472 protected 2026 outcomes, a pooled model (+0.19% excess RMSE) and Chronos-Bolt-Tiny (+8.22%) trail persistence, and Hansen's MCS eliminates both compact arms and Chronos-Bolt-Tiny (p=0.0070). A synthetic experiment reconciles these results via SNR reversal below R^2_true approx 0.01 and parallel-bypass starvation alongside a 75-89% oracle mirage.",
+      "authors": [
+        "Abhijit Gupta"
+      ],
+      "categories": [
+        "cs.CE",
+        "cs.LG",
+        "econ.EM",
+        "q-fin.ST",
+        "stat.AP"
+      ],
+      "primary_category": "cs.CE",
+      "published": "2026-12-09T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-10T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.14486",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.14485",
