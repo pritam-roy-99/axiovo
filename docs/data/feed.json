@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:34:21.992474+00:00",
+  "generated_at": "2026-12-14T23:19:54.805665+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -133,293 +133,6 @@
     }
   ],
   "papers": [
-    {
-      "id": "2612.17302",
-      "version": 1,
-      "title": "Novel constraints on dark-matter decays using COMAP line intensity mapping",
-      "abstract": "One potential solution to the mystery of dark matter's nature is the axion, an ultra-light, long-lived particle which can decay directly into two photons via the axion-photon coupling. For the first time, we use line intensity mapping (LIM) to test observationally for radiative decay from axion dark matter. We search for radiation with the LIM experiment COMAP, using the HETDEX and DESI galaxy catalogues as tracers of extragalactic dark matter overdensities within the COMAP volume and stacking on the positions of these tracer catalogues. We probe rest frequencies from $88-150\\,\\mathrm{GHz}$ at $2.4<z<3.4$ (the COMAP redshift range of interest), corresponding to axion masses $0.73-1.25\\,\\mathrm{meV}$. We find no evidence for dark matter decay. In our most sensitive frequency range ($m_a = 0.8-0.9\\,{\\rm meV}$), we place an average upper limit on the axion decay rate $Γ< 3.8\\times10^{-29}\\,\\mathrm{s^{-1}}$. Across the mass range accessible with COMAP, this result is the deepest available observational constraint on radiative dark matter decay directly measured from dark matter itself, as opposed to from other potential axion interactions such as with magnetic fields. The limit on $Γ$ corresponds to a constraint on the axion-photon coupling constant $|g_{aγγ}| < 9.0\\times 10^{-8}\\,\\mathrm{GeV^{-1}}$ in the same bin. This result suggests that stacking of LIM data on the positions of galaxy surveys will be an effective technique for searching for dark-matter decay, especially at lower redshifts and higher frequencies.",
-      "authors": [
-        "Delaney A. Dunne",
-        "Finneas Moser",
-        "Kieran A. Cleary",
-        "J. Richard Bond",
-        "Patrick C. Breysse",
-        "Dongwoo T. Chung",
-        "Dustin Davis",
-        "Hans Kristian Eriksen",
-        "Daniel J. Farrow",
-        "Joshua Ott Gundersen",
-        "Gary J. Hill",
-        "Gabriel A. Hoerning",
-        "Junhan Kim",
-        "MinSu Ko",
-        "Maja Lujan Niemeyer",
-        "Jonas G. S. Lunde",
-        "Samuel R. Mason",
-        "Erin Mentuch Cooper",
-        "Jens C. Niemeyer",
-        "Donald P. Schneider",
-        "Samuel A. Valentine",
-        "Ingunn Katherine Wehus"
-      ],
-      "categories": [
-        "hep-ph",
-        "astro-ph.CO"
-      ],
-      "primary_category": "hep-ph",
-      "published": "2026-12-11T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-14T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.17302",
-      "topics": [
-        "astrophysics",
-        "optics-optomechanics"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.17206",
-      "version": 1,
-      "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
-      "abstract": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement. To support future prediction under large UAV viewpoint changes, we use current depth and a VLA motion proposal to warp the observed RGB image into a candidate future view. A shared geometric backbone estimates current depth and processes the warped view together with instruction-conditioned action tokens transferred from the VLA. The future stream jointly predicts depth and updates these tokens to generate a refined action chunk. Joint action and depth supervision connects instruction-conditioned control with future geometric reasoning. On UAV-Flow-Sim, WarpGeo-VLA achieves 83.88% overall SR and 82.34% mean SR, outperforming the previous state-of-the-art method WorldVLN by 5.86 and 8.96 percentage points, respectively. On IndoorUAV-VLA, it achieves 61.13% SR and 21.28% NDTW, improving over WorldVLN by 19.37 and 7.80 points, respectively. Ablations and qualitative analyses support the benefits of geometric prediction and action refinement, while training curves show faster convergence.",
-      "authors": [
-        "Le Liu",
-        "Yuhang Yang",
-        "Xuan Gao",
-        "Zefan Tian",
-        "Yiheng Zhang",
-        "Yuteng Ye",
-        "Xueqiang Lv",
-        "Di Xu",
-        "Shizhou Zhang"
-      ],
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-12-11T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-14T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.17206",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.17132",
-      "version": 1,
-      "title": "Real-Time VLAs with World Model Foresight",
-      "abstract": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
-      "authors": [
-        "Kangye Ji",
-        "Lei Bai",
-        "Huanan Liu",
-        "Ye Li",
-        "Hanyun Cui",
-        "Liuyang Song",
-        "Chenglei Wu",
-        "Hongbo Zhang",
-        "Yuan Meng",
-        "Zhi Wang"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-12-11T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-14T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.17132",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.17072",
-      "version": 1,
-      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
-      "abstract": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost ($0.88 vs. $192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
-      "authors": [
-        "Peiyan Li",
-        "Tianyi Xia",
-        "Yunfan Lou",
-        "Yutao Wang",
-        "Xiyu Zhu",
-        "Tianle Jin",
-        "Chengdong Xu",
-        "Zihan Wang",
-        "Zeding Li",
-        "Junjian Chi",
-        "Qisen Ma",
-        "Wenke Xia",
-        "Zhi Wang",
-        "Wen Ye",
-        "Yixiang Chen",
-        "Jiabing Yang",
-        "Yuan Xu",
-        "Yuze Zhu",
-        "Yide Guan",
-        "Wenxuan Song",
-        "Qiwei Li",
-        "Jun Guo",
-        "Pinxin Liu",
-        "Yingdong Hu",
-        "Dong An",
-        "Keji He",
-        "Chenyang Si",
-        "Shiyu Huang",
-        "Zhibo Pang",
-        "Sizhe An",
-        "Shanghang Zhang",
-        "Hanwu Liu",
-        "Yan Huang",
-        "Liang Wang",
-        "Tao Kong",
-        "Baoqiu Cui",
-        "Tieniu Tan"
-      ],
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-12-11T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-14T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.17072",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.16913",
-      "version": 1,
-      "title": "SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes",
-      "abstract": "3D scene editing enables users to modify existing 3D content through instructions, providing a convenient way to create 3D assets. Reconstructing edited scenes into refined meshes can further enhance visual realism in game asset creation and shape fidelity in 3D printing. However, existing 2D-prior-guided editing methods fail to translate appearance-level fine details into explicit surface geometry, making it difficult to convert edited Gaussian scenes into refined meshes. To address this limitation, we propose SculptGS, a Gaussian Splatting-based 3D scene editing framework that accurately sculpts local details from the edited appearance into refined meshes. SculptGS first edits the Gaussian scene, leveraging high-fidelity rendering to produce rich visual details, and reconstructs a coarse mesh from the edited scene. Building upon this coarse mesh, we design MegaSculpt to preserve the overall structure while translating local appearance details into vertex displacements, yielding a refined mesh consistent with the edited appearance. We further introduce Gaussian Edit Consensus (GEC) to adaptively modulate Gaussian parameter updates via multi-view supervision reliability, providing more reliable visual guidance for MegaSculpt to sculpt local details. Experimental results demonstrate that SculptGS achieves improvements of 9.3\\% and 28.0\\% in edited appearance quality and mesh quality, respectively, over the corresponding second-best methods, validating the superiority of our approach. Code: https://github.com/fbzahwy/SculptGS",
-      "authors": [
-        "Bingzhi Fan",
-        "Wei Jing",
-        "Yaoteng Zhang",
-        "Zhitong Xiong",
-        "Qi Wang"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-11T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-14T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.16913",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.16907",
-      "version": 1,
-      "title": "MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature",
-      "abstract": "We present MatScout, an evidence-grounded framework for retrieving and extracting quantitative materials properties from scientific literature. MatScout separates evidence acquisition, schema-guided extraction, aggregation, validation, and targeted repair, enabling retrieval and extraction performance to be evaluated independently. We evaluate property extraction on 22 manually curated bulk and two-dimensional materials using 14-property schemas, and separately evaluate Search Agent ranking on a manually judged literature-retrieval benchmark using X2DB-selected materials. The retrieval benchmark comprises 12 material-property queries and 120 judged candidate documents, achieving Hit@1 of 0.917, Hit@5 of 1.000, MRR of 0.958, and nDCG@10 of 0.915. A repair ablation increases property coverage from 50.0% to 61.9%. In the full extraction benchmark, Manual + Repair achieves 88.3% coverage and 56.8% numerical accuracy, compared with 67.2% and 49.8% for GPT-5.6. Method-specific computational-reference comparisons further show that numerical agreement depends on scientific context. Overall, the results show that strong retrieval and increased schema completeness do not necessarily guarantee numerically reliable extraction, motivating separate evaluation of retrieval, extraction, and repair.",
-      "authors": [
-        "Ehsan Qader",
-        "Mikhail Lazarev"
-      ],
-      "categories": [
-        "cs.IR",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "primary_category": "cs.IR",
-      "published": "2026-12-11T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-14T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.16907",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.16588",
-      "version": 1,
-      "title": "TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video",
-      "abstract": "Judging a garment means seeing it on a moving person from every side. Current virtual try-on (VTON) delivers only part of this: video VTON is tied to the camera that filmed the person, multi-view VTON is frozen in time, and chaining the two lets the errors of the first stage spread to every generated view. We present TesserOn, which generates synchronized multi-view try-on videos from a monocular video, a garment image, and view-specific body conditions with one unified network. TesserOn tiles the views of a time instant on a canvas and stacks canvases along time, so that editing the garment in the observed view and synthesizing the unobserved views become a single inpainting problem, solved by a pretrained image DiT without new view or temporal layers. NCS-PosMap, a new dense body representation, combines invariant anatomical colours with view-dependent normal shading to condition generation and guide correspondence routing in Structured Cross-View Attention (SCVA), without requiring camera parameters as network inputs. A role-conditioned training scheme with noise-perturbed context enables the network to autoregressively extend its outputs across time and viewpoints spanning $360^\\circ$. Area-weighted flow matching up-weights supervision on the regions to be generated. As a video VTON model on our ViViD test subset, TesserOn lowers FVD from 74.6 to 47.0 and LPIPS from 0.063 to 0.038 against the best competing result for each metric; on MV-Fashion, the complete TesserOn reduces paired novel-view FVD from 456.0 to 29.7 and LPIPS from 0.112 to 0.055 against a retrained Eevee + MV-Adapter cascade, evaluated across nine generated viewpoints. Code is available at: https://github.com/locphattruong/TesserOn",
-      "authors": [
-        "Xiangyu Sai",
-        "Loc-Phat Truong",
-        "Hugo Bertiche",
-        "Alberto Garcia-Garcia",
-        "Thabo Beeler",
-        "Sergio Orts-Escolano",
-        "Yong Xu",
-        "Sergio Escalera",
-        "Meysam Madadi"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-11T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-14T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.16588",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.16421",
-      "version": 1,
-      "title": "Beyond the Headers: Execution-Tested Hardware Documentation for Coding Agents",
-      "abstract": "Coding agents write working kernels for mainstream GPUs but fail on emerging accelerators, where public native code is scarce and vendor manuals omit runtime contracts. Because retraining per architecture does not scale and models differ sharply in what their weights already know about a target, agents need a way to diagnose missing hardware knowledge and supply it at inference time. We present the Hardware Awareness Benchmark (HAB), 17 execution-free questions that measure a model's target knowledge before synthesis, and Alloy, a catalog of execution-tested kernel primitives delivered either appended to vendor manuals or via an interactive lookup tool that replaces them. Across 17 model-target pairs, unassisted HAB scores track matrix pass rates without target execution (Spearman rho = 0.62), and all four pairs that score at least 95% go on to pass 100% of unassisted GPU matrix tasks. On two RISC-V many-PE accelerators, raw vendor manuals answer none of the execution-only contract questions, whereas Alloy supplies the missing rules and lifts the share of Kimi K3.1's GEMM and Dual-GEMM kernels on the RISC-V research accelerator that are correct and run at least 80% as fast as the best-known implementation from 5% to 55%. Verified content drives this jump rather than the tool wrapper: appended static primitives match interactive lookup in speed, while interactive lookup cuts Kimi K3.1's weighted token cost per passing kernel by 4.9x over the appended catalog on matrix kernels and 12.1x over vendor manuals on the research accelerator's matrix and attention kernels. Hardware documentation for coding agents should therefore be organized around reusable, execution-tested primitives and delivered according to what the agent already knows.",
-      "authors": [
-        "Yakup Koray Budanaz",
-        "Shriram Chandran",
-        "Alexandru Calotoiu",
-        "Torsten Hoefler"
-      ],
-      "categories": [
-        "cs.AR",
-        "cs.DC"
-      ],
-      "primary_category": "cs.AR",
-      "published": "2026-12-11T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-14T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.16421",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.16323",
-      "version": 1,
-      "title": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
-      "abstract": "Few-step rectified-flow editors face a sharp stability-plasticity dilemma in multi-turn editing: chaining edits under pixel-space re-encoding compounds reconstruction and guidance drift until scenes collapse, whereas pinning every turn to the source preserves backgrounds only by reverting deletions and stalling global edits. We separate these failures into operator-level error accumulation and a state-level transport conflict, and introduce ForceEdit to address each independently. At the operator level, Debiased Self-Forcing (DSF) subtracts uniform teacher bias over unedited tokens on pixel-space self-rollouts, training a mergeable rank-16 LoRA in <1.5 GPU-hours without paired targets. At the state level, Progressive Anchor Blending (PAB) replaces growing caches with one constant-memory anchor that steers unedited flow trajectories, commits verified local edits via a guarded mask, and resets on global shifts. Across 11 open-weight editors (four families), ForceEdit outperforms filtering, rollout-tuned, KV-cached, and sparse-token baselines at flat cost, scaling preserve-heavy and consecutive active editing to 1,000 turns, composing orthogonally with sparse acceleration, and transferring zero-shot to 3D video editing (Wan2.2-5B, LTX-2.5 22B) through 100 active turns.",
-      "authors": [
-        "Chia-Ming Lee",
-        "Ming-Ching Chang",
-        "Xin Li",
-        "Yu-Lun Liu",
-        "Chih-Chung Hsu"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.GR",
-        "cs.LG",
-        "cs.MM"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-11T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-14T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.16323",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
     {
       "id": "2612.08678",
       "version": 1,
@@ -700,42 +413,6 @@
       "metadata_source": "arXiv OAI-PMH"
     },
     {
-      "id": "2612.15671",
-      "version": 1,
-      "title": "The Rubin Observatory and the emerging moral economy of data abundance",
-      "abstract": "The Vera C. Rubin Observatory's Legacy Survey of Space and Time (LSST) provides an unprecedented window onto the universe. This should not be seen merely as a technical achievement, but a sociotechnical one. Rubin LSST embodies a shift in astronomy's moral economy from competitive, exclusive telescope access to large datasets made available to thousands of astronomers simultaneously. This era of data abundance is heralded for its potential to democratize science, but that outcome is not preordained. We describe policies, practices, and infrastructures intended to broaden the accessibility and usability of Rubin LSST data, and highlight concerns that these efforts may yet not be sufficient for leveling the scientific playing field. Rubin LSST offers lessons across disciplines for managing science's moral economy in the age of data abundance.",
-      "authors": [
-        "Anissa Tanweer",
-        "Will Sutherland",
-        "Federica B. Bianco",
-        "Jana Diesner",
-        "Jarita Holbrook",
-        "Kathryn V. Johnston",
-        "Johan H. Knapen",
-        "Erin Leahey",
-        "J. L. Sokoloski",
-        "Andrew Sturner",
-        "Christopher Theissen",
-        "Lois Trautvetter",
-        "Joaquin Vieira"
-      ],
-      "categories": [
-        "astro-ph.IM",
-        "astro-ph.CO",
-        "astro-ph.EP",
-        "astro-ph.GA",
-        "astro-ph.SR"
-      ],
-      "primary_category": "astro-ph.IM",
-      "published": "2026-12-11T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-14T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.15671",
-      "topics": [],
-      "doi": "10.1038/s42254-026-01009-5",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
       "id": "2612.09049",
       "version": 1,
       "title": "Unknown-scale sharp mean estimation under finite covariance",
@@ -810,29 +487,6 @@
       "published_date_precision": "day",
       "updated": "2026-12-14T00:00:00Z",
       "link": "https://arxiv.org/abs/2607.26579",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.15309",
-      "version": 1,
-      "title": "The Pairwise Competition Partition Process",
-      "abstract": "Partition priors play a fundamental role in Bayesian inference when the number and composition of latent groups are unknown. We introduce the Pairwise Competition Partition Process (PCPP), a family of exchangeable random partition priors whose allocation weights arise from random tournaments among a finite but random number of potential groups. Two interpretable parameters separately regulate group capacity and conditional weight heterogeneity. We establish projective consistency, full support, and almost-sure saturation, and derive the exchangeable partition probability function, predictive distributions, and expressions for block counts and size concentration. To facilitate posterior computation, we develop a symmetric Dirichlet moment-matching approximation that preserves the first two conditional moments and expected concentration and is exact for partitions of at most two observations. We incorporate this approximation into Bayesian stochastic block models using a hybrid collapsed Gibbs and split--merge sampler. Comparisons with five established partition priors illustrate competitive community recovery and effective regularization of block proliferation across diverse connectivity regimes. An application to a Colombian political network reveals a parsimonious community structure with meaningful institutional affiliations. The PCPP provides a competition-based framework for Bayesian modeling of latent structures with an unknown but finite number of groups.",
-      "authors": [
-        "Carlos Nosa",
-        "Juan Sosa"
-      ],
-      "categories": [
-        "stat.ME",
-        "math.ST",
-        "stat.TH"
-      ],
-      "primary_category": "stat.ME",
-      "published": "2026-12-11T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-14T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.15309",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
@@ -52751,6 +52405,75 @@
       "metadata_source": "arXiv OAI-PMH"
     },
     {
+      "id": "2612.17302",
+      "version": 2,
+      "title": "Novel constraints on dark-matter decays using COMAP line intensity mapping",
+      "abstract": "One potential solution to the mystery of dark matter's nature is the axion, an ultra-light, long-lived particle which can decay directly into two photons via the axion-photon coupling. For the first time, we use line intensity mapping (LIM) to test observationally for radiative decay from axion dark matter. We search for radiation with the LIM experiment COMAP, using the HETDEX and DESI galaxy catalogues as tracers of extragalactic dark matter overdensities within the COMAP volume and stacking on the positions of these tracer catalogues. We probe rest frequencies from $88-150\\,\\mathrm{GHz}$ at $2.4<z<3.4$ (the COMAP redshift range of interest), corresponding to axion masses $0.73-1.25\\,\\mathrm{meV}$. We find no evidence for dark matter decay. In our most sensitive frequency range ($m_a = 0.8-0.9\\,{\\rm meV}$), we place an average upper limit on the axion decay rate $Γ< 3.8\\times10^{-29}\\,\\mathrm{s^{-1}}$. Across the mass range accessible with COMAP, this result is the deepest available observational constraint on radiative dark matter decay directly measured from dark matter itself, as opposed to from other potential axion interactions such as with magnetic fields. The limit on $Γ$ corresponds to a constraint on the axion-photon coupling constant $|g_{aγγ}| < 9.0\\times 10^{-8}\\,\\mathrm{GeV^{-1}}$ in the same bin. This result suggests that stacking of LIM data on the positions of galaxy surveys will be an effective technique for searching for dark-matter decay, especially at lower redshifts and higher frequencies.",
+      "authors": [
+        "Delaney A. Dunne",
+        "Finneas Moser",
+        "Kieran A. Cleary",
+        "J. Richard Bond",
+        "Patrick C. Breysse",
+        "Dongwoo T. Chung",
+        "Dustin Davis",
+        "Hans Kristian Eriksen",
+        "Daniel J. Farrow",
+        "Joshua Ott Gundersen",
+        "Gary J. Hill",
+        "Gabriel A. Hoerning",
+        "Junhan Kim",
+        "MinSu Ko",
+        "Maja Lujan Niemeyer",
+        "Jonas G. S. Lunde",
+        "Samuel R. Mason",
+        "Erin Mentuch Cooper",
+        "Jens C. Niemeyer",
+        "Donald P. Schneider",
+        "Samuel A. Valentine",
+        "Ingunn Katherine Wehus"
+      ],
+      "categories": [
+        "hep-ph",
+        "astro-ph.CO"
+      ],
+      "primary_category": "hep-ph",
+      "published": "2026-12-10T18:53:43Z",
+      "updated": "2026-12-11T15:30:47Z",
+      "link": "https://arxiv.org/abs/2612.17302",
+      "topics": [
+        "astrophysics",
+        "optics-optomechanics"
+      ],
+      "doi": ""
+    },
+    {
+      "id": "2612.17206",
+      "version": 2,
+      "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+      "abstract": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement. To support future prediction under large UAV viewpoint changes, we use current depth and a VLA motion proposal to warp the observed RGB image into a candidate future view. A shared geometric backbone estimates current depth and processes the warped view together with instruction-conditioned action tokens transferred from the VLA. The future stream jointly predicts depth and updates these tokens to generate a refined action chunk. Joint action and depth supervision connects instruction-conditioned control with future geometric reasoning. On UAV-Flow-Sim, WarpGeo-VLA achieves 83.88% overall SR and 82.34% mean SR, outperforming the previous state-of-the-art method WorldVLN by 5.86 and 8.96 percentage points, respectively. On IndoorUAV-VLA, it achieves 61.13% SR and 21.28% NDTW, improving over WorldVLN by 19.37 and 7.80 points, respectively. Ablations and qualitative analyses support the benefits of geometric prediction and action refinement, while training curves show faster convergence.",
+      "authors": [
+        "Le Liu",
+        "Yuhang Yang",
+        "Xuan Gao",
+        "Zefan Tian",
+        "Yiheng Zhang",
+        "Yuteng Ye",
+        "Xueqiang Lv",
+        "Di Xu",
+        "Shizhou Zhang"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-10T17:59:09Z",
+      "updated": "2026-12-11T16:58:19Z",
+      "link": "https://arxiv.org/abs/2612.17206",
+      "topics": [],
+      "doi": ""
+    },
+    {
       "id": "2612.17180",
       "version": 2,
       "title": "SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering",
@@ -52795,6 +52518,89 @@
       "published": "2026-12-10T17:29:57Z",
       "updated": "2026-12-11T08:35:19Z",
       "link": "https://arxiv.org/abs/2612.17161",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.17132",
+      "version": 2,
+      "title": "Real-Time VLAs with World Model Foresight",
+      "abstract": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
+      "authors": [
+        "Kangye Ji",
+        "Lei Bai",
+        "Huanan Liu",
+        "Ye Li",
+        "Hanyun Cui",
+        "Liuyang Song",
+        "Chenglei Wu",
+        "Hongbo Zhang",
+        "Yuan Meng",
+        "Zhi Wang"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-10T17:13:33Z",
+      "updated": "2026-12-11T14:56:51Z",
+      "link": "https://arxiv.org/abs/2612.17132",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.17072",
+      "version": 2,
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "abstract": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost ($0.88 vs. $192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
+      "authors": [
+        "Peiyan Li",
+        "Tianyi Xia",
+        "Yunfan Lou",
+        "Yutao Wang",
+        "Xiyu Zhu",
+        "Tianle Jin",
+        "Chengdong Xu",
+        "Zihan Wang",
+        "Zeding Li",
+        "Junjian Chi",
+        "Qisen Ma",
+        "Wenke Xia",
+        "Zhi Wang",
+        "Wen Ye",
+        "Yixiang Chen",
+        "Jiabing Yang",
+        "Yuan Xu",
+        "Yuze Zhu",
+        "Yide Guan",
+        "Wenxuan Song",
+        "Qiwei Li",
+        "Jun Guo",
+        "Pinxin Liu",
+        "Yingdong Hu",
+        "Dong An",
+        "Keji He",
+        "Chenyang Si",
+        "Shiyu Huang",
+        "Zhibo Pang",
+        "Sizhe An",
+        "Shanghang Zhang",
+        "Hanwu Liu",
+        "Yan Huang",
+        "Liang Wang",
+        "Tao Kong",
+        "Baoqiu Cui",
+        "Tieniu Tan"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-10T16:48:52Z",
+      "updated": "2026-12-11T17:12:20Z",
+      "link": "https://arxiv.org/abs/2612.17072",
       "topics": [],
       "doi": ""
     },
@@ -52846,6 +52652,29 @@
       "doi": ""
     },
     {
+      "id": "2612.16913",
+      "version": 2,
+      "title": "SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes",
+      "abstract": "3D scene editing enables users to modify existing 3D content through instructions, providing a convenient way to create 3D assets. Reconstructing edited scenes into refined meshes can further enhance visual realism in game asset creation and shape fidelity in 3D printing. However, existing 2D-prior-guided editing methods fail to translate appearance-level fine details into explicit surface geometry, making it difficult to convert edited Gaussian scenes into refined meshes. To address this limitation, we propose SculptGS, a Gaussian Splatting-based 3D scene editing framework that accurately sculpts local details from the edited appearance into refined meshes. SculptGS first edits the Gaussian scene, leveraging high-fidelity rendering to produce rich visual details, and reconstructs a coarse mesh from the edited scene. Building upon this coarse mesh, we design MegaSculpt to preserve the overall structure while translating local appearance details into vertex displacements, yielding a refined mesh consistent with the edited appearance. We further introduce Gaussian Edit Consensus (GEC) to adaptively modulate Gaussian parameter updates via multi-view supervision reliability, providing more reliable visual guidance for MegaSculpt to sculpt local details. Experimental results demonstrate that SculptGS achieves improvements of 9.3\\% and 28.0\\% in edited appearance quality and mesh quality, respectively, over the corresponding second-best methods, validating the superiority of our approach. Code: https://github.com/fbzahwy/SculptGS",
+      "authors": [
+        "Bingzhi Fan",
+        "Wei Jing",
+        "Yaoteng Zhang",
+        "Zhitong Xiong",
+        "Qi Wang"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-10T15:18:22Z",
+      "updated": "2026-12-11T15:52:02Z",
+      "link": "https://arxiv.org/abs/2612.16913",
+      "topics": [],
+      "doi": ""
+    },
+    {
       "id": "2612.16912",
       "version": 2,
       "title": "CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies",
@@ -52886,6 +52715,27 @@
       "published": "2026-12-10T15:15:29Z",
       "updated": "2026-12-11T13:25:22Z",
       "link": "https://arxiv.org/abs/2612.16909",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.16907",
+      "version": 2,
+      "title": "MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature",
+      "abstract": "We present MatScout, an evidence-grounded framework for retrieving and extracting quantitative materials properties from scientific literature. MatScout separates evidence acquisition, schema-guided extraction, aggregation, validation, and targeted repair, enabling retrieval and extraction performance to be evaluated independently. We evaluate property extraction on 22 manually curated bulk and two-dimensional materials using 14-property schemas, and separately evaluate Search Agent ranking on a manually judged literature-retrieval benchmark using X2DB-selected materials. The retrieval benchmark comprises 12 material-property queries and 120 judged candidate documents, achieving Hit@1 of 0.917, Hit@5 of 1.000, MRR of 0.958, and nDCG@10 of 0.915. A repair ablation increases property coverage from 50.0% to 61.9%. In the full extraction benchmark, Manual + Repair achieves 88.3% coverage and 56.8% numerical accuracy, compared with 67.2% and 49.8% for GPT-5.6. Method-specific computational-reference comparisons further show that numerical agreement depends on scientific context. Overall, the results show that strong retrieval and increased schema completeness do not necessarily guarantee numerically reliable extraction, motivating separate evaluation of retrieval, extraction, and repair.",
+      "authors": [
+        "Ehsan Qader",
+        "Mikhail Lazarev"
+      ],
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.IR",
+      "published": "2026-12-10T15:15:16Z",
+      "updated": "2026-12-11T14:22:29Z",
+      "link": "https://arxiv.org/abs/2612.16907",
       "topics": [],
       "doi": ""
     },
@@ -52976,6 +52826,32 @@
       "published": "2026-12-10T13:09:58Z",
       "updated": "2026-12-11T06:34:50Z",
       "link": "https://arxiv.org/abs/2612.16720",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.16588",
+      "version": 2,
+      "title": "TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video",
+      "abstract": "Judging a garment means seeing it on a moving person from every side. Current virtual try-on (VTON) delivers only part of this: video VTON is tied to the camera that filmed the person, multi-view VTON is frozen in time, and chaining the two lets the errors of the first stage spread to every generated view. We present TesserOn, which generates synchronized multi-view try-on videos from a monocular video, a garment image, and view-specific body conditions with one unified network. TesserOn tiles the views of a time instant on a canvas and stacks canvases along time, so that editing the garment in the observed view and synthesizing the unobserved views become a single inpainting problem, solved by a pretrained image DiT without new view or temporal layers. NCS-PosMap, a new dense body representation, combines invariant anatomical colours with view-dependent normal shading to condition generation and guide correspondence routing in Structured Cross-View Attention (SCVA), without requiring camera parameters as network inputs. A role-conditioned training scheme with noise-perturbed context enables the network to autoregressively extend its outputs across time and viewpoints spanning $360^\\circ$. Area-weighted flow matching up-weights supervision on the regions to be generated. As a video VTON model on our ViViD test subset, TesserOn lowers FVD from 74.6 to 47.0 and LPIPS from 0.063 to 0.038 against the best competing result for each metric; on MV-Fashion, the complete TesserOn reduces paired novel-view FVD from 456.0 to 29.7 and LPIPS from 0.112 to 0.055 against a retrained Eevee + MV-Adapter cascade, evaluated across nine generated viewpoints. Code is available at: https://github.com/locphattruong/TesserOn",
+      "authors": [
+        "Xiangyu Sai",
+        "Loc-Phat Truong",
+        "Hugo Bertiche",
+        "Alberto Garcia-Garcia",
+        "Thabo Beeler",
+        "Sergio Orts-Escolano",
+        "Yong Xu",
+        "Sergio Escalera",
+        "Meysam Madadi"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-10T11:43:50Z",
+      "updated": "2026-12-11T14:16:30Z",
+      "link": "https://arxiv.org/abs/2612.16588",
       "topics": [],
       "doi": ""
     },
@@ -53078,6 +52954,28 @@
       "doi": ""
     },
     {
+      "id": "2612.16421",
+      "version": 2,
+      "title": "Beyond the Headers: Execution-Tested Hardware Documentation for Coding Agents",
+      "abstract": "Coding agents write working kernels for mainstream GPUs but fail on emerging accelerators, where public native code is scarce and vendor manuals omit runtime contracts. Because retraining per architecture does not scale and models differ sharply in what their weights already know about a target, agents need a way to diagnose missing hardware knowledge and supply it at inference time. We present the Hardware Awareness Benchmark (HAB), 17 execution-free questions that measure a model's target knowledge before synthesis, and Alloy, a catalog of execution-tested kernel primitives delivered either appended to vendor manuals or via an interactive lookup tool that replaces them. Across 17 model-target pairs, unassisted HAB scores track matrix pass rates without target execution (Spearman rho = 0.62), and all four pairs that score at least 95% go on to pass 100% of unassisted GPU matrix tasks. On two RISC-V many-PE accelerators, raw vendor manuals answer none of the execution-only contract questions, whereas Alloy supplies the missing rules and lifts the share of Kimi K3.1's GEMM and Dual-GEMM kernels on the RISC-V research accelerator that are correct and run at least 80% as fast as the best-known implementation from 5% to 55%. Verified content drives this jump rather than the tool wrapper: appended static primitives match interactive lookup in speed, while interactive lookup cuts Kimi K3.1's weighted token cost per passing kernel by 4.9x over the appended catalog on matrix kernels and 12.1x over vendor manuals on the research accelerator's matrix and attention kernels. Hardware documentation for coding agents should therefore be organized around reusable, execution-tested primitives and delivered according to what the agent already knows.",
+      "authors": [
+        "Yakup Koray Budanaz",
+        "Shriram Chandran",
+        "Alexandru Calotoiu",
+        "Torsten Hoefler"
+      ],
+      "categories": [
+        "cs.AR",
+        "cs.DC"
+      ],
+      "primary_category": "cs.AR",
+      "published": "2026-12-10T09:30:06Z",
+      "updated": "2026-12-11T14:04:49Z",
+      "link": "https://arxiv.org/abs/2612.16421",
+      "topics": [],
+      "doi": ""
+    },
+    {
       "id": "2612.16362",
       "version": 2,
       "title": "Revision-Ready Memory: What a Note Must Keep So That a Changed Premise Can Be Recomputed",
@@ -53131,6 +53029,31 @@
       "published": "2026-12-10T08:40:39Z",
       "updated": "2026-12-11T07:21:27Z",
       "link": "https://arxiv.org/abs/2612.16350",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.16323",
+      "version": 2,
+      "title": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
+      "abstract": "Few-step rectified-flow editors face a sharp stability-plasticity dilemma in multi-turn editing: chaining edits under pixel-space re-encoding compounds reconstruction and guidance drift until scenes collapse, whereas pinning every turn to the source preserves backgrounds only by reverting deletions and stalling global edits. We separate these failures into operator-level error accumulation and a state-level transport conflict, and introduce ForceEdit to address each independently. At the operator level, Debiased Self-Forcing (DSF) subtracts uniform teacher bias over unedited tokens on pixel-space self-rollouts, training a mergeable rank-16 LoRA in <1.5 GPU-hours without paired targets. At the state level, Progressive Anchor Blending (PAB) replaces growing caches with one constant-memory anchor that steers unedited flow trajectories, commits verified local edits via a guarded mask, and resets on global shifts. Across 11 open-weight editors (four families), ForceEdit outperforms filtering, rollout-tuned, KV-cached, and sparse-token baselines at flat cost, scaling preserve-heavy and consecutive active editing to 1,000 turns, composing orthogonally with sparse acceleration, and transferring zero-shot to 3D video editing (Wan2.2-5B, LTX-2.5 22B) through 100 active turns.",
+      "authors": [
+        "Chia-Ming Lee",
+        "Ming-Ching Chang",
+        "Xin Li",
+        "Yu-Lun Liu",
+        "Chih-Chung Hsu"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG",
+        "cs.MM"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-10T08:17:32Z",
+      "updated": "2026-12-11T18:40:34Z",
+      "link": "https://arxiv.org/abs/2612.16323",
       "topics": [],
       "doi": ""
     },
@@ -53201,6 +53124,152 @@
       "published": "2026-12-10T04:02:41Z",
       "updated": "2026-12-11T08:03:37Z",
       "link": "https://arxiv.org/abs/2612.16075",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.16034",
+      "version": 1,
+      "title": "GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits",
+      "abstract": "Patch tracing ranks the commits of a software repository to find the commit that fixes a disclosed vulnerability, identified by its Common Vulnerabilities and Exposures (CVE) number. Security tools need this commit to decide whether a software version contains the fix, yet most GitHub security advisories do not link it. Released collections keep only fixing commits or a sample of candidates. None holds the full history of its repositories. We present GitHubAD, a test collection that freezes the default-branch history of the 2,816 repositories of 8,401 CVEs. It releases vectors for 15,394,045 commits, keyword scores, a candidate shortlist per CVE, six archived runs, and corpus audits. With these files, methods can be compared on identical inputs without cloning a repository or encoding a commit. A human label check of 218 CVE-commit pairs estimates that 92.28% of recorded fix commits fix their CVE. On all 8,401 CVEs, the state-of-the-art PatchHolmes method ranks a recorded fix first for 64.27% of CVEs, although its first-phase shortlist holds one for 93.86%. Five of the six runs also fail more often in repositories with more than 5,000 commits, the long histories that capped collections shorten. Data and code are available at https://doi.org/10.5281/zenodo.23753278.",
+      "authors": [
+        "Guanqun Yang",
+        "Jiangrui Zheng",
+        "Yingming Zhou",
+        "Xueqing Liu"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.IR",
+        "cs.SE"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-12-10T03:19:43Z",
+      "updated": "2026-12-10T03:19:43Z",
+      "link": "https://arxiv.org/abs/2612.16034",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.16033",
+      "version": 1,
+      "title": "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
+      "abstract": "Latent world models plan by predicting action outcomes, but in a new environment, physical properties such as mass and friction cannot be read from images, and predictions degrade. Existing adaptation methods can raise planning success without reliably using evidence from the current environment. We ask what a world model lacks. Analyzing trained models, we find that it lacks conditions, not laws: adjusting only the environment condition of a frozen predictor is comparable to retraining it and recovers the error reduction obtained with the true physical parameters, and the model's own local response to the condition indicates how to correct it. JaCA uses the model's Jacobian with respect to an environment latent to turn each prediction residual into a linear constraint, aggregates the constraints into a closed-form Gaussian estimate, and conditions the full nonlinear predictor on it. Training through this inference shapes the model's sensitivities for identification, without a separate context encoder or physical labels. The resulting adaptation is order-invariant and improves as evidence accumulates. Across Reacher, Two-Puck, PushT, and PointMaze, JaCA reaches mean planning success of 58.2% and 60.5% with two and four interactions, exceeding the strongest baseline by 7.9 and 9.6 points, respectively. With four interactions on Reacher, it recovers 96.6% of the prediction gain available with known physics.",
+      "authors": [
+        "Chenxu Zhang",
+        "Yirui Yuan",
+        "Chenyang Zheng",
+        "Wolin Liang",
+        "Chen Li",
+        "Zhanpeng Jin",
+        "Yang Gao"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-10T03:19:31Z",
+      "updated": "2026-12-10T03:19:31Z",
+      "link": "https://arxiv.org/abs/2612.16033",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.16032",
+      "version": 1,
+      "title": "CultureSim: Diverse Cultural Visual Generation via Perspective Simulation",
+      "abstract": "Cultural visual generation aims to generate images and videos that faithfully depict social activities in a target culture. Existing methods mainly focus on cultural faithfulness and tend to generate only the most typical form of an activity. However, the same activity often takes different forms across regions and social groups. To generate such diverse forms, we propose CultureSim, a multi-agent cultural simulation framework for diverse and faithful cultural visual generation. To support the simulation, we construct the Diverse Cultural Persona Dataset with 1,211 personas from 16 countries, where each persona is tied to a specific region and one category of cultural activities. Agents conditioned on these personas first describe the activity independently and then review the descriptions of one another, which yields a global description pool. CultureSim then identifies distinct scenes representing different forms of the activity and selects scene-specific descriptions through an optimization strategy. Finally, the selected descriptions are organized into scene graphs that capture element relationships and spatial arrangements, which are transformed into prompts for image and video generation. Extensive experiments demonstrate that CultureSim outperforms existing methods in both cultural faithfulness and generation diversity.",
+      "authors": [
+        "Tianci Wu",
+        "Xiaolin Chen",
+        "Jinxin Guo",
+        "Han Liu",
+        "Yinwei Wei",
+        "Huaiwen Zhang",
+        "Mong-Li Lee",
+        "Wynne Hsu"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-10T03:18:23Z",
+      "updated": "2026-12-10T03:18:23Z",
+      "link": "https://arxiv.org/abs/2612.16032",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.16031",
+      "version": 1,
+      "title": "Fock-lattice cellular automata and the friendship paradox in chemical reaction networks",
+      "abstract": "Chemical reaction networks at finite copy number are described exactly by the chemical master equation. We introduce the Fock-lattice cellular automaton (FLCA), an exact operator formulation of the chemical master equation on a finite Fock lattice $\\mathcal{F}_{\\leq N}$. States are symmetrised occupation-number configurations whose inner product carries the multinomial coefficient; dual coefficient and basis ladder operators generate the transitions between them. From a single generator $\\mathbf{G}$ we derive the chemical master equation and its adjoint, Gillespie's stochastic simulation algorithm, finite-state projection, and the deterministic rate equations in the thermodynamic limit. The graph structure of $\\mathbf{G}$ yields a chemical-reaction-network analogue of the friendship paradox: trajectory-based methods preferentially sample high-flux regions and under-resolve low-flux tails. The FLCA propagates the full probability distribution by a local Euler update $\\mathbf{I}+\\mathbf{G}Δt$, thereby making these tail probabilities accessible. The companion Python package crnsim implements the formalism and is used for all numerical examples.",
+      "authors": [
+        "Abraham Reyes-Velazquez"
+      ],
+      "categories": [
+        "math.DS",
+        "math-ph",
+        "math.PR",
+        "physics.chem-ph"
+      ],
+      "primary_category": "math.DS",
+      "published": "2026-12-10T03:17:17Z",
+      "updated": "2026-12-10T03:17:17Z",
+      "link": "https://arxiv.org/abs/2612.16031",
+      "topics": [
+        "open-systems"
+      ],
+      "doi": ""
+    },
+    {
+      "id": "2612.16030",
+      "version": 1,
+      "title": "Nonlinear Opinion Dynamics over Graphons",
+      "abstract": "Opinion dynamics models are crucial for describing complex social phenomena such as echo chambers and opinion cascades, where new equilibria can emerge through bifurcation as system parameters change. The dynamics of large networks have recently been studied through graphon-based limits, but existing methods provide limited pointwise information about equilibria. This paper develops bifurcation results for opinion dynamics over graphons, leading to new insights into how collective behavior evolves. We quantify the pointwise behavior of equilibria and derive node-level approximation guarantees for large graphs. A recently proposed class of nonlinear opinion dynamics is investigated, where agents update opinions according to a saturation-type interaction rule weighted by an attention parameter. We characterize a pitchfork bifurcation and its unfolding within the continuum dynamics, and show that the emerging equilibria depend on the graphon's eigenvector centrality function and have a constant sign. We further prove that the bifurcation behavior of finite-dimensional systems on graphs sampled from the graphon can be approximated by that of the continuum dynamics.",
+      "authors": [
+        "Yu Xing",
+        "Anastasia Bizyaeva",
+        "Michael T. Schaub",
+        "Karl H. Johansson"
+      ],
+      "categories": [
+        "eess.SY",
+        "math.OC"
+      ],
+      "primary_category": "eess.SY",
+      "published": "2026-12-10T03:16:44Z",
+      "updated": "2026-12-10T03:16:44Z",
+      "link": "https://arxiv.org/abs/2612.16030",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.16029",
+      "version": 1,
+      "title": "Overdamped information swimmer: A Brownian dimer",
+      "abstract": "We consider an overdamped information swimmer consisting of two passive Brownian spheres connected by a harmonic spring. At regular intervals, the displacement of one sphere is measured, and its sign determines the friction coefficient for the next interval, while the friction of the other sphere remains fixed. This feedback generates directed motion without inertia or active forcing by exploiting correlations between the measured displacement and the spring extension. We derive the stationary mean swimming velocity to first order in the friction difference for arbitrary finite observation intervals and find good agreement with Langevin simulations. The swimming direction depends on the sign of the friction difference, and the velocity vanishes in both the short- and long-interval limits, reaching a maximum at an intermediate interval. We further calculate the mutual information between the feedback signal and the spring extension and use it to define an information-based swimming efficiency.",
+      "authors": [
+        "Siyu Wu",
+        "Changhao Li",
+        "Shukai Yang",
+        "Mohd Yasir Khan",
+        "Zhanglin Hou",
+        "Kento Yasuda",
+        "Xinpeng Xu",
+        "Tiezheng Qian",
+        "Linli He",
+        "Shigeyuki Komura",
+        "Zhongqiang Xiong"
+      ],
+      "categories": [
+        "cond-mat.stat-mech"
+      ],
+      "primary_category": "cond-mat.stat-mech",
+      "published": "2026-12-10T03:16:05Z",
+      "updated": "2026-12-10T03:16:05Z",
+      "link": "https://arxiv.org/abs/2612.16029",
       "topics": [],
       "doi": ""
     },
@@ -91025,90 +91094,6 @@
       "published_date_precision": "day",
       "updated": "2026-12-11T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.16321",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.16320",
-      "version": 1,
-      "title": "What Gets Lost in a Handoff? Query Awareness and Information Reuse Across Questions",
-      "abstract": "Large Language Model agents increasingly collaborate on complex tasks by passing information through handoffs. To manage strict context limits, agents typically condense accumulated evidence into summaries before passing them downstream. However, this creates a fundamental tension: tailoring a summary to optimise for an immediate task may inadvertently discard broader context required for future, unanticipated tasks. We empirically investigate this reuse penalty by comparing query-aware and generic summaries on a dataset of full research papers paired with multiple information-seeking questions. Downstream agents are evaluated on their ability to answer both the immediate question and held-out questions using only the compressed handoffs. Our results reveal a persistent \"held-out gap\": while query-aware summaries outperform generic summaries on the immediate question, they consistently underperform them on held-out questions. Crucially, simply increasing word budgets fails to close this gap, as tailored summaries inherently strip away evidence outside the current query's scope. Extractive sentence selection narrows the gap but yields lower absolute performance. These findings expose a critical vulnerability in multi-agent architectures: optimising context for the present fundamentally degrades the robustness of the shared knowledge base for the future. Consequently, evaluating agent handoffs must move beyond measuring immediate utility to explicitly assessing the preservation of reusable information.",
-      "authors": [
-        "Fabio Zheng",
-        "Hang Li",
-        "Guido Zuccon",
-        "Bevan Koopman"
-      ],
-      "categories": [
-        "cs.IR"
-      ],
-      "primary_category": "cs.IR",
-      "published": "2026-12-10T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-11T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.16320",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.16319",
-      "version": 1,
-      "title": "Approximable set-valued selections",
-      "abstract": "In the study of problems formulated via set-valued maps such as equilibria, fixed-point problems and differential inclusions, the involved maps may exhibit pathological behavior, that is, undesirable properties. Nevertheless, it is often sufficient to restrict attention to suitable selections that exhibit desirable properties in terms of both continuity and values. Starting from the pioneering works of A. Cellina on the $ε$-approximate selections, this paper introduces and analyzes new classes of set-valued maps well-suited for moving toward the applications under minimal requirements. Within this framework, we also construct a degree function with the related properties: as a first application, we investigate the existence of solutions to a suitable differential inclusion problem.",
-      "authors": [
-        "Gennaro Infante",
-        "Domenico Scopelliti"
-      ],
-      "categories": [
-        "math.FA"
-      ],
-      "primary_category": "math.FA",
-      "published": "2026-12-10T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-11T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.16319",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.16318",
-      "version": 1,
-      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-      "abstract": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from specialized reinforcement learning into a single model using multi-teacher on-policy distillation (MOPD), addressing both imbalances across tasks and conflicts in teacher supervision, and introduce exploratory MOPD (E-MOPD) to preserve valid student solutions that differ from teacher-preferred formulations. Across extensive evaluations, LingSante-3.1-flash shows strong performance on complex reasoning and agentic tasks in both medical and general domains. Model weights are available at https://huggingface.co/inclusionAI/LingSante-3.1-flash.",
-      "authors": [
-        "LingSante Team"
-      ],
-      "categories": [
-        "cs.CL"
-      ],
-      "primary_category": "cs.CL",
-      "published": "2026-12-10T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-11T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.16318",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.16317",
-      "version": 1,
-      "title": "The Northcott number of $\\mathbb{Q}^{\\mathrm{ab}}\\setminusμ$",
-      "abstract": "We prove that $\\operatorname{Nor}_h(\\mathbb{Q}^{\\mathrm{ab}}\\setminusμ)=\\frac{\\log 7}{12}$.",
-      "authors": [
-        "Masao Okazaki"
-      ],
-      "categories": [
-        "math.NT"
-      ],
-      "primary_category": "math.NT",
-      "published": "2026-12-10T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-11T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.16317",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
