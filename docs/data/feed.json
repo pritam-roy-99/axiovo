@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:40:42.456021+00:00",
+  "generated_at": "2026-12-14T14:34:21.992474+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -53205,6 +53205,47 @@
       "doi": ""
     },
     {
+      "id": "2612.16028",
+      "version": 1,
+      "title": "$\\mathbb{Q}$-Gorenstein smoothings of quotient-cusp singularities",
+      "abstract": "We study $\\mathbb{Q}$-Gorenstein smoothings of quotient-cusp singularities. Suppose that the canonical cover admits a $\\mathbb{Z}/2\\mathbb{Z}$-equivariant smoothing with trivial action on the base. We prove that its dual cycle $D$ is anticanonical on a smooth rational surface $Y$ and that the reflection of $D$ induced by the covering involution extends to a holomorphic involution of $Y$ acting freely on $Y\\setminus D$. This answers a question of Simonetti [Trans Amer Math Soc 2026], who constructed an equivariant smoothing from such an anticanonical pair. For a non-complete-intersection canonical cover, we obtain a finite set of integer sequences, called admissible ordered chains, from polygon triangulations with incidence bounds determined by the ordered resolution graph. A $\\mathbb{Q}$-Gorenstein smoothing exists precisely when this set is nonempty. Exactly ten smoothable symmetric cusps of embedding dimension twelve admit no equivariant smoothing. The chains have a geometric interpretation in terms of rational rulings and are related to the $k$-sequences in the Christophersen--Stevens classification for cyclic quotient surface singularities. For each such quotient-cusp, the Milnor fiber and its boundary identification determine an admissible chain for every $\\mathbb{Q}$-Gorenstein smoothing component. Conversely, the equivariant construction realizes every admissible chain, and each component obtained from a given chain determines that same chain. When the fundamental cycle is reduced, two components determine the same chain if and only if a diagonal automorphism of the singularity carries one to the other. In this case, the admissible ordered chains classify the components up to diagonal automorphisms.",
+      "authors": [
+        "Heesang Park",
+        "Dongsoo Shin"
+      ],
+      "categories": [
+        "math.AG",
+        "math.SG"
+      ],
+      "primary_category": "math.AG",
+      "published": "2026-12-10T03:10:14Z",
+      "updated": "2026-12-10T03:10:14Z",
+      "link": "https://arxiv.org/abs/2612.16028",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.16027",
+      "version": 1,
+      "title": "Predicate-aware coset geometry for restricted lattice search",
+      "abstract": "We study exact lattice search under primitive integer linear predicates. A dual representer bounds the layer indices inside a ball. Integer completion then reduces bounded search to lower-rank shortest and closest vector problems. At each enumeration node, we derive the exact continuous predicate range from Gram-Schmidt data and combine it with a prefix congruence. Testing both conditions on the same value preserves complete listing and minimum search. Compatible completions preserve the certificate. With a completion column fixed, optimizing a compatible normal is an affine closest vector problem in the dual lattice. Exact-arithmetic checks validate the implementation. Paired synthetic experiments distinguish node savings from preparation and traversal costs.",
+      "authors": [
+        "Fengxia Liu",
+        "Zixian Gong",
+        "Zhiming Zheng",
+        "Maozhi Xu"
+      ],
+      "categories": [
+        "cs.CR"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-12-10T03:08:43Z",
+      "updated": "2026-12-10T03:08:43Z",
+      "link": "https://arxiv.org/abs/2612.16027",
+      "topics": [],
+      "doi": ""
+    },
+    {
       "id": "2612.16026",
       "version": 1,
       "title": "Stand Alone, Improve Together: Distributed Error-Aware Collaborative Inference for Edge Large Language Models",
@@ -91068,51 +91109,6 @@
       "published_date_precision": "day",
       "updated": "2026-12-11T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.16317",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.16316",
-      "version": 1,
-      "title": "A Non-spectrality Criterion Based on Zeros of the Fourier Transform and Its Applications",
-      "abstract": "Let $\\{A_k\\}_{k=1}^\\infty\\subset M_{s}(\\mathbb{R})$ be a sequence of expanding matrices and $\\{D_k\\}_{k=1}^\\infty$ a sequence of finite digit sets in $\\mathbb{Z}^s$. In this paper, we consider a Borel probability measure $μ_{A_n,D_n}$ formed via infinite convolution given by \\[ μ_{A_n,D_n} = δ_{A_1^{-1}D_1} * δ_{(A_2A_1)^{-1}D_2} * δ_{(A_3A_2A_1)^{-1}D_3} * \\cdots. \\] We establish a necessary condition for spectrality in terms of the Fourier zero sets of the convolution factors. It yields a non-spectrality criterion that can be checked directly from the expanding matrices and digit sets. As a main application, we characterize the spectrality of one-dimensional self-similar measures generated by contraction ratio $ρ\\in(0,1)$ and two-segment consecutive digit sets $D\\subset\\mathbb{Z}$ with unequal segment lengths. Moreover, we show that if a self-similar measure generated by a two-segment consecutive digit set $D$ is spectral, then $D$ tiles $\\mathbb{Z}$ by translations. This is analogous to the result in [15] that a spectral union of two intervals tiles $\\mathbb{R}$ by translations.",
-      "authors": [
-        "Jing-Cheng Liu",
-        "Hai-Xia Zhou"
-      ],
-      "categories": [
-        "math.FA"
-      ],
-      "primary_category": "math.FA",
-      "published": "2026-12-10T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-11T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.16316",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.16315",
-      "version": 1,
-      "title": "A Hybrid Discrete Differential Evolution Algorithm with Tardiness-Guided Destroy-and-Repair Local Search for the Customer Order Scheduling Problem with Missing Operations",
-      "abstract": "This paper addresses the customer order scheduling problem with missing operations, in which a customer order need not be processed on every machine and the objective is to minimize the total tardiness of the orders. The problem is $\\mathcal{NP}$-hard and the size of its search space makes exact optimization impractical for the instances encountered in industrial practice. In this paper, we have proposed a hybrid discrete differential evolution algorithm for this problem. The mutation and crossover operators are designed by considering the permutation structure of the solution, and the inheritance ratio of the crossover is adjusted according to the difference in fitness between the two parents. The evolutionary search is hybridized with a destroy-and-repair local search in which orders are selected for removal by a weighting that combines the tardiness of an order with its position in the sequence, so that an order which finishes on time but delays the orders placed after it also becomes a candidate for relocation. All parameters of the proposed algorithm are calibrated using iterated racing. The proposed approach is tested on the 640 benchmark instances of de~Abreu et~al.~\\cite{DEABREU2022101149}, which are the standard benchmark instances for this problem in the literature, and is compared with the ten methods reported for the same benchmark. The computational results show that the proposed algorithm obtains an average relative deviation index of 0.10 against 0.48 for the best of the existing methods, and returns the best known solution for 71.72\\% of the instances against 21.88\\% for the state-of-the-art approach. The improvement is statistically significant according to the Wilcoxon signed-rank test, and is obtained while consuming about one tenth of the computation time allowed to the competing methods.",
-      "authors": [
-        "Gaurav Srivastava",
-        "Tanmesh Singh",
-        "Krishna Pratap Singh",
-        "Sachchida Nand Chaurasia",
-        "Rammohan Mallipeddi"
-      ],
-      "categories": [
-        "cs.NE"
-      ],
-      "primary_category": "cs.NE",
-      "published": "2026-12-10T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-11T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.16315",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
