@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:57:48.965637+00:00",
+  "generated_at": "2026-12-15T17:02:17.718437+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -2037,7 +2037,7 @@
         "Xiaohua Qi",
         "Zan Li",
         "Xiaoze Jiang",
-        "Jingwei Zhu",
+        "Jingwei Zhuo",
         "Kaiqiao Zhan",
         "Xuanping Li"
       ],
@@ -36794,7 +36794,7 @@
       "abstract": "This paper studies optimal insurance design under monotone mean-variance (MMV) preferences with background risk. For general distortion premiums, we establish strong duality and characterize optimal incentive-compatible indemnities. In the absence of background risk, a stop-loss contract is optimal under convex distortions. For concave distortions, we develop a constructive method that recovers an optimal indemnity directly from the slope of a greatest convex minorant. Moreover, every optimal indemnity under classical mean-variance (MV) preferences can be paired with an MMV-optimal indemnity that pays no more at any loss level. In the presence of background risk, we derive an explicit representation of an optimal indemnity in terms of the unique dual minimizer for arbitrary dependence structures and develop a convergent algorithm for computing both. More explicit characterizations are obtained under comonotonicity and countermonotonicity for the expected-value premium principle. Interestingly, an independent background loss, which leaves insurance demand unchanged under classical MV preferences, can increase the optimal deductible under MMV preferences, whereas a comonotone background loss can reduce it. Finally, a numerical study compares optimal indemnities and MMV values across dependence structures and examines the effects of premium loading and risk aversion on optimal coverage.",
       "authors": [
         "Xia Han",
-        "Jianxin Li"
+        "Jianxuan Li"
       ],
       "categories": [
         "q-fin.RM"
@@ -65221,12 +65221,12 @@
     {
       "id": "2612.20354",
       "version": 1,
-      "title": "Safe Gradient Flows for Mean--Covariance Optimization",
+      "title": "Safe Gradient Flows for Mean-Covariance Optimization",
       "abstract": "This paper studies stochastic programs whose objective and constraints admit exact or approximate representations in terms of the mean and covariance of distributions with finite, second-order moments. We develop safe gradient flows to solve these problems that minimally modify the objective gradient direction while rendering the constraints feasible and forward invariant. To do this, we first obtain directly applicable first-order optimality conditions in terms of a matrix Mangasarian--Fromovitz constraint qualification. Then, we show how the pointwise conic program that defines a multiplier-based flow is strictly feasible and admits a unique optimal velocity. After this, we show how the multiplier formulation is equivalent to a velocity flow version, the mean-covariance safe gradient flow, and establish its stability properties (asymptotic, and exponential, respectively) under appropriate regularity conditions. In connection with stochastic control problems, we characterize affine stochastic differential equations that exactly realize the prescribed mean-covariance trajectories without requiring the underlying distributions to be Gaussian. This characterization includes a minimum-energy realization and a compatibility condition for singular covariance matrices. Numerical examples, including a motion planning problem for a very large swarm, illustrate the safety, convergence, and performance of the proposed approach.",
       "authors": [
         "Xuting Gao",
-        "Jorge Cort{é}s",
-        "Sonia Mart{í}nez"
+        "Jorge Cortés",
+        "Sonia Martínez"
       ],
       "categories": [
         "math.OC"
