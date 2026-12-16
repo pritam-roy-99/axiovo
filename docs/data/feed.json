@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:18:02.550599+00:00",
+  "generated_at": "2026-12-16T14:52:11.992628+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -22645,6 +22645,201 @@
       "topics": [
         "computer-ai"
       ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.23994",
+      "version": 1,
+      "title": "A Geometric and Vertical Assessment of GlobalBuildingAtlas (GBA) Against 3D-BAG in the Netherlands",
+      "abstract": "The growing availability of large-scale 3D building datasets creates new opportunities for urban analysis and geospatial applications. However, differences in data sources, geometric representations, acquisition times, and height estimation methods make cross-dataset comparisons challenging. This study evaluates the geometric and vertical consistency of the GlobalBuildingAtlas (GBA) against the Dutch 3D BAG dataset in Amsterdam and Utrecht, covering 474,635 reference building records. Geometric agreement is assessed through polygon-based spatial matching and metrics including Intersection over Union (IoU), precision, recall, and F1-score. Matching configurations (one-to-one, many-to-one, one-to-many, and many-to-many) and unmatched features are also examined. Vertical consistency is evaluated using Mean Absolute Error (MAE) and Root Mean Square Error (RMSE). After preprocessing, GBA contains 512,325 buildings, 7.94% more than the 3D BAG reference. The results provide a broader assessment of dataset agreement across geometric representation and building height. Importantly, these comparisons measure inter-dataset agreement rather than independently verified absolute accuracy. The findings demonstrate that building counts or footprint overlap alone are insufficient for evaluating global building datasets. Differences in height definitions, data sources, and temporal coverage must also be considered when assessing their suitability for urban-scale applications.",
+      "authors": [
+        "Farnia Ayati",
+        "Daniel Khosravi",
+        "Abbas Azari"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CG"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-15T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-16T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.23994",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.23993",
+      "version": 1,
+      "title": "Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy",
+      "abstract": "Large language models are used as agents that call external tools and reason over the returned content. This capability exposes them to indirect prompt injection (IPI), in which malicious instructions embedded in tool outputs can redirect an agent toward an attacker's goal. Existing IPI defenses remain vulnerable to adaptive attackers, motivating automated red teaming to strengthen them. However, naive automated red teaming can collapse to a narrow set of previously discovered tactics instead of exploring distinct attack mechanisms. Even when new mechanisms are discovered, existing IPI red teaming frameworks use them only to expose vulnerabilities rather than to construct a deployable defense. We introduce AdapTax, a training-free framework that adaptively constructs an interpretable taxonomy during offline defense optimization. The taxonomy records each discovered attack family, its underlying mechanism, and a defense guide. At each cycle, an attack generator searches for mechanisms absent from the current taxonomy, and the taxonomy is updated with the selected attack candidate. AdapTax then synthesizes candidate defense prompts from the complete taxonomy and selects the candidate with the highest score on an evaluation set containing one exemplar from each accumulated family. Constructed on a single environment and evaluated on environments whose tasks and injection goals it never saw, AdapTax gives the best balance between security and task utility across adaptive and fixed attacks in each of three independent constructions. Ablations show that accumulating families across cycles, the iterative loop, and adding novel mechanisms to the taxonomy before they succeed each account for gains well beyond the variation between constructions.",
+      "authors": [
+        "Sanghyeok Park",
+        "Ik-hwan Kim",
+        "Soohyuk Jang",
+        "Gyeongtae Yoo",
+        "Wuhyeong Doh",
+        "Sungroh Yoon"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-12-15T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-16T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.23993",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.23992",
+      "version": 1,
+      "title": "Simple modules and Kac modules for the modular contact Lie superalgebra D(n)",
+      "abstract": "Let $\\mathcal D(n)$ be the contact Lie superalgebra with even part $W(1;n)$ over an algebraically closed field of characteristic $p>3$. Yao and Zhou classified the simple $\\mathcal D(n)$-modules for characters of height at most one. We complete the classification at all higher heights. For each simple module $S$ of the nonnegative subalgebra, we construct a polynomial of degree $p^n/a_S$, where $a_S$ is a power of $p$ determined by $S$. Its monic divisors parametrize the graded submodules of the induced Kac module. The distinct roots label the simple quotients, each of dimension $2a_S\\dim S$, and the root multiplicities give their composition multiplicities. For characters supported in a single positive degree below maximal height, we prove that the Kac modules are uniserial and compute their lengths. When the support index is divisible by $p$, its base-$p$ digits determine the only weight at which the length can exceed one. At maximal height we describe the blocks and the lengths of projective covers for two central reductions.",
+      "authors": [
+        "Liming Tang",
+        "Xiaomin Tang"
+      ],
+      "categories": [
+        "math.RA"
+      ],
+      "primary_category": "math.RA",
+      "published": "2026-12-15T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-16T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.23992",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.11977",
+      "version": 1,
+      "title": "Near-Tight Bounds for Symmetric Rendezvous on the Line Refute the 4.25 Conjecture",
+      "abstract": "Two players start two units apart on a line and move at speed at most one. They lack a common orientation and independently use the same randomized strategy. We prove that the minimum expected meeting time $V$ satisfies \\[ 4.250419600003733045<V<4.250674441443631378. \\] These computer-assisted bounds refute the conjecture $V=17/4$ of Han, Du, Vera and Zuluaga. The exhibited strategy has relative excess below $0.006\\%$. For the lower bound we use the same distribution of opposing paths in all conditional comparisons and bound the cost of several simultaneous restrictions on that distribution. For the upper bound we modify the continuation and probability of selected private histories in a renewal strategy. Independently of these certificates, we express $V$ as an absolutely convergent series of rational numbers with an explicit error bound. Every optimal path law uses unit-speed walks turning only at integer times. We give a Bellman equation for private decisions and specify an optimal law by a limit, without a convergence rate for individual probabilities.",
+      "authors": [
+        "Steve Alpern",
+        "Donglei Du",
+        "Qiaoming Han",
+        "Pierre Leone"
+      ],
+      "categories": [
+        "cs.GT"
+      ],
+      "primary_category": "cs.GT",
+      "published": "2026-12-15T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-16T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.11977",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.27822",
+      "version": 1,
+      "title": "Underwater Spectral Recovery via Multi-View Hyperspectral Imaging",
+      "abstract": "Underwater imaging suffers from wavelength-dependent absorption and scattering that distort scenes and obscure spectral signatures. While RGB restoration improves visual clarity, the outputs remain broadband and tied to the sensor's color space. We introduce a physically grounded framework that lifts underwater restoration to continuous spectral radiance using multi-view hyperspectral imaging. By representing continuous spectra via low-rank basis functions and leveraging multi-distance observations, our framework jointly constrains scene radiance and water parameters. We employ a robust sparse-to-dense pipeline: water parameters are estimated from consistent multi-view matches and then applied globally to invert the light transport model across the full images. Validated on physics-based synthetic data rendered via the Mitsuba 3 spectral path tracer, our method recovers physically meaningful radiance spectra and, as a downstream application, outperforms standard image restoration baselines.",
+      "authors": [
+        "Jonathan Sterckx",
+        "Alice James",
+        "Avishkar Seth",
+        "Laurens Diels",
+        "Michiel Vlaminck",
+        "Jan Aelterman",
+        "Endrowednes Kuantama",
+        "Hiep Luong"
+      ],
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ],
+      "primary_category": "eess.IV",
+      "published": "2026-12-15T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-16T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.27822",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2610.11551",
+      "version": 1,
+      "title": "New Lower Bound and Upper Bounds on the Regret for Online Sparse Linear Regression",
+      "abstract": "We study online sparse linear regression (OSLR) where any algorithm is restricted to accessing only $b$ out of $d$ attributes per instance for prediction and $b_0\\geq 0$ additional attributes after prediction, which was proved to be NP-hard. Previous work focused on designing computationally efficient algorithms under regularity assumptions, but did not characterize its information theoretic complexity. In this work, we give the first lower bound on the minimax regret of OSLR and design algorithms with better upper bounds without regularity assumptions. We characterize how minimax regret scales with problem-dependent parameters, capturing the information theoretic complexity of OSLR.",
+      "authors": [
+        "Xiaofeng Cao",
+        "Junfan Li",
+        "Langzhang Liang",
+        "Mingwei Xu",
+        "Xiao Zhang"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-15T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-16T00:00:00Z",
+      "link": "https://arxiv.org/abs/2610.11551",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2609.33438",
+      "version": 1,
+      "title": "Path2Spec: Path-Aware Specification Generation via Large Language Models",
+      "abstract": "Formal specifications are critical for program verification, comprehension, and maintenance, but manually writing them is costly and difficult to scale. Large Language Models (LLMs) show promise for automated specification generation, yet existing methods suffer from quality issues. We analyze a state-of-the-art approach and find that at least 34.6% of successfully verified specifications are logically incomplete compared with human-written references, a limitation overlooked by verification-based metrics. A major contributing factor is that existing methods treat programs as a whole, resulting in overly general, coarse-grained constraints. To address this issue, we introduce Path2Spec, a divide-and-conquer framework for specification generation through systematic path-based reasoning. Path2Spec uses LLMs to identify execution paths, generate path-specific specifications, and merge them into an overall specification. For complex programs where path-based generation struggles, Path2Spec employs a decompose-then-retry strategy that recursively splits programs into smaller subprograms based on logical branches, generates their specifications, and merges them back. We evaluate Path2Spec on two public benchmarks: SG-Bench (120 programs) and SV-COMP (265 programs). Path2Spec outperforms the state-of-the-art baseline SpecGen, achieving verification pass rates of 87.5% versus 65.8% on SG-Bench and 83.0% versus 57.0% on SV-COMP. Human evaluation further confirms that Path2Spec generates higher-quality specifications with better semantic alignment to the code. These results demonstrate the effectiveness of path-based reasoning in improving both the correctness and quality of LLM-generated specifications.",
+      "authors": [
+        "Dan Huang",
+        "Zhensu Sun",
+        "Huihui Huang",
+        "Jinfeng Jiang",
+        "Xiaofei Xie",
+        "Yintong Huo",
+        "David Lo"
+      ],
+      "categories": [
+        "cs.SE"
+      ],
+      "primary_category": "cs.SE",
+      "published": "2026-12-15T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-16T00:00:00Z",
+      "link": "https://arxiv.org/abs/2609.33438",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2609.24632",
+      "version": 1,
+      "title": "Feasibility Distance Fields for Heterogeneous Constraints in Robot Configuration Space",
+      "abstract": "Robot feasibility depends on collision avoidance and on kinematic and dynamic performance limits whose indicators differ in physical units and sensitivity to joint motion. We define a feasibility distance field as the configuration-space distance to a nonempty closed set of infeasible configurations. This gives heterogeneous constraints a common geometric margin. For a constant positive-definite joint-space metric on a compact joint box, we prove that nearest infeasible configurations exist and that the field is differentiable almost everywhere in the feasible interior. At differentiable points in this interior, the differential has unit dual norm, and we derive an exact projection formula. We give continuous formulations for dexterity, load-induced deformation, torque limits, and dynamic manipulability and identify conditions under which their failure sets are closed. We extend the framework to smooth configuration-dependent Riemannian metrics by minimizing path length over admissible motions. Under suitable completeness or compact-domain assumptions, the intrinsic field retains the Lipschitz and unit-gradient properties. We distinguish unrestricted manifold distances from distances constrained to finite joint domains. In both settings, differentiability in the feasible interior is equivalent to uniqueness of the initial direction of shortest paths to failure. On unrestricted manifolds, the Riemannian exponential recovers nearest points along minimizing geodesics. The distance to a finite union of failure sets equals the minimum of the individual distances. These distances determine maximal feasible neighborhoods and motion budgets for fixed constraints.",
+      "authors": [
+        "Xijing Cui",
+        "Huayan Pu",
+        "Jun Luo",
+        "Gang Wang"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-15T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-16T00:00:00Z",
+      "link": "https://arxiv.org/abs/2609.24632",
+      "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
     },
@@ -88679,186 +88874,6 @@
       "topics": [
         "computer-ai"
       ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.20855",
-      "version": 1,
-      "title": "Aggregation of Sequentially Rationalizable Choice",
-      "abstract": "We study the aggregation of sequentially rationalizable choice functions and correspondences, where choices are obtained through the successive application of two rationales rather than a single preference relation. We consider two notions of independence: independence across menus and monotone independence. For single-valued choices, we show that every aggregator on the domain of rational shortlist methods satisfying independence across menus and unanimity is dictatorial. For choice correspondences, we establish a more general impossibility result: on any domain containing all rational choice functions and satisfying expansion (\\(γ\\)) and WWARP, every aggregator satisfying monotone independence and unanimity is dictatorial. As a consequence, dictatorship also prevails on the domain of two-stage sequentially rationalizable choice correspondences. Our results show that relaxing the classical rationality assumption to accommodate sequential decision-making does not overcome the restrictive implications of Arrovian independence conditions.",
-      "authors": [
-        "Daivik Dev",
-        "Soumyarup Sadhukhan"
-      ],
-      "categories": [
-        "econ.TH"
-      ],
-      "primary_category": "econ.TH",
-      "published": "2026-12-13T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-15T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.20855",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.20854",
-      "version": 1,
-      "title": "Mean vertical dissipation and uniform attractors for the damped planar Navier--Stokes equations",
-      "abstract": "We study the mean vertical dissipation of kinetic energy and enstrophy for the damped Navier--Stokes equations on \\(\\R^2\\) with fixed horizontal viscosity. The vertical viscosity \\(\\varepsilon\\) tends to zero and the averaging time tends to infinity independently. Vanishing along a decreasing sequence \\(μ_j\\downarrow0\\) implies vanishing in the full joint limit for every translation-bounded \\(L^1_tH^1_x\\) force if and only if \\(q_*=\\limsup_{j\\to\\infty}μ_j/μ_{j+1}<\\infty\\). The upper limits are uniform over initial times, the weak translation hull and bounded sets of initial velocities. For \\(q_*<\\infty\\), the full upper limit is at most \\((\\sqrt{q_*}+1/\\sqrt{q_*})/2\\) times the upper limit along \\(\\{μ_j\\}\\), with optimal constant. We determine the sharp lower bound for the sampled upper limit at each prescribed full upper limit under a mean-square bound on the high vertical frequencies of the curl of the force. Maximizing over the dilated sequences \\(\\{λμ_j\\}\\), \\(1\\leλ\\le q_*\\), recovers the full upper limit. The proof uses a comparison with a passive scalar transported by the velocity at zero vertical viscosity. For a single smooth force, arbitrarily small in \\(L^\\infty(\\R;H^1(\\R^2))\\), the mean dissipation of the solution with zero initial velocity has a positive joint upper limit although both iterated limits vanish. We also construct two forces differing only in spatial Fourier phase. For zero initial velocity at time zero, their Stokes solutions have equal vertical dissipation at every later time and every \\(0<\\varepsilon\\le1\\). The joint upper limit is zero for one Navier--Stokes solution and positive for the other. Under a spatial approximation condition on the force, compact uniform attractors exist in \\(H^1\\) and are upper semicontinuous at zero vertical viscosity.",
-      "authors": [
-        "Zefu Feng"
-      ],
-      "categories": [
-        "math.AP"
-      ],
-      "primary_category": "math.AP",
-      "published": "2026-12-13T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-15T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.20854",
-      "topics": [
-        "open-systems"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.20853",
-      "version": 1,
-      "title": "A Single-Letter Characterization of the Broadcast Channel Capacity Region",
-      "abstract": "We give a single-letter characterization of the capacity region of the general two-receiver discrete memoryless broadcast channel without feedback, a problem posed by Cover in 1972. For private messages, the region is the closure of a union of rectangles, each determined by a single use of the channel and a fixed number of finite auxiliary random variables satisfying a stationarity condition. We show that, for the Blackwell channel, two of these alphabets must grow without bound as the rate pair approaches a particular boundary point. We also give a stationary extension of Marton's inner bound that coincides with the capacity region of the general~broadcast~channel.",
-      "authors": [
-        "Farzin Salek",
-        "Graeme Smith"
-      ],
-      "categories": [
-        "cs.IT",
-        "math.IT"
-      ],
-      "primary_category": "cs.IT",
-      "published": "2026-12-13T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-15T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.20853",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.20852",
-      "version": 1,
-      "title": "Perfect Matchings and Trifferent Codes",
-      "abstract": "A ternary code is called trifferent if any three distinct codewords take three distinct values in some coordinate. Let $T(n)$ denote the maximum size of a trifferent code of length $n$. Bhandari and Khetan proved that $T(n)=Ω(1.162579^n)$. In this paper, we improve the exponential base by showing that $\\liminf_{n\\to\\infty}T(n)^{1/n}\\ge (8^8/9^7)^{1/8}=1.16984356\\ldots\\,$. More generally, we derive a lower bound on the asymptotic rate of $(q,3)$-hash codes for every fixed integer $q\\ge3$. We identify the perfect matchings of a $q$-regular bipartite graph with $q$-ary sequences. In counting ordered triples that are not separated in any coordinate, each ordered pair of perfect matchings whose symmetric difference consists of $r$ cycles contributes exactly $3^r$ triples. Applying this counting formula to graphs of large girth yields the desired bound.",
-      "authors": [
-        "Yubo Sun",
-        "Gennian Ge"
-      ],
-      "categories": [
-        "math.CO",
-        "cs.IT",
-        "math.IT"
-      ],
-      "primary_category": "math.CO",
-      "published": "2026-12-13T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-15T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.20852",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.20851",
-      "version": 1,
-      "title": "The Lebesgue Differentiation Theorem under Renorming in Infinite Dimensions",
-      "abstract": "This paper constitutes a first step toward establishing a connection between measure theory in infinite dimensions and the geometry of Banach spaces. To this end, we establish necessary and sufficient conditions for the validity of the Lebesgue differentiation theorem under arbitrary equivalent renormings of infinite-dimensional spaces. Our results also provide an infinite-dimensional interpretation of dimension-free estimates in classical harmonic analysis.",
-      "authors": [
-        "Zhouzhe Wang"
-      ],
-      "categories": [
-        "math.FA"
-      ],
-      "primary_category": "math.FA",
-      "published": "2026-12-13T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-15T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.20851",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.20850",
-      "version": 1,
-      "title": "Depth-Aware Visual Manipulation Relationship Reasoning with Gated Decoder-Layer Aggregation",
-      "abstract": "Object retrieval in cluttered scenes depends on removal order, since an object that appears graspable may still support or constrain its neighbors. Inferring this order from a single observation requires accurate object localization and recovery of a sparse, directed relationship graph over many possible ordered pairs. We propose a depth-aware model for visual manipulation relationship reasoning that jointly detects objects and predicts this graph from aligned RGB-D input. Specifically, DFormerV2-S produces multi-scale RGB-D features, while Deformable DETR generates object queries that are progressively refined across six decoder layers. For each ordered query pair, our relation head constructs a directed representation from every layer and combines the resulting evidence with pair-dependent sigmoid gates. Under the unified end-to-end protocol on the ManipRelaD dataset, the model achieves 31.68% triplet F1 and 13.91% full-scene accuracy, improving upon the strongest compared baseline by 8.69 and 2.94 percentage points, respectively.",
-      "authors": [
-        "Yucen Peng",
-        "Xibo Ke",
-        "Weibang Bai"
-      ],
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-12-13T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-15T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.20850",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.20849",
-      "version": 1,
-      "title": "2-group equivariant Alterfold TQFT",
-      "abstract": "We construct $2$-group equivariant Alterfold topological quantum field theories in arbitrary bulk dimension $n+1\\ge3$. For a $2$-group presented by a crossed module $χ$, the input is a $χ$-equivariant $S^n$-algebra satisfying strong semisimplicity, complete finiteness, and two Morita invariance conditions. Its higher representation theory produces an emergent $χ$-graded spherical $n$-category. We prove that the state sum yields a well-defined partition function satisfying the global $S^{k-1}$-relations. From this partition function we reconstruct a TQFT with both space and time boundaries. The construction specializes to the ordinary and $G$-equivariant Alterfold theories. In dimension three, we construct sphere algebras from spherical crossed-module graded fusion categories and identify the associated TQFTs with the Sözer--Virelizier state-sum HQFTs under the stated finiteness assumptions. This extends the Alterfold higher-algebra construction from group backgrounds to homotopy $2$-types.",
-      "authors": [
-        "Zixuan Feng",
-        "Zhengwei Liu"
-      ],
-      "categories": [
-        "math.QA",
-        "math-ph",
-        "math.CT",
-        "math.GT",
-        "math.MP",
-        "math.OA"
-      ],
-      "primary_category": "math.QA",
-      "published": "2026-12-13T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-15T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.20849",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.20848",
-      "version": 1,
-      "title": "DIFF-AE: Filling the Detail Gap in Visual Tokenizers with Diffusion Decoding",
-      "abstract": "A visual tokenizer plays a critical role in modern generative pipelines, as its reconstruction quality effectively determines the upper bound of overall generation performance. However, widely used KL-VAEs still suffer from reconstruction artifacts, which our spectral analysis attributes to a pronounced mid-high-frequency reconstruction gap. To address this, we propose DIFF-AE, which replaces the KL-VAE decoder with a diffusion model. Our theoretical and empirical analyses show that, for KL-VAEs, the effective sensitivity to different frequency components scales roughly linearly with their spectral energy, favoring high-energy low-frequency components and underemphasizing low-energy mid-high-frequency ones. In contrast, diffusion decoding is roughly logarithmic, saturating within high-energy low-frequency components while preserving sensitivity in low-energy mid-high-frequency components, thereby effectively balancing spectral emphasis and bridging the mid-high-frequency reconstruction gap. To exploit the full potential of stepwise diffusion decoding, we propose a diffusion-step-aware LPIPS loss (t-LPIPS) that emphasizes global perceptual coherence in early denoising steps and suppresses LPIPS-induced high-frequency perturbations in later steps. We further structure the latent space via a diffusion-step-aware Vision Foundation alignment loss (t-VF), optimizing the latent structure while avoiding over-regularization of fine details. On 256x256 ImageNet, DIFF-AE achieves superior reconstruction fidelity while maintaining comparable downstream generation performance, and demonstrates greater potential for fine-grained downstream visual manipulation tasks. The project page is https://xxkkxxx.github.io/DIFF-AE-Project-Page/",
-      "authors": [
-        "Xikang Guan",
-        "Zheng Gu",
-        "Jing Huo",
-        "Yanqi Bao",
-        "Gege Yuan"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-13T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-15T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.20848",
-      "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
     }
