@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:09:32.377610+00:00",
+  "generated_at": "2026-12-16T22:38:25.054180+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -27819,11 +27819,13 @@
         "cs.RO"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-12-15T08:25:12Z",
-      "updated": "2026-12-15T08:25:12Z",
+      "published": "2026-12-15T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-16T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.23995",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.21066",
@@ -50098,6 +50100,51 @@
       "published_date_precision": "day",
       "updated": "2026-12-16T00:00:00Z",
       "link": "https://arxiv.org/abs/2609.24632",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.06857",
+      "version": 1,
+      "title": "Agent Is All You Need: An Adaptive Learner for Code Distance Certification at Scale",
+      "abstract": "Code distance quantifies the protection provided by a quantum error-correcting code, yet computing it exactly is NP-hard in general. For large quantum low-density parity-check codes, exact distances often remain unresolved. We introduce a language-model agent that analyzes code structures to design and implement tailored algorithms on the fly, reformulating both search strategies and pruning rules for each code. Across 30 codes with up to 32,768 qubits, including 25 with previously unresolved distances, the agent determines exact distances for 26 codes and improves the best published upper bounds for eight. On five benchmark code distance searches, it requires 4-22 min, whereas an exhaustive solver takes 18 and 30 min on two and reaches a four-hour limit on the remaining three. The pruning rules used in the lower-bound searches are formally verified in Lean 4, providing machine-checked guarantees of their validity. These results suggest a new route to certifiable optimization through adaptive algorithm design guided by problem structure.",
+      "authors": [
+        "Hong-Ye Hu",
+        "Shi-Xin Zhang"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "primary_category": "quant-ph",
+      "published": "2026-12-15T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-16T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.06857",
+      "topics": [
+        "error-correction"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2506.13238",
+      "version": 1,
+      "title": "Asymptotic Expansion of the Gaussian Integral Operators on Riemannian submanifolds of $\\mathbb{R}^{n}$",
+      "abstract": "We give a direct radial calculation of the all-order asymptotic expansion of the extrinsic Gaussian integral operator on a smooth compact Euclidean submanifold without boundary. The calculation expresses the coefficients in terms of spherical averages and Gaussian moments. The first-order coefficient is a Schrödinger operator $\\mathcal L=-Δ+V$ with a curvature potential. We give the second-order coefficient in spherical-moment form and prove a uniform $O(\\varepsilon^{N+1})$ remainder on the submanifold for each fixed smooth input after truncation at order $N$.",
+      "authors": [
+        "Jia-Ming",
+        "Liou",
+        "Chi-Chien Lu"
+      ],
+      "categories": [
+        "math.DG"
+      ],
+      "primary_category": "math.DG",
+      "published": "2026-12-15T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-16T00:00:00Z",
+      "link": "https://arxiv.org/abs/2506.13238",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
@@ -88227,52 +88274,6 @@
       "published_date_precision": "day",
       "updated": "2026-12-15T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.21974",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.21973",
-      "version": 1,
-      "title": "SCOPE: LLM-Driven Scenario Simulation for AI Impact Assessment",
-      "abstract": "AI Impact Assessment (AIIA) has become central to trustworthy AI governance, yet remains difficult to operationalize at scale. We introduce SCOPE, an LLM-assisted framework for scenario-based AIIA that integrates document reasoning, taxonomy-grounded event generation, simulation, and criteria-based impact reporting. Rather than generating assessments directly from source materials describing the AI system, SCOPE simulates how events arising within an AI system's workflow can propagate through operational processes and produce broader ethical and social impacts. We evaluate SCOPE across four AI systems in child welfare, industrial safety, generative AI, and business support. SCOPE identifies a broader range of impacts and affected stakeholders than approaches that generate reports or scenarios directly from system documentation. A comparison with a version of SCOPE that does not use simulation further shows that simulation helps reveal downstream consequences and indirectly affected stakeholder groups. In a separate human evaluation on two public-sector systems, 28 evaluators trained in AI ethics and impact assessment prefer SCOPE over direct report generation in 86% of Thoroughness and 82% of Practical Usefulness judgments. By generating inspectable scenarios and identifying affected stakeholders, SCOPE supports human-led AIIA without replacing human judgment.",
-      "authors": [
-        "Yuna Park",
-        "Seunggeun Lee",
-        "Heejin Kim"
-      ],
-      "categories": [
-        "cs.CY"
-      ],
-      "primary_category": "cs.CY",
-      "published": "2026-12-14T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-15T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.21973",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.21972",
-      "version": 1,
-      "title": "Deterministic and probabilistic asymptotics for Faltings's delta function",
-      "abstract": "We prove that the Faltings's delta function $δ_{\\mathrm{Fal}}(X)$ satisfies the asymptotic expansion $δ_{\\mathrm{Fal}}(X)= Ag_X+o(g_X)$, with an explicit constant $A$, for any sequence of compact hyperbolic Riemann surfaces of genus $g_X\\to\\infty$ with a uniform spectral gap, a uniform lower bound on the systole, and Benjamini--Schramm convergence to the hyperbolic plane. The same asymptotic holds for congruence towers of Shimura curves, and in probability for random covers of a fixed surface, for Weil--Petersson random surfaces, and for Brooks--Makover sequences. For Weil--Petersson random surfaces we also obtain a power-saving in the error term. By comparing the uniformizing metric of a compactified modular curve $X$ with the hyperbolic metric of the open curve $Y= Γ\\backslash\\mathbb H$, we prove $δ_{\\mathrm{Fal}}(X)=Ag_X+O_ε(g_X\\,N^{-1/64+ε})$ uniformly for all congruence subgroups $Γ\\subseteqΓ_0(N)$, including those defining $X_0(N)$, $X_1(N)$, and $X(N)$.",
-      "authors": [
-        "Jay Jorgenson",
-        "Jürg Kramer",
-        "Lejla Smajlović",
-        "Polyxeni Spilioti"
-      ],
-      "categories": [
-        "math.NT",
-        "math.DG"
-      ],
-      "primary_category": "math.NT",
-      "published": "2026-12-14T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-15T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.21972",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
