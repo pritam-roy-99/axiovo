@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:14:46.366216+00:00",
+  "generated_at": "2026-12-18T19:44:16.330773+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -8956,7 +8956,7 @@
         "Tereza Vakhtel",
         "Carlos Errando-Herranz",
         "Maximilian Rimbach-Russ",
-        "Sofia M. Patomaäki"
+        "Sofia M. Patomäki"
       ],
       "categories": [
         "cond-mat.mes-hall",
@@ -36112,7 +36112,7 @@
         "Lillian Jiang",
         "Jerry W. Xuan",
         "Adina D. Feinstein",
-        "Darryl Znearby. Seligman",
+        "Darryl Z. Seligman",
         "David R. Ciardi",
         "Kimberly Ward-Duong",
         "Claire Finley",
