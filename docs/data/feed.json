@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:16:33.362412+00:00",
+  "generated_at": "2026-12-21T22:58:28.720921+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -58333,6 +58333,208 @@
       "doi": ""
     },
     {
+      "id": "2612.28543",
+      "version": 1,
+      "title": "Inverse problems for semilinear wave equations with unbounded coefficients and nonsmooth power type nonlinearities",
+      "abstract": "We study inverse problems for semilinear wave equations with nonsmooth power type nonlinearities in $Ω\\times(0,T)$, where $Ω\\subset\\mathbb{R}^n$, $n\\geq 1$, is a bounded convex domain. For the nonlinearity $q|u|^r u$ with $r>0$ and a time-dependent coefficient $q\\in L^p$, we show that the Dirichlet-to-Neumann map uniquely determines $q$ in the causal set, which is the largest set where this is possible. If $q$ does not vanish identically there, the exponent $r$ is determined as well. Previous results based on higher order linearization require integer exponents and smooth coefficients. More generally, for nonlinearities given by finite sums of such terms, the Dirichlet-to-Neumann map determines all the coefficients in the causal set and all exponents whose coefficients do not vanish identically there. Since higher order linearization is not available for nonsmooth nonlinearities, we use the homogeneity of the nonlinearity to derive integral identities for products of plane waves, and invert them using a support theorem for the Radon transform of $L^1$ functions.",
+      "authors": [
+        "Suvi Anttila",
+        "Teemu Tyni"
+      ],
+      "categories": [
+        "math.AP"
+      ],
+      "primary_category": "math.AP",
+      "published": "2026-12-17T12:33:34Z",
+      "updated": "2026-12-17T12:33:34Z",
+      "link": "https://arxiv.org/abs/2612.28543",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.28542",
+      "version": 1,
+      "title": "Realizing additive categories as $n$-cluster tilting subcategories",
+      "abstract": "Let $\\mathcal{M}$ be an idempotent complete additive category. In this paper, using the higher Auslander correspondence for exact categories, we give a classification of all possible realizations of $\\mathcal{M}$ as an $n$-cluster tilting subcategory of an idempotent complete exact category in terms of resolving subcategories of the functor category. Then, using this result, we give a classification of all $n$-exact structures on $\\mathcal{M}$.",
+      "authors": [
+        "Ramin Ebrahimi",
+        "Jiaqun Wei"
+      ],
+      "categories": [
+        "math.RT"
+      ],
+      "primary_category": "math.RT",
+      "published": "2026-12-17T12:33:13Z",
+      "updated": "2026-12-17T12:33:13Z",
+      "link": "https://arxiv.org/abs/2612.28542",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.28541",
+      "version": 1,
+      "title": "An Observation-Constrained Flow-Matching Solver for 3D Seismic Data Reconstruction",
+      "abstract": "Environmental constraints and acquisition costs often lead to sparse or irregular sampling of seismic data. Reconstructing missing traces is an underdetermined inverse problem, especially when large contiguous gaps leave few neighboring observations. Generative models can characterize reconstruction uncertainty, but diffusion-based methods often require many sampling steps, making inference costly for large 3D seismic volumes. We propose an observation-constrained flow-matching (OCFM) method for 3D seismic data reconstruction. The model learns a conditional velocity field from paired complete and incomplete seismic records. During inference, it transforms Gaussian noise in the missing region into reconstructed traces by integrating an ordinary differential equation over a small number of steps. The observed traces remain fixed throughout this process. A hybrid CNN-Transformer network captures local waveform features and long-range spatial correlations. A cosine-annealed training schedule gradually increases the fraction of missing traces to help the network learn to reconstruct large gaps. We evaluate OCFM on two field seismic datasets under continuous, random, and regular missing-trace patterns. Repeated reconstructions from different noise realizations provide estimates of variability in the missing traces. In the reported timing experiment, OCFM reduces inference time relative to the diffusion-based baseline.",
+      "authors": [
+        "Xinyang Wang",
+        "Hongbo Bing",
+        "Xintong Dong"
+      ],
+      "categories": [
+        "physics.geo-ph"
+      ],
+      "primary_category": "physics.geo-ph",
+      "published": "2026-12-17T12:32:44Z",
+      "updated": "2026-12-17T12:32:44Z",
+      "link": "https://arxiv.org/abs/2612.28541",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.28540",
+      "version": 1,
+      "title": "Architecture-Dependent Interactions and Collective Behavior of Star-Polymer-Like Brushes",
+      "abstract": "Star-polymer-like brushes consist of polymer arms tethered to a common core and provide model colloids with effective interactions tunable through polymer length, density, and arm stiffness. We use Brownian dynamics simulations to investigate how the effective interactions and collective behavior depend on arm stiffness and tethering architecture. In hedgehog brushes, the bending stiffness of the arms extends to the joint with the core; in hairy ball brushes, this joint remains flexible. The radius of gyration of both architectures increases with stiffness and saturates, while hairy ball brushes remain smaller than their hedgehog counterparts. Counterintuitively, stiffer arms make the effective pair repulsion softer. This softening also affects collective behavior: increasing stiffness makes the brush assemblies more gas-like. However, for stiff arms, hairy ball brushes repel up to twice as strongly as hedgehog brushes, a feature we attribute to a larger entropic penalty upon overlap.",
+      "authors": [
+        "Stephan Hufnagl",
+        "Edyta Raczyłło",
+        "Svyatoslav Kondrat",
+        "Christos N. Likos",
+        "Andreas Zöttl"
+      ],
+      "categories": [
+        "cond-mat.soft"
+      ],
+      "primary_category": "cond-mat.soft",
+      "published": "2026-12-17T12:32:36Z",
+      "updated": "2026-12-17T12:32:36Z",
+      "link": "https://arxiv.org/abs/2612.28540",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.28539",
+      "version": 1,
+      "title": "CosmoTherm: a numerical framework for cosmological thermalization and CMB spectral distortions",
+      "abstract": "CosmoTherm is a flexible C++ code for modelling the evolution and thermalization of the cosmic microwave background (CMB) photon spectrum throughout cosmic history, originally developed in 2011 and then heavily extended as part of the ERC-funded CMBSPEC group activities in Manchester, 2017-2023. It enables the study of CMB spectral distortions (SDs) produced by a wide range of physical processes, e.g., including acoustic heating, decaying, annihilating and interacting particles, cosmic strings and photon conversion processes involving axions or dark photons, forming a rich science case for upcoming CMB spectrometers. The code evolves the photon Boltzmann equation together with the baryonic plasma, accounting for their mutual interactions mediated by the standard thermalization processes: Compton scattering (CS), double Compton emission (DC) and bremsstrahlung (BR). Cosmological parameters can be varied to explore different cosmological scenarios, and several reionisation models are included using CosmoRec/Recfast++, together with the evolution of the global 21cm signal. Additional source terms can be readily incorporated, allowing the code to be adapted to new research questions. The code can also handle large distortion scenarios and relativistic Comptonization using the exact scattering kernel modelled with CSpack. In addition to the modelling of the average background distortions, CosmoTherm can also predict their anisotropies. These are treated using the so-called Frequency Hierarchy (FH) approach, which reduces the complexity of the problem by introducing frequency basis functions, thereby making it possible to compute SD transfer functions and power spectra. CosmoTherm also provides complementary tools for evaluating model predictions against COBE/FIRAS measurements through likelihood calculations and for forecasting their detectability with PIXIE-like experiments.",
+      "authors": [
+        "Sara Evangelista",
+        "Jens Chluba",
+        "Sandeep Kumar Acharya",
+        "Boris Bolliet",
+        "Bryce Cyr",
+        "Jiten Dhandha",
+        "Luke Hart",
+        "Wayne Hu",
+        "Thomas Kite",
+        "Andrina Nicola",
+        "Andrea Ravenni",
+        "Abir Sarkar",
+        "Rajat M. Thomas",
+        "Geoff Vasil",
+        "David Zegeye"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "primary_category": "astro-ph.CO",
+      "published": "2026-12-17T12:31:49Z",
+      "updated": "2026-12-17T12:31:49Z",
+      "link": "https://arxiv.org/abs/2612.28539",
+      "topics": [
+        "astrophysics",
+        "optics-optomechanics"
+      ],
+      "doi": ""
+    },
+    {
+      "id": "2612.28538",
+      "version": 1,
+      "title": "Uncertainty-Aware Deep Kernel Gaussian Process Estimation for Proximal Policy Optimisation Control in Mixed Autonomy Traffic Systems",
+      "abstract": "Autonomous vehicle (AV) control with reinforcement learning (RL) policy generation has been an active area of research. However, most state-of-the-art methods assume that data is available and sufficient for training, whereas in a practical traffic system, some data may be missing due to sensor failures or communication losses. This paper presents a probabilistic prediction approach leveraging deep kernel learning (DKL) to handle uncertainties arising from missing data during RL policy learning. The prediction result is induced into the policy learning of a proximal policy optimisation (PPO). DKL uses data from the initial episodes of policy learning to train a probabilistic prior before using it for the rest of the policy learning. The proposed framework is evaluated through simulations on a single-lane ring road in a mixed-autonomy environment. The results show that the approach retained approximately 98% of the cumulative reward achieved under the 'No Missing' condition. It also outperforms the PPO with standard Gaussian processes (GPs) as its prediction method and linear extrapolation for handling the missing data.",
+      "authors": [
+        "Esa Apriaskar",
+        "Xingyu Liu",
+        "Amornyos Horprasert",
+        "Lyudmila Mihaylova"
+      ],
+      "categories": [
+        "cs.LG",
+        "eess.SY"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-17T12:31:27Z",
+      "updated": "2026-12-17T12:31:27Z",
+      "link": "https://arxiv.org/abs/2612.28538",
+      "topics": [],
+      "doi": "10.1109/MFI71415.2026.11787729"
+    },
+    {
+      "id": "2612.28537",
+      "version": 1,
+      "title": "A proof of DAO",
+      "abstract": "We prove the full dynamical André--Oort conjecture (DAO) proposed by Baker and DeMarco. More generally, let $Φ=(f_1,\\dots, f_k):S\\times(\\mathbb{P}^1)^k\\to S\\times(\\mathbb{P}^1)^k$ be an algebraic family of split maps associated with a marked point, where the generic fiber of each $f_i$ is non-exceptional and has degree $d\\geq 2$. We give a criterion for the non-degeneracy of arbitrary intersections of bifurcation currents, and we prove the relative dynamical Manin--Mumford and Bogomolov conjectures proposed by DeMarco and Mavraki in this setting. To prove the above results, we develop a relative ergodic theory for families of endomorphisms of $\\mathbb{P}^k$ associated with a marked point, and we prove a generic transversality theorem with respect to the bifurcation measure. The other ingredients in the proof include a higher-dimensional renormalization procedure, local rigidity of Green measures, arithmetic equidistribution, a Diophantine approximation result, and a mixed Hodge--Riemann relation for geometric adelic line bundles.",
+      "authors": [
+        "Zhuchao Ji",
+        "Junyi Xie"
+      ],
+      "categories": [
+        "math.DS",
+        "math.AG",
+        "math.NT"
+      ],
+      "primary_category": "math.DS",
+      "published": "2026-12-17T12:27:46Z",
+      "updated": "2026-12-17T12:27:46Z",
+      "link": "https://arxiv.org/abs/2612.28537",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.28536",
+      "version": 1,
+      "title": "Copying Verbatim Is Not Trivial: Token Misalignment in Substring-Constrained Decoding",
+      "abstract": "Large language models (LLMs) often fail to copy text from their input verbatim, which matters for extractive tasks and for grounding generated text in source documents. Constrained decoding can guarantee verbatim copies by restricting the output to substrings of the input, but a copied text can be tokenized differently than in the input, so constraints built on the input's own token sequence block valid outputs. We study how much this token misalignment matters. We compile a byte-level suffix automaton of the input into token transitions in linear time and space, allowing every tokenization of every substring. The automaton is compiled offline and reused across decoding steps, requiring recompilation only when the source text changes. We extend it to free-form generation in which only the spans marked by the model are constrained. Across six models from 0.5B to 70B parameters and six tasks, including OARelatedWork-anchors, a new benchmark of copying the text around an anchor, we find that the effect of misalignment depends on the task. Ignoring it lowers exact match on SQuAD from 47.4 to 15.2, whereas handling it reaches 48.6. On LegalBench, it has little effect. On copying text around an anchor, ignoring it is worse than unconstrained decoding, while handling it improves the hit rate by up to 8 points (up to 3.4 when the output must also contain context beyond the anchor). On grounded generation, marking and constraining copied text improves FactsGrounding by 12.2 points, but marking alone yields the whole gain. Constraining guarantees verbatim copies at a small cost.",
+      "authors": [
+        "Martin Docekal",
+        "Martin Fajcik",
+        "Pavel Smrz"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-12-17T12:27:37Z",
+      "updated": "2026-12-17T12:27:37Z",
+      "link": "https://arxiv.org/abs/2612.28536",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.28535",
+      "version": 1,
+      "title": "Mass-Invariant Transformation of Pinned Divacancy-Interstitial Clusters into Hexagonal {113} Phase in ion implanted and Electron irradiated Si: In situ HRTEM, GPA Study and DFT calculations",
+      "abstract": "The structural evolution of radiation-induced defects in Si, progressing from the initial Watkins divacancy configuration pinned by two self-interstitials (V2-2I) to a new stable hexagonal H-Si113 phase, is investigated using in situ high-resolution transmission electron microscopy (HRTEM) irradiation experiments coupled with extensive HRTEM investigations and image simulations, geometric phase analysis (GPA), and density functional theory (DFT) calculations. We demonstrate that regardless of the implanted ion mass (Er+ vs. O+) or irradiation source (400 keV and 1250 keV electrons), the structural transformation follows a universally identical pathway. The dynamic HRTEM contrast evolution from the pristine V2-I-{113} state to the final H-Si113 structure is consistently described by a distinctive rhombus composed of four high-brightness spots. Notably, two lateral side spots lying along the horizontal axis within this configuration always exhibit enhanced brightness, directly signifying the formation of the Watkins divacancy core. The presence of oxygen decorating the dangling bonds cannot be excluded, as it further amplifies the intensity of these horizontal lateral spots. Strikingly, these bright spots correspond precisely to the atomic chains of the silicon lattice accumulating divacancies, with a localized crystallographic shear (~1.5 A) along <332> serving as the sole distinguishing factor between the evolving structures. This invariance and high thermal stability up to 700 C are rooted in a localized reconstruction mechanism confined entirely within the second coordination sphere of the defect core, where two split self-interstitials systematically shift from their native lattice sites directly into a divacancy configuration to form a pair of four-fold coordinated defects (FFCDs) accommodating stable di-interstitials, and finally the new H-Si113 phase.",
+      "authors": [
+        "L. Fedina",
+        "A. Gutakovskii",
+        "N. Zakharov",
+        "N. Sobolev"
+      ],
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "primary_category": "cond-mat.mtrl-sci",
+      "published": "2026-12-17T12:26:52Z",
+      "updated": "2026-12-17T12:26:52Z",
+      "link": "https://arxiv.org/abs/2612.28535",
+      "topics": [],
+      "doi": ""
+    },
+    {
       "id": "2612.28534",
       "version": 2,
       "title": "Exponential stabilization and spatial sign changes in one-dimensional thermoelasticity",
@@ -58348,6 +58550,47 @@
       "published": "2026-12-17T12:26:24Z",
       "updated": "2026-12-18T13:00:41Z",
       "link": "https://arxiv.org/abs/2612.28534",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.28533",
+      "version": 1,
+      "title": "A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering",
+      "abstract": "Recent advances in large language models (LLMs) have generated significant interest in their application to medical question answering (QA), particularly for open-ended, patient-facing scenarios. However, existing evaluation approaches for medical QA often rely on narrow benchmark datasets and limited automatic metrics that fail to assess critical aspects of model responses, including reasoning quality, factual correctness, and uncertainty. This paper presents a comprehensive benchmarking and evaluation framework for assessing LLM performance in open-ended medication-related QA. To support this evaluation, we introduce MedicineQuAD, a benchmark dataset comprising 17,592 open-ended QA pairs derived from official medication information published by the Therapeutic Goods Administration (TGA). The dataset covers 1,466 unique medications and includes six standardized patient-oriented questions with both short and long expert reference answers. Using this benchmark, we evaluate 16 widely used LLMs spanning both decoder-only and encoder-decoder architectures under a standardized zero-shot prompting setting. Model outputs are assessed using 14 complementary lexical and semantic evaluation metrics designed to capture multiple dimensions of answer quality. Experimental results show that although modern LLMs can generate fluent responses, many models still exhibit limitations in domain specificity, factual consistency, and safety-critical reasoning. These findings highlight the importance of rigorous benchmarking frameworks and domain-grounded evaluation methodologies for the safe deployment of LLM-based systems in healthcare information applications.",
+      "authors": [
+        "Ella Zarandi",
+        "Rishant Sharma",
+        "Alireza Orouji",
+        "Bahadorreza Ofoghi"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-12-17T12:25:51Z",
+      "updated": "2026-12-17T12:25:51Z",
+      "link": "https://arxiv.org/abs/2612.28533",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.28532",
+      "version": 1,
+      "title": "The Critical Dimension for the Reciprocal Problem in the Drury--Arveson Space",
+      "abstract": "We prove that the Drury--Arveson space $H_d^2$ is closed under taking reciprocals of functions bounded away from zero if and only if $d\\le6$. In this range, $|f|\\ge c>0$ implies $\\|1/f\\|_{H_d^2}\\le Cc^{-2}\\|f\\|_{H_d^2}$, where $C$ is an absolute constant independent of $d$. The natural isometric embeddings reduce the proof of the threshold to a positive result in dimension six and a counterexample in dimension seven. In dimension six, we use fifth-order horizontal derivatives on the Heisenberg group to control products of lower-order derivatives that arise when differentiating the reciprocal. At points of energy concentration, rescaling yields zero-free limit polynomials of weighted degree two or four. In each case, a volume estimate bounds the energy near these points by the energy on neighboring sets. In dimension seven, a quadratic form in the transverse variables and a logarithmically corrected power series give a counterexample. Appendices A and B give direct proofs in dimensions four and five. The dimension-five proof yields a nonlinear derivative estimate for zero-free functions without a uniform lower bound on their modulus.",
+      "authors": [
+        "Cao Guangfu He Li Zhang Shuqing"
+      ],
+      "categories": [
+        "math.CV",
+        "math.FA"
+      ],
+      "primary_category": "math.CV",
+      "published": "2026-12-17T12:25:36Z",
+      "updated": "2026-12-17T12:25:36Z",
+      "link": "https://arxiv.org/abs/2612.28532",
       "topics": [],
       "doi": ""
     },
@@ -66471,32 +66714,6 @@
       "updated": "2026-12-17T07:54:41Z",
       "link": "https://arxiv.org/abs/2612.28126",
       "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.28124",
-      "version": 1,
-      "title": "Markov Perturbed Utility Route Choice",
-      "abstract": "The paper formulates a traveler's choice of network flow as a perturbed utility maximization problem. The problem has a Markovian representation that includes the recursive logit and the NGEV models as special cases. Other variants of the model accommodate endogenous sparsity, whereby less attractive links receive exactly zero flow, with no choice set specification required. Estimation minimizing a Fenchel--Young loss, available under sparsity, yields consistent and asymptotically normal estimates. The Markov structure makes both solution and estimation scalable to large networks. We demonstrate the model in examples and an empirical application.",
-      "authors": [
-        "Sam Dulin",
-        "Mogens Fosgerau",
-        "Marco Nie",
-        "Thomas Kjær Rasmussen",
-        "Lok Hang",
-        "Wong",
-        "Rui Yao"
-      ],
-      "categories": [
-        "econ.EM"
-      ],
-      "primary_category": "econ.EM",
-      "published": "2026-12-17T07:54:04Z",
-      "updated": "2026-12-17T07:54:04Z",
-      "link": "https://arxiv.org/abs/2612.28124",
-      "topics": [
-        "open-systems"
-      ],
       "doi": ""
     },
     {
@@ -75911,6 +76128,33 @@
       "doi": ""
     },
     {
+      "id": "2612.28124",
+      "version": 1,
+      "title": "Markov Perturbed Utility Route Choice",
+      "abstract": "The paper formulates a traveler's choice of network flow as a perturbed utility maximization problem. The problem has a Markovian representation that includes the recursive logit and the NGEV models as special cases. Other variants of the model accommodate endogenous sparsity, whereby less attractive links receive exactly zero flow, with no choice set specification required. Estimation minimizing a Fenchel--Young loss, available under sparsity, yields consistent and asymptotically normal estimates. The Markov structure makes both solution and estimation scalable to large networks. We demonstrate the model in examples and an empirical application.",
+      "authors": [
+        "Sam Dulin",
+        "Mogens Fosgerau",
+        "Marco Nie",
+        "Thomas Kjær Rasmussen",
+        "Lok Hang Borison Wong",
+        "Rui Yao"
+      ],
+      "categories": [
+        "econ.EM"
+      ],
+      "primary_category": "econ.EM",
+      "published": "2026-12-17T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-21T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.28124",
+      "topics": [
+        "open-systems"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
       "id": "2612.28354",
       "version": 1,
       "title": "Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition",
@@ -85015,272 +85259,6 @@
       "published_date_precision": "day",
       "updated": "2026-12-21T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.29339",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.29354",
-      "version": 1,
-      "title": "Search for a gapped $\\mathbb{Z}_2$ spin liquid at the stripe-to-spiral transition of the triangular-lattice $J_1$-$J_2$ Heisenberg antiferromagnet",
-      "abstract": "Large-$N$ theory predicts that a noncollinear magnet disordered by quantum fluctuations can become a gapped $\\mathbb{Z}_2$ spin liquid. Field-theoretical arguments place this state next to incommensurate spiral order, near the boundary with a collinear phase. Establishing such a ground state in a simple spin-rotation-invariant Heisenberg model remains an open problem. We examine one such candidate, the spin-$1/2$ $J_1$-$J_2$ Heisenberg antiferromagnet on the triangular lattice for $J_2/J_1\\geq1$, where collinear stripe order gives way continuously to an incommensurate spiral in the classical limit. Early spin-wave studies disagreed on whether magnetic order survives at this transition, and the incommensurate pitch is difficult to resolve on finite clusters or with fixed unit cells. Using a three-site coarse-grained spiral projected entangled-pair state ansatz, we determine the ordering wave vector $\\mathbf{k}=(0,k)$ variationally by minimizing the energy directly in the thermodynamic limit. Stripe order with $\\mathbf{k}=(0,π)$ persists up to $J_2/J_1\\simeq1.45$, well beyond the classical boundary at $J_2/J_1=1$. The optimized wave vector then evolves smoothly towards $\\mathbf{k}=(0,2π/3)$, which describes coplanar $120^\\circ$ order on three decoupled triangular sublattices in the limit $J_2/J_1\\rightarrow\\infty$. Finite-bond-dimension extrapolations give an ordered moment of about $60\\%$ of its classical value throughout $1\\leq J_2/J_1\\leq2$, with a shallow minimum near the stripe-to-spiral transition. We find no evidence for an intervening nonmagnetic phase. The persistence of magnetic order is consistent with the stripe state softening along only one lattice direction.",
-      "authors": [
-        "Philipp Schmoll",
-        "Jan Naumann",
-        "Roberto Losada",
-        "Jens Eisert",
-        "Yasir Iqbal"
-      ],
-      "categories": [
-        "cond-mat.str-el",
-        "quant-ph"
-      ],
-      "primary_category": "cond-mat.str-el",
-      "published": "2026-12-17T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-21T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.29354",
-      "topics": [
-        "entanglement-steering"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.29628",
-      "version": 1,
-      "title": "Ampere-Class Large-Periphery Multifinger Al$_{0.65}$Ga$_{0.35}$N-Channel HEMTs",
-      "abstract": "We demonstrate large-periphery multifinger Al$_{0.65}$Ga$_{0.35}$N-channel high-electron-mobility transistors on sapphire for high-current operation. Devices with gate peripheries of 0.1-6 mm were fabricated with an identical gate length of 1.5 $μ$m, source-to-gate spacing of 2 $μ$m, and gate-to-drain spacing of 4.5 $μ$m. Absolute DC drain current increases from 0.027 to 0.86 A, while pulsed drain current increases from 0.033 to 1.35 A, with an ON/OFF ratio exceeding $10^{6}$ and gate leakage below $10^{-6}$ A/mm at $V_{\\mathrm{G}} = -30$ V. The 6-mm device sustains a three-terminal breakdown voltage of 455 V. These results demonstrate scalable high-current operation in extreme-bandgap AlGaN power transistors.",
-      "authors": [
-        "Abdullah Al Mamun Mazumder",
-        "Mafruda Rahman",
-        "Tariq Jamil",
-        "Muhammad Ali",
-        "Ankit Malik",
-        "Anthony Joyce",
-        "Manoj Kumar Chandra Mohan",
-        "Emils Gustav Benjamin Jurcik",
-        "Alexander Lyons",
-        "Grigory Simin",
-        "Samuel Graham",
-        "Asif Khan"
-      ],
-      "categories": [
-        "physics.app-ph"
-      ],
-      "primary_category": "physics.app-ph",
-      "published": "2026-12-17T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-21T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.29628",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.29629",
-      "version": 1,
-      "title": "Robust Portfolio Optimization under Carbon Intensity Uncertainty: Emissions Attribution and Data Reliability",
-      "abstract": "Carbon-capped portfolio mandates bound the weighted-average carbon intensity (WACI) of a portfolio, but the intensity coefficients are not uniquely defined: the same facility emissions yield different company totals under different attribution conventions, and the underlying records differ in reliability and timing. We construct uncertainty sets for these constraint coefficients from the spread between equity-share and full-facility attribution of facility emissions, refine them by evidence-reliability tiers, and admit only records available at the decision date. The sets yield box and budgeted robust carbon constraints in empirical and Wasserstein Mean--Conditional Value-at-Risk portfolio selection. For the support-constrained Wasserstein problem we characterize exactly when the support constraint is inactive for a given decision, and give a radius, computable before solving, below which the robust and penalized problems have the same optimal portfolios. In monthly out-of-sample backtests for 20 U.S. electric utilities over 2020--2024, portfolios meeting the cap on nominal coefficients exceed it in all 60 months under full-facility attribution, partly by construction; against a cap re-based on the same convention, the nominal Wasserstein portfolio still exceeds it in 25 months. Attribution-informed box constraints exceed the original cap in at most 6 months, by at most 0.09%; a uniformly tightened cap of matched conservatism exceeds it in up to 23 months at a higher ex-ante price, whereas a cap stated on full-facility coefficients complies at a lower price. In semi-synthetic experiments, the benefit of reliability-dependent sets depends on how conservatism is matched. Compliance is assessed against an alternative attribution and simulated values, not validated emissions.",
-      "authors": [
-        "Ehsan Pouryousefzadeh",
-        "Mohsen Jalaeian Farimani",
-        "Mostafa Khosh Chehre"
-      ],
-      "categories": [
-        "eess.SY",
-        "cs.SY",
-        "math.OC"
-      ],
-      "primary_category": "eess.SY",
-      "published": "2026-12-17T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-21T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.29629",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.29630",
-      "version": 1,
-      "title": "The Strong Atiyah Conjecture for torsion-free subgroups of hyperbolic groups",
-      "abstract": "We prove the strong Atiyah conjecture over $\\mathbb C$ for every torsion-free subgroup $H$ of a word-hyperbolic group $G$. The division closure of $\\mathbb C[H]$ in the ring of affiliated operators is a skew field, and $K[H]$ has no zero divisors over any field $K$ of characteristic zero. The main step realizes the von Neumann rank of a matrix over $\\mathbb C[H]$ as the trace of a projection in a finite matrix algebra over $C_r^*(H)$. Among equivariant operators satisfying an exponential bound and annihilating the prescribed kernel, a variational inequality selects one with exactly this kernel. An adjoint estimate and a count of geodesic cuts give rapid decay of the coefficients of its range projection. The construction extends to subgroups with torsion and to exponentially square-summable coefficients. The resulting ranks have a common denominator depending only on $G$.",
-      "authors": [
-        "Elena Bunina",
-        "Alexei Miasnikov",
-        "Kyrylo Muliarchyk"
-      ],
-      "categories": [
-        "math.GR"
-      ],
-      "primary_category": "math.GR",
-      "published": "2026-12-17T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-21T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.29630",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.29631",
-      "version": 1,
-      "title": "Mixing in bipartite graphs",
-      "abstract": "Given a graph $G$, the $reconfiguration$ $graph$ of $k$-colorings of $G$ is a graph whose vertices are $k$-colorings of $G$ and there is an edge between two $k$-colorings if they in color on exactly one vertex. The authors of ``Mixing 3-colourings in bipartite graphs\" (Lecture Notes in Computer Science, 2007) proved that given a bipartite graph $G$, deciding whether $R_k(G)$ is connected, for $k$ = 3, is co-NP-complete and left open the case for $k\\ge 4$. In this short note we prove that the decision problem is co-NP-hard when $k\\ge 4$.",
-      "authors": [
-        "Manoj Belavadi"
-      ],
-      "categories": [
-        "cs.DM",
-        "cs.DS",
-        "math.CO"
-      ],
-      "primary_category": "cs.DM",
-      "published": "2026-12-17T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-21T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.29631",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.29632",
-      "version": 1,
-      "title": "Photon sphere and shadow for a dyon-like black hole",
-      "abstract": "We present a non-extreme dyonic-like dilatonic charged black hole solution in a 4D gravitational model featuring $n > 1$ scalar and two Abelian vector fields, coupled via exponential terms involving two dilatonic coupling vectors. The solution is characterized by a dimensionless parameter $a$ ($0 < a < 2$), a function of these coupling vectors. The paper analyzes null and timelike circular geodesics, crucial for astrophysics, and eikonal approximation quasinormal modes of test fields. We report the black hole shadow angle and critical impact parameter, and consider a generalization to $n = +\\infty$.",
-      "authors": [
-        "V. D. Ivashchuk",
-        "G. A. Takey",
-        "U. S. Kayumov"
-      ],
-      "categories": [
-        "gr-qc"
-      ],
-      "primary_category": "gr-qc",
-      "published": "2026-12-17T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-21T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.29632",
-      "topics": [
-        "optics-optomechanics",
-        "astrophysics"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.29633",
-      "version": 1,
-      "title": "Healed, but on What? An Empirical Study of Self-Healing Web Locators Across Released Versions of Twenty-One Applications",
-      "abstract": "Self-healing libraries keep a web test running when a locator stops matching, by returning the most similar element on the new page. They are mostly evaluated on hand-made page mutations, counting a heal as a success when the step passes. We ask what healers return on changes that projects actually release, and whether the returned element still does what the original did. Our harness, ReleasePair, runs two released versions of an application side by side, harvests the locators a tester would write on the older one, finds those that match nothing on the newer one, and runs a healer on each. On 24 release pairs of 21 open-source applications, 412 of 2,202 locators (19%) broke. Healenium, run as shipped, returned an element for 401 of 407 breaks; 169 of them have a different function from the original. Similo, run from its authors' code, returned 401 elements, 163 with a different function. In Keycloak, where most breaks are renamed test hooks, about three heals in four are right; in the other nine applications with breaks, 124 of 205 Healenium heals have a different function. Three interface changes account for 48 of the different-function heals. The healers' scores discriminate imperfectly (AUC 0.85 and 0.86), and no cut-off we examined removes the wrong heals without discarding correct ones. Four AI labelling passes agreed on 602 of 681 rows; the author labelled the other 79 blind, and a blind check of 60 agreed rows found no disagreement. In this dataset a heal is best treated as a proposal to verify. Harness and data are public.",
-      "authors": [
-        "Suneet Malhotra"
-      ],
-      "categories": [
-        "cs.SE"
-      ],
-      "primary_category": "cs.SE",
-      "published": "2026-12-17T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-21T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.29633",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.29634",
-      "version": 1,
-      "title": "ALDTwin - A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing",
-      "abstract": "Atomic layer deposition (ALD) enables conformal thin film growth in advanced semiconductor fabrication, where equipment monitoring and maintenance ensure atomic-scale precision and consistency. In shared cleanrooms, however, monitoring tool health and predicting outcomes are challenging because single tools run diverse recipes, users, materials, and conditions with scarce fault labels. We present ALDTwin, a hybrid physics-based and data-driven digital twin with an LLM agent-coordinated workflow for weakly labeled ALD monitoring. It distinguishes intentional recipe-induced chamber conditioning from unintended equipment changes - drift, contamination and malfunctions. Using sensor data from a shared lab-scale ALD tool, the LLM agent coordinates data preparation and qualification before invoking simulation and anomaly models. Validated logs become process-relevant features, and an authoritative monitoring layer evaluates tool state, run completeness and data quality. Forty-four metrics are compared against adaptive recipe-specific baselines to suppress expected recipe variation and isolate equipment deviations. Qualified runs enter physics-based feature-scale simulation to estimate deposition outcomes; incomplete or abnormal runs bypass simulation but stay in longitudinal tracking, with abnormal runs escalated for engineer inspection. In parallel, two LSTM autoencoders detect abrupt deviations in multivariate sensor traces and gradual cross-run drift from process metrics. Metric-based anomaly scores feed a Kalman forecasting layer to project near-term tool behavior. By separating probabilistic LLM coordination from deterministic qualification and physics-based evaluation, ALDTwin integrates safeguards, unsupervised learning, simulation, and forecasting in an interpretable, self-verifying framework for trustworthy monitoring.",
-      "authors": [
-        "Jainil Dharmil Shah",
-        "Shao-Heng Yang",
-        "Xinyu Jia",
-        "Rishi Parikh",
-        "Shantanu Gupta",
-        "Vijay Gupta",
-        "Aditya Balu",
-        "Janhavi Giri",
-        "Gaurav Thareja",
-        "Santi Adavani",
-        "Zhihong Chen"
-      ],
-      "categories": [
-        "cs.CE"
-      ],
-      "primary_category": "cs.CE",
-      "published": "2026-12-17T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-21T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.29634",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.29635",
-      "version": 1,
-      "title": "Differentiation and van Est Theory of Simplicial Manifolds",
-      "abstract": "In this thesis, we develop a notion of differentiation for arbitrary simplicial manifolds and investigate its relation to van Est theory. We prove that simplicial manifolds satisfy Kan conditions in a suitable local sense. This allows us to extend existing methods for differentiating higher Lie groupoids to the setting of general simplicial manifolds and to define their associated higher Lie algebroids. To study the resulting higher Lie algebroid structures, we generalize classical van Est theory to arbitrary simplicial manifolds. We define a van Est map from cochains on simplicial manifolds to the Chevalley-Eilenberg algebra of the associated higher Lie algebroid, study its fundamental properties, and prove that it recovers the classical van Est map for Lie groupoids and Lie algebroids. Using the concept of frames for simplicial manifolds, we derive an explicit van Est formula and give an explicit description of the resulting split higher Lie algebroid structure on the tangent complex. Furthermore, we show that the van Est map admits a canonical kernel, which we determine explicitly, leading to a canonical formulation of differentiation on the level of graded algebras. Finally, we extend the van Est map to differential forms on simplicial manifolds and apply this construction to shifted symplectic structures. We thus obtain a differentiation functor from m-shifted symplectic higher Lie groupoids to m-shifted symplectic higher Lie algebroids.",
-      "authors": [
-        "Florian Dorsch"
-      ],
-      "categories": [
-        "math.DG"
-      ],
-      "primary_category": "math.DG",
-      "published": "2026-12-17T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-21T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.29635",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.29636",
-      "version": 1,
-      "title": "DyaGes: A Unified Model for Simultaneous Dyadic Gesture Generation",
-      "abstract": "Dyadic gesture generation requires jointly synthesizing the motions of two interlocutors while preserving individual motion characteristics and conversational coordination. Although existing speech-driven gesture synthesis methods have achieved realistic single-person motion, many dyadic approaches focus on predicting one participant's motion rather than generating both motion streams together. To address this limitation, we propose DyaGes, a unified two-stage framework that jointly generates coordinated gestures for both interlocutors from conversational audio and their respective style motion references. In the first stage, we independently train two residual vector quantized variational autoencoders (RVQ-VAEs) to learn separate representations of holistic hand-body motion for both interlocutors. In the second stage, a shared dyadic Transformer jointly predicts both motion streams within their respective latent spaces. An interaction-aware fusion module integrates complementary interlocutor-ordered acoustic contexts through successive cross-attention operations to model evolving conversational dependencies. Furthermore, a depth-wise autoregressive RVQ generation mechanism models dependencies across residual quantization levels to progressively refine fine-grained hand-body motion representations while predicting temporal positions within each level in parallel. Differentiable codebook expectations construct continuous motion latents, which are decoded into both interlocutors' motion streams through their corresponding frozen decoders. Extensive experiments and a user study demonstrate that DyaGes outperforms state-of-the-art methods on the Seamless Interaction dataset.",
-      "authors": [
-        "Lanmiao Liu",
-        "Esam Ghaleb",
-        "Aslı Özyürek",
-        "Zerrin Yumak"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-17T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-21T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.29636",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.29637",
-      "version": 1,
-      "title": "Perturbative expansion of Gorkov's polarization propagator",
-      "abstract": "First-principles calculations based on self-consistent Gorkov-Green's functions have provided an accurate description of ground-state properties of even-even singly open-shell nuclei, as well as spectroscopic observables of their immediate odd-even neighbors. This was made possible by the explicit treatment of pairing correlations through the breaking of U(1) symmetry associated with particle-number conservation, together with the use of microscopic nuclear interactions derived from chiral effective field theory. Nonetheless, addressing excited energy levels of even-even singly open-shell nuclei, along with the corresponding electric and magnetic multipole transition probabilities to the ground state, requires the calculation of the two-body Green's function in the U(1)-symmetry-breaking framework. Thus, the present work develops the formalism necessary to compute contributions up to third order in perturbation theory to Gorkov's polarization propagator in the time and energy representations. To achieve this goal, a computer code named Automated Implementation of Wick's Theorem (AIWT) has been devised and is provided as supplemental material to the present manuscript. Future work will embed Gorkov's polarization-propagator contributions into the algebraic diagrammatic construction scheme.",
-      "authors": [
-        "Gianluca Stellin",
-        "Vittorio Somà",
-        "Thomas Duguet"
-      ],
-      "categories": [
-        "nucl-th"
-      ],
-      "primary_category": "nucl-th",
-      "published": "2026-12-17T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-21T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.29637",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
