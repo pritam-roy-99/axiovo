@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:04:58.609901+00:00",
+  "generated_at": "2026-12-21T19:16:33.362412+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -58352,6 +58352,24 @@
       "doi": ""
     },
     {
+      "id": "2612.28531",
+      "version": 1,
+      "title": "Positive almost laws in every fixed unitary dimension",
+      "abstract": "In the exact word separation problem, a measure-once quantum finite automaton must accept one of two given words with probability one and the other with probability zero. Two states suffice when the letter counts differ. A recent counterexample shows that some pairs require three states. We prove that the required number of states is unbounded, even over a binary alphabet. More precisely, for every fixed $d$ and every $\\varepsilon>0$, there are distinct words $u,v$ with the same letter counts such that $\\|u(A,B)-v(A,B)\\|<\\varepsilon$ in operator norm for all $A,B\\in U(d)$. Thus $u^{-1}v$ is an almost law with both words positive, and every $d$-state measure-once quantum finite automaton accepts the two words with probabilities differing by less than $\\varepsilon$. In the induction on $d$, one pair of words from dimension $d-1$ works for all matrix pairs that split as direct sums or tensor products after a common power substitution. On the remaining inputs we correct the pair locally. Each correction may double the error elsewhere. We show that the number of corrections can be bounded in terms of $d$ alone, even though the region to be corrected depends on the initial pair.",
+      "authors": [
+        "Zeyu Chen"
+      ],
+      "categories": [
+        "math.GR"
+      ],
+      "primary_category": "math.GR",
+      "published": "2026-12-17T12:25:24Z",
+      "updated": "2026-12-17T12:25:24Z",
+      "link": "https://arxiv.org/abs/2612.28531",
+      "topics": [],
+      "doi": ""
+    },
+    {
       "id": "2612.28530",
       "version": 1,
       "title": "Injecting Flashback-Style Spatio-Temporal Signals into Self-Attention for POI Recommendation",
@@ -85263,27 +85281,6 @@
       "published_date_precision": "day",
       "updated": "2026-12-21T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.29637",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.29638",
-      "version": 1,
-      "title": "The Role of Production Concentration and Perishability in the Structure of Agricultural Trade Networks in West Africa",
-      "abstract": "Agricultural trade networks move agricultural food products between places of production and consumption, and are critical to food security and economic development in West Africa. However, their subnational structure remains poorly understood due to limited data availability and a high level of informal trade. This article uses disaggregated trade data collected from 2010 to 2022 by the Permanent Interstate Committee for Drought Control in the Sahel (CILSS) to characterize and compare five crop trade networks: maize, millet, rice, onion and tomato. Drawing a conceptual framework rooted in economic geography, we hypothesize that crop trade network structures are shaped by two factors: perishability, which limits the distance a crop can travel before spoiling, and spatial concentration in production, which centralizes flows around a small number of markets. We characterize the regional geography of each trade network and compare the crop networks based on measures of centralization and connectivity to examine whether differences in perishability and production concentration can explain observed differences in network structure. As predicted, the maize and millet trade networks had higher modularity and flow redundancy reflecting spatially dispersed production, while the onion trade network was highly centralized due to intensive production in a few specific areas. However, the rice and tomato trade networks shared structural similarities, which could be due to the importance of urban consumption for these crops. The regional scale of agricultural trade networks should encourage West African countries to harmonize their food security policies and shift from a \"corridor\" to a more networked perspective.",
-      "authors": [
-        "Lacey Harris-Coble",
-        "Olivier J. Walther"
-      ],
-      "categories": [
-        "stat.AP"
-      ],
-      "primary_category": "stat.AP",
-      "published": "2026-12-17T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-21T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.29638",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
