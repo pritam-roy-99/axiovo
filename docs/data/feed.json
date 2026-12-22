@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:58:28.720921+00:00",
+  "generated_at": "2026-12-22T00:25:41.900929+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -57824,6 +57824,54 @@
       "metadata_source": "arXiv OAI-PMH"
     },
     {
+      "id": "2612.23898",
+      "version": 1,
+      "title": "Searching Places in Historical Photo Archives by Fusing Complementary Visual Features",
+      "abstract": "Finding other photographs of the same building or place in a historical archives supports metadata enrichment and search. This is usually treated as instance-level image retrieval and solved with a single model which generates an image embedding trained to match the same place across viewpoints. However, it remains unclear how well such approaches perform on historical photo collections. We hypothesise that deep neural networks trained on related tasks have learned complementary features for this retrieval task. In this paper, we therefore investigate models for visual place recognition, geolocation and general image representation and propose two methods of fusing these models to combine their strengths: reciprocal rank fusion and distillation. We also suggest a fine-tuning approach that uses synthetically aged images for domain adaptation. The experimental results show that instance-retrieval models indeed perform significantly worse on four historical photo archives (mean average precision, mAP, below 0.70) compared to contemporary image retrieval benchmarks (mAP 0.85 to 0.92 on rOxford5k and rParis6k). The combination of complementary models using reciprocal rank fusion performs best and improves over the strongest single model on all four benchmarks by 1.6 to 2.7 mAP points, significantly on two of them. These results give first insights into the complementary strengths of different model types for instance-level place retrieval in historical photo archives.",
+      "authors": [
+        "Ratan Sebastian",
+        "Eric Müller-Budack",
+        "Anett Hoppe",
+        "Ralph Ewerth"
+      ],
+      "categories": [
+        "cs.IR",
+        "cs.CV"
+      ],
+      "primary_category": "cs.IR",
+      "published": "2026-12-18T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-21T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.23898",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.23546",
+      "version": 1,
+      "title": "Concentration Fluctuations in Free Diffusion with Buoyancy",
+      "abstract": "We extend the nonlinear theory of reversible diffusion developed by Donev, Fai, and Vanden-Eijnden to include buoyancy and apply it to free diffusion from a planar concentration interface and from a spherical concentration blob. Linearizing the buoyancy term, after eliminating fast velocity modes at high Schmidt number, keeps the correlation equations for concentration fluctuations closed, as in the zero-gravity theory. For the planar interface, gravity leaves the early-time correlations essentially intact and suppresses the giant concentration correlations with spectrum $k^{-4}$ only beyond a crossover time, which we estimate from the condition that the growing diffusive length reaches the gravitational length. For the spherical blob, mass conservation and the motion of the center of mass give a $k^{2}$ spectrum at small wavenumbers, with $k^{-1}$ and $k^{-4}$ ranges at early times and a maximum at wavelengths comparable to the blob radius. The center of mass initially undergoes Brownian motion, crossing over to subdiffusion with a mean-square displacement growing as $t^{1/2}$, and its diffusivity and mobility satisfy an Einstein relation to leading order in weak gravity. Unlike for a planar interface, where gravity eventually takes over, weak buoyancy remains perturbative throughout the evolution of the blob. In both problems, the non-Gaussian concentration fluctuations found recently at zero gravity, which linearized fluctuating hydrodynamics cannot capture, persist under stable buoyancy in the weak-gradient limit. For the planar interface, we estimate the gravitational enhancement of three-point skewness near the interface, whereas for the spherical blob, curvature breaks the reflection symmetry that makes the skewness of tangential equilateral triangles vanish at a planar interface, producing a nonzero skewness whose gravitational correction remains small.",
+      "authors": [
+        "Amir Jafari"
+      ],
+      "categories": [
+        "cond-mat.stat-mech",
+        "math-ph",
+        "math.MP"
+      ],
+      "primary_category": "cond-mat.stat-mech",
+      "published": "2026-12-18T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-21T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.23546",
+      "topics": [
+        "entanglement-steering"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
       "id": "2612.29447",
       "version": 2,
       "title": "S$^2$-JEPA: Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
@@ -85213,53 +85261,6 @@
       "topics": [
         "open-systems"
       ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.29250",
-      "version": 1,
-      "title": "Optimizing Majorana parity qubits in hybrid quantum-dot-based Kitaev chains",
-      "abstract": "Artificial Kitaev chains, built from quantum-dots coupled through superconductor-semiconductor hybrid segments, offer a bottom-up route to Majorana zero modes. Recent experiments have demonstrated sweet-spots, single-shot parity readout and coherent parity oscillations between two chains, realizing the first Majorana parity qubit. As qubit operations are not topologically protected, the coupler between the chains is critical for coherence. We develop a microscopic framework for hybrid quantum-dot arrays including $1/f$ charge noise, linking qubit dynamics and dephasing directly to experimental gate voltages. We uncover the distinct dephasing regimes and their underlying microscopic mechanisms, and show that replacing a normal quantum-dot coupler with a proximitized hybrid segment introduces noise sweet-spots and suppresses near-resonance dephasing. Together with holistic, noise-aware optimization of the Majorana sweet spots, this architecture enables fast ($\\sim 100$ MHz) coherent operations with quality factors above $10^2$ in extended chains.",
-      "authors": [
-        "Miguel Alvarado",
-        "D. Michel Pino",
-        "Maria José Calderón",
-        "Rubén Seoane Souto",
-        "Ramón Aguado"
-      ],
-      "categories": [
-        "cond-mat.mes-hall",
-        "cond-mat.supr-con",
-        "quant-ph"
-      ],
-      "primary_category": "cond-mat.mes-hall",
-      "published": "2026-12-17T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-21T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.29250",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.29339",
-      "version": 1,
-      "title": "Wigner's friend doesn't know quantum mechanics",
-      "abstract": "Like others before me, I would argue that the `paradoxes' that may arise from extended Wigner's friend scenarios are proof that unwitnessed quantum measurements must result in an empirically relevant dephasing of the original quantum state (rather than pointing at any inconsistency in quantum theory itself). Although this has been essentially already remarked along similar lines of thought, I have deluded myself into believing that the present rendition of the argument is particularly clear, streamlined and possibly even of interest to some. The discussion around these friends of Wigner's also naturally calls for reiterating the effectiveness of a rigorous operational description of the theory, which is laid out here and discussed in some detail. I of course do not claim that the latter, like any other description or interpretation of unaltered, orthodox quantum theory, is free from the measurement problem, which ultimately looms over this whole debate (as well as neighbouring ones) like an implacable sword of Damocles.",
-      "authors": [
-        "Alessio Serafini"
-      ],
-      "categories": [
-        "quant-ph",
-        "physics.hist-ph"
-      ],
-      "primary_category": "quant-ph",
-      "published": "2026-12-17T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-21T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.29339",
-      "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
     }
