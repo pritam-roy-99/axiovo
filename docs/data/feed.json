@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:56:59.937290+00:00",
+  "generated_at": "2026-12-22T15:59:44.201536+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -43182,7 +43182,7 @@
       "title": "Compressed coupled-cluster representation for antisymmetric functions",
       "abstract": "Constructing compact representations of high-dimensional functions is a central problem in applied mathematics. We study the approximation of antisymmetric functions arising in quantum many-body problems using the coupled-cluster exponential ansatz. Truncating this parametrization defines a nonlinear approximation class, within which cluster analysis selects parameters by interpolating low-order coefficients. We instead formulate parameter selection as a weighted nonlinear least-squares problem that incorporates higher-order coefficient information. Randomized sampling and low-rank tensor factorization reduce the number of residuals and the dimension of the parameter space for large systems, respectively. Numerical experiments demonstrate reductions in the weighted coefficient error relative to interpolation and quantify the dependence of the approximation accuracy on the sampling ratio and tensor rank. We further illustrate the method through repeated projection onto the compressed approximation class during imaginary-time evolution.",
       "authors": [
-        "Fabian Faulsitch",
+        "Fabian Faulstich",
         "Jifeng Luo",
         "Yuehaw Khoo"
       ],
