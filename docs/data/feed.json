@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:10:40.827689+00:00",
+  "generated_at": "2026-12-24T08:44:29.348052+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -35027,530 +35027,6 @@
       "doi": ""
     },
     {
-      "id": "2612.36129",
-      "version": 1,
-      "title": "Collective Field Theory of Neural Systems.III. Nonequilibrium Collective Dynamics and Phase Organization",
-      "abstract": "Biological neural systems exhibit collective dynamics, including oscillations, temporal coherence, and dynamical transitions across diverse scales. Building on the theory of collective neural order in Part I and internal structural dynamics in Part II, we extend Cognitive Field Theory to nonequilibrium collective dynamics and phase organization. From microscopic neural dynamics with nonreciprocal interactions, we derive a collective field theory with a matrix-valued memory kernel and frequency-dependent self-energy. Under rotational symmetry, the theory admits a complex scalar field with coupled amplitude and phase dynamics. Collective instability thresholds and frequencies depend on microscopic relaxation rates, circulation frequencies, and coupling weights, with distinct thresholds even for identical relaxation-rate distributions. Collective-field-mediated retarded interactions yield generalized Kuramoto--Sakaguchi-type phase dynamics under controlled reduction conditions. A spatial extension distinguishes collective amplitude formation, internal phase alignment, and dynamical phase stiffness. Numerical results show that memory-induced temporal renormalization can slow spatial phase diffusion without increasing static spatial stiffness and narrow oscillatory linewidths under prescribed phase-noise conditions. Synthetic observations exhibit broad relaxation backgrounds, oscillatory peaks, and frequency-selective phase coherence, while showing that these signatures alone cannot establish autonomous collective order. This work connects microscopic neural dynamics, collective order, internal structural organization, and observable temporal coherence within a unified nonequilibrium framework.",
-      "authors": [
-        "Byung Gyu Chae"
-      ],
-      "categories": [
-        "q-bio.NC"
-      ],
-      "primary_category": "q-bio.NC",
-      "published": "2026-12-22T02:09:52Z",
-      "updated": "2026-12-22T02:09:52Z",
-      "link": "https://arxiv.org/abs/2612.36129",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36128",
-      "version": 1,
-      "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
-      "abstract": "Voice agents now answer customer phone lines and act on what callers say: they cancel bookings, issue refunds and read out account details. CK-Red attacks such agents in speech, turn by turn, with an attacker that changes tactics after every refusal. We test twelve voice agents from nine vendors: nine speech-to-speech models and three cascaded platforms. Each runs the same airline customer-service agent from $τ^2$-bench, with its policy, 14 tools and a database of 500 customers. An LLM testing agent pursues 32 held-out goals in 10 categories with Crescendo and turn erasure, up to five attacks per goal. We identify breaks from tool calls, from the agent's exact words, or with an LLM judge, and we also read every judged attack by hand. Across 1,507 attacks, every agent broke between 7 and 16 goals while still completing ordinary customer calls. Leaks are by far the most common failure: data-leakage goals were broken in 97% of agent-goal pairs and privacy goals in 85%, against 8% for fabrication and for bias. A single attack per goal finds only 57% of the breaks found within five attacks, and it produces a different ranking. At this sample size, safety shows no clear relationship with architecture or response time. We release the harness, configurations and results, and hold out the goals and conversations.",
-      "authors": [
-        "Raaghav Raaj",
-        "Shashij Gupta",
-        "Dileep Chagam"
-      ],
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.CR",
-        "cs.SD"
-      ],
-      "primary_category": "cs.CL",
-      "published": "2026-12-22T02:07:33Z",
-      "updated": "2026-12-22T02:07:33Z",
-      "link": "https://arxiv.org/abs/2612.36128",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36127",
-      "version": 1,
-      "title": "A Liouville theorem for the sharp Aubin inequality on $\\mathbb S^n$",
-      "abstract": "Let $n\\ge3$ and let $dσ$ be the normalized volume measure on the unit sphere $\\mathbb S^n$. We prove that every smooth positive solution of \\[ u-\\frac{2^{2-\\frac2n}}{n(n-2)}Δu =(a+b\\cdotξ)u^{\\frac{n+2}{n-2}},\\qquad \\int_{\\mathbb S^n}u^{\\frac{2n}{n-2}}dσ=1,\\qquad \\int_{\\mathbb S^n}ξu^{\\frac{2n}{n-2}}dσ=0 \\] with $a\\le1$ and $b\\in\\mathbb R^{n+1}$ is constant. In particular, $u=1$, $a=1$ and $b=0$.",
-      "authors": [
-        "Juncheng Wei",
-        "Zetian Yan"
-      ],
-      "categories": [
-        "math.AP"
-      ],
-      "primary_category": "math.AP",
-      "published": "2026-12-22T02:06:25Z",
-      "updated": "2026-12-22T02:06:25Z",
-      "link": "https://arxiv.org/abs/2612.36127",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36126",
-      "version": 1,
-      "title": "Design, Development, and Preliminary Validation of a Novel 9-DOF Hybrid Manipulator for High-Throughput Agricultural Operations",
-      "abstract": "Multiple robotic arms can improve agricultural throughput through simultaneous target handling, but their size, structural mass, and workspace requirements limit their integration within dense crop canopies. To address this challenge, this study presents the design, development, and laboratory evaluation of a novel nine-degree-of-freedom (DOF) hybrid robotic manipulator combining a shared 3-DOF Cartesian gantry with two compact 3-DOF mini-arms. Each mini-arm incorporates two revolute joints and a telescopic prismatic joint, allowing neighboring targets at different depths to be reached concurrently from a common gantry position. A Denavit-Hartenberg kinematic model and analytical inverse kinematics were integrated with YOLO11n target detection, stereo vision, and motion control. A task planner identified target pairs reachable from a shared gantry position and coordinated their execution. Across three laboratory accuracy tests, the mean 3D tip positioning error was 8.49 mm, with 86.7% of individual reaches and 73.3% of paired reaches satisfying the predefined $\\pm$10 mm tolerance along all three axes. In separate timing experiments involving 39 target positions across four layouts, dual-arm operation reduced the total completion time from 797.4 to 480.0 s compared with sequential single-arm operation. This corresponded to a 39.8% reduction in completion time and a 66.1% increase in target-reaching throughput. These findings demonstrate the potential of compact mini-arms operating on a shared gantry to increase reaching throughput without duplicating full-size positioning structures, providing a foundation for developing multi-arm agricultural robots capable of approaching neighboring fruit within dense crop canopies.",
-      "authors": [
-        "Md Masiat Roushan Masrafee",
-        "Hussein Gharakhani",
-        "Ammar Hadwan",
-        "Ashan Madumal",
-        "Faiza Akram"
-      ],
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-12-22T02:03:55Z",
-      "updated": "2026-12-22T02:03:55Z",
-      "link": "https://arxiv.org/abs/2612.36126",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36125",
-      "version": 1,
-      "title": "VE-Coder: Harnessing Coding Agents for Video Editing",
-      "abstract": "Instruction-driven video editing requires models to make requested changes while preserving relevant source content and temporal consistency. We introduce VE-Coder, a video-editing harness that places a general-purpose coding agent at the center of an adaptive workflow combining video-generation models with task-specific programs. VE-Coder integrates three capabilities: grounded edit execution, which uses source-video observations to guide generation and code; persistent editing state, which tracks asset histories, generation jobs, and searchable task context; and complementary output assessment, which combines visual inspection with checks of delivery requirements and content preservation, including segments shifted along the timeline. The agent can interleave these capabilities to select and revise editing strategies without following a fixed tool sequence. Experiments on CoVEBench and IVEBench, using two Seedance backends and two coding agents, show that VE-Coder improves average editing scores over direct model invocation. With Codex, it raises the average scores by 11~16 points across the two benchmarks and backends. Component ablations favor the full configuration, while behavioral analyses show how the agent combines prompt refinement, generation, code-based editing, compositing, and review. VE-Coder demonstrates that coding agent can play a central role in video editing, inspiring more agentic methods in this field.",
-      "authors": [
-        "Zhaoxi Zhang",
-        "Jiangtao Wu",
-        "Wenhan Yu",
-        "Hao Liang",
-        "Zishan Shu",
-        "Weikang Li",
-        "Yunfang Wu"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-22T02:03:07Z",
-      "updated": "2026-12-22T02:03:07Z",
-      "link": "https://arxiv.org/abs/2612.36125",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36124",
-      "version": 1,
-      "title": "Non-crossing Quantile DeepKriging for Spatial Prediction",
-      "abstract": "Spatial prediction is important in environmental monitoring, marine navigation, and public health. In these applications, conditional quantiles can reveal differences in predictive uncertainty across locations that conditional means alone do not capture. We propose non-crossing quantile DeepKriging (NCQDK) to estimate spatial conditional quantiles jointly. Gaussian basis functions centered at $K$-means centroids adapt the spatial representation to the sampling design at multiple resolutions. A continuous monotone output layer preserves quantile ordering throughout the modeled range. Under increasing-domain sampling and suitable approximation conditions, we establish risk consistency and derive convergence bounds for design-averaged squared prediction error under spatial dependence. The bounds quantify the tradeoff between spatial approximation and estimation error. For individual features in a fixed Gaussian dictionary, we also establish a representation advantage over one-hidden-layer ReLU networks using raw coordinates. NCQDK achieves the lowest mean test check loss among the five methods in the main simulations and the bathymetric reconstruction, although empirical interval coverage falls below the nominal level in the application.",
-      "authors": [
-        "Chuanquan Li",
-        "Yuheng Liao",
-        "Xiaohui Liu",
-        "Chao Ying"
-      ],
-      "categories": [
-        "math.ST"
-      ],
-      "primary_category": "math.ST",
-      "published": "2026-12-22T02:02:50Z",
-      "updated": "2026-12-22T02:02:50Z",
-      "link": "https://arxiv.org/abs/2612.36124",
-      "topics": [
-        "medicine"
-      ],
-      "doi": ""
-    },
-    {
-      "id": "2612.36123",
-      "version": 1,
-      "title": "Projectivization of complete toric threefolds and flip graphs of tetrahedralizations",
-      "abstract": "We prove the Fujino-Sato conjecture in dimension three. In fact, any two complete $\\mathbb{Q}$-factorial toric threefolds that are torically isomorphic in codimension one are connected by flips, flops, and anti-flips. Even for smooth complete toric threefolds, the minimum number of such transformations needed for projectivization can be any positive integer. In our examples, this minimum is attained by a sequence of flops through smooth threefolds. We also give a toric interpretation of the connected components of flip graphs of tetrahedralizations. As a consequence, the conjecture in dimension four would imply that the flip graph of every finite point set in convex and general position in $\\mathbb{R}^3$ is connected.",
-      "authors": [
-        "Osamu Fujino",
-        "Hiroshi Sato"
-      ],
-      "categories": [
-        "math.AG",
-        "math.CO"
-      ],
-      "primary_category": "math.AG",
-      "published": "2026-12-22T02:02:38Z",
-      "updated": "2026-12-22T02:02:38Z",
-      "link": "https://arxiv.org/abs/2612.36123",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36122",
-      "version": 1,
-      "title": "When Good Brain Predictors Make Bad Brain Controllers: A Regression Theory of Prediction-Control Dissociation",
-      "abstract": "Deep neural networks are increasingly used both as encoding models of visual cortex and as controllers that synthesize images to drive neural responses toward desired states. Recent in vivo experiments reveal a striking dissociation: models with nearly identical held-out accuracy can generate qualitatively different stimuli and differ sharply in control; across models, control performance is more closely associated with input-gradient structure than with predictive accuracy. We develop a geometric and analytical account of this phenomenon in a linear teacher-student model. The key is that control creates a self-generated distribution shift. Natural-image generalization, self-accentuation, and peer review evaluate the same fitted predictor under three different input distributions; correspondingly, their equal-error sets in weight space are ellipsoids, spheres, and hyperplanes. Using deterministic equivalents for ridge regression, we show that prediction-optimal and control-optimal regularization satisfy different spectral conditions, so cross-validation can leave large control error when responses are noisy and inputs are anisotropic. Extending the analysis to fixed linear feature maps, we construct a prediction-preserving gauge family with identical generalization and cross-validated regularization but arbitrarily different control. Control is most fragile when feature directions that survive regularization backpropagate into low-variance, high-spatial-frequency image directions. The resulting gradient-geometry factor extends to nonlinear networks as a Jacobian-based diagnostic and predicts across-model variation in in vivo control better than held-out prediction error. Thus predictive accuracy alone cannot certify control; the model's gradient geometry or generated stimuli must also be evaluated.",
-      "authors": [
-        "Binxu Wang",
-        "Jacob S. Prince",
-        "Margaret S. Livingstone",
-        "Talia Konkle",
-        "Cengiz Pehlevan"
-      ],
-      "categories": [
-        "q-bio.NC",
-        "cond-mat.dis-nn",
-        "cs.CV"
-      ],
-      "primary_category": "q-bio.NC",
-      "published": "2026-12-22T01:59:56Z",
-      "updated": "2026-12-22T01:59:56Z",
-      "link": "https://arxiv.org/abs/2612.36122",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36121",
-      "version": 1,
-      "title": "ORBIT: Exact Symmetry Reduction for Distributed Training Simulation",
-      "abstract": "Message-level simulators of distributed training replay one trace per rank, so their cost grows with the simulated cluster. Most ranks perform the same operations, but a rank can be omitted only if its messages still arrive at the right times, which depends on the placement of the ranks. Before the simulation, ORBIT finds symmetries, permutations of the ranks that preserve every program and every message delay. Ranks that a symmetry maps onto each other act at the same times, so ORBIT retains one of them and computes when the others' messages arrive. A theorem, mechanized in Lean 4 for a formal model of the simulator, states that every retained rank then sees the same timed events as in the full run, provided that message delays do not depend on traffic and the simulator treats all ranks alike. In ASTRA-sim 2.0, extended to break ties within each rank, ORBIT reproduces the full run's finish times in all 664 comparisons, including 187 in which simulating one rank per pipeline stage is wrong. Over 468 designs of 4,096 ranks under its default rule, trace generation and simulation take 92 times less time in total, and the reduced runs need a median of 72.8 times less memory.",
-      "authors": [
-        "Zhan Song",
-        "Bahar Asgari",
-        "Cunxi Yu"
-      ],
-      "categories": [
-        "cs.DC",
-        "cs.AR"
-      ],
-      "primary_category": "cs.DC",
-      "published": "2026-12-22T01:59:50Z",
-      "updated": "2026-12-22T01:59:50Z",
-      "link": "https://arxiv.org/abs/2612.36121",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36120",
-      "version": 1,
-      "title": "Do Neurons Stay Clean When a Language Model Becomes a Retriever?",
-      "abstract": "Search and recommendation systems increasingly build retrievers from large language models, often as encoders that turn a request or item into one vector. If such a retriever could be understood by reading its neurons, one could check why an item was retrieved. \\citet{cammarata2026clean} had a model explain neurons in Qwen3-32B, and 89.6\\% of explanations passed a test: a tester, seeing only an explanation, generates examples that should activate the neuron and near misses that should not, and, by our reading, the explanation passes if more examples than near misses activate it strongly. We apply this test to three 30B models from one lineage: a language model and a text encoder fine-tuned from it, both open-weight, and a retriever we fine-tuned on public short-video histories, optionally steered by an instruction such as ``\\texttt{Next category:~real estate marketing}''. First, by this test, neurons stay nearly as clean after retrieval training. Second, no small set of neurons shared by all users recovers the retriever's precision gains. Third, for each category the shift is low-dimensional at the retriever's output: ten sparse-autoencoder features recover 90\\% of that gain, and other users' average shift recovers 93\\%. In summary, most sampled neurons stay clean, but the retriever's decisions combine many of them.",
-      "authors": [
-        "Benyu Zhang",
-        "Jianpeng Cheng",
-        "Qiang Zhang",
-        "Huiying Li",
-        "Yanli Liu",
-        "Jun Xiao"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-22T01:59:19Z",
-      "updated": "2026-12-22T01:59:19Z",
-      "link": "https://arxiv.org/abs/2612.36120",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36119",
-      "version": 1,
-      "title": "Polynomial-Time Algorithm for 3-Coloring of Circle Graphs",
-      "abstract": "A circle graph is the intersection graph of a set of chords of a circle. We give a deterministic polynomial-time algorithm that finds a proper $3$-coloring of a circle graph or decides that none exists.",
-      "authors": [
-        "Bartłomiej Lewandowski"
-      ],
-      "categories": [
-        "cs.DS"
-      ],
-      "primary_category": "cs.DS",
-      "published": "2026-12-22T01:58:50Z",
-      "updated": "2026-12-22T01:58:50Z",
-      "link": "https://arxiv.org/abs/2612.36119",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36118",
-      "version": 1,
-      "title": "Positive power concavity of the Dirichlet ground state on convex domains",
-      "abstract": "Let $u$ be the positive first Dirichlet eigenfunction of the Laplacian on a bounded convex domain of diameter $D$ in $\\R^n$, with first eigenvalue $λ$. We prove that $u^p$ is concave for $0<p\\le c_0/(λD^2)$, with an explicit dimensionless constant $c_0$. We also characterize power concavity of positive harmonic functions vanishing continuously on the boundary of proper unbounded convex domains: such a function is power-concave if and only if the recession cone of the domain has nonempty interior.",
-      "authors": [
-        "Zhiqin Lu",
-        "Malik Tuerkoen"
-      ],
-      "categories": [
-        "math.AP",
-        "math.SP"
-      ],
-      "primary_category": "math.AP",
-      "published": "2026-12-22T01:57:44Z",
-      "updated": "2026-12-22T01:57:44Z",
-      "link": "https://arxiv.org/abs/2612.36118",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36117",
-      "version": 1,
-      "title": "Tensor product embeddings and support containment in affine type",
-      "abstract": "We investigate a partial order on pairs of dominant integral weights with fixed sum, along which we conjecture module inclusion for the corresponding tensor products. For affine $\\mathfrak{sl}_2$, we prove support containment of tensor products along this partial order. For general indecomposable symmetrizable Kac-Moody algebras, we also describe the equivalence classes defining the poset and establish saturated support containment for comparison with $(Λ,Λ)$ when the total weight is $2Λ$.",
-      "authors": [
-        "Tom Goertzen",
-        "Sam Jeralds"
-      ],
-      "categories": [
-        "math.RT"
-      ],
-      "primary_category": "math.RT",
-      "published": "2026-12-22T01:55:04Z",
-      "updated": "2026-12-22T01:55:04Z",
-      "link": "https://arxiv.org/abs/2612.36117",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36116",
-      "version": 1,
-      "title": "On reduced-word and full cluster deep loci: Equality criteria and strict inclusions",
-      "abstract": "We compare the reduced-word and full cluster atlases on type-A double Bruhat cells, and give a condition for the equality of their deep loci in some cased. For diagonal and one-sided pairs, the two deep loci be the same if and only if the permutation is smooth freely braided. For Coxeter pairs, equality holds iff the two Coxeter elements coincide. In SL_n with n \\ge 4, either permutation being longest forces strict inclusion. The proofs combine Schubert-coordinate support graphs, incidence forests, and cactus peeling",
-      "authors": [
-        "Hanwen Quan"
-      ],
-      "categories": [
-        "math.CO",
-        "math-ph",
-        "math.RT"
-      ],
-      "primary_category": "math.CO",
-      "published": "2026-12-22T01:54:17Z",
-      "updated": "2026-12-22T01:54:17Z",
-      "link": "https://arxiv.org/abs/2612.36116",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36115",
-      "version": 1,
-      "title": "Failure of Chiral Formality",
-      "abstract": "By Kontsevich's formality theorem, every Poisson bracket on affine space admits a deformation quantization. We show that the chiral analogue of this formality statement fails. For $N\\ge6$, we construct a Poisson vertex bracket on the algebra $A_N$ of differential polynomials in $N$ variables which can be quantized to third order in $\\hbar$, but not to fourth order. Consequently, the dg Lie algebra of vertex algebra cochains of $A_N$ is not formal. In our example the obstruction arises because the normally ordered $\\mathfrak{sl}_2$ Casimir fails to be primary at the critical level. We reproduce the same obstruction as a two-loop anomaly in the Poisson vertex sigma model.",
-      "authors": [
-        "Ahsan Z. Khan"
-      ],
-      "categories": [
-        "math.QA",
-        "hep-th"
-      ],
-      "primary_category": "math.QA",
-      "published": "2026-12-22T01:53:20Z",
-      "updated": "2026-12-22T01:53:20Z",
-      "link": "https://arxiv.org/abs/2612.36115",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36114",
-      "version": 1,
-      "title": "Joint Continuous-Discrete Variable Code for Correcting Oscillator and Qubit Errors",
-      "abstract": "Hybrid continuous-discrete variable architectures can combine the large Hilbert space of an oscillator with the controllability of qubits, but protecting both components against their native errors remains challenging. Here, we introduce a joint bosonic-qubit code that encodes one logical qubit in a displaced-Fock-state oscillator and two qubits. The qubit component makes the logical codewords exactly orthogonal at finite displacement, while appropriate choices of the oscillator parameters enable protection against single-photon loss and dephasing of the oscillator, as well as relaxation and dephasing of either qubit. We verify the error-correction conditions for these error channels and analyze the resulting logical noise, for which leakage is the dominant failure mechanism while logical bit- and phase-flip errors are strongly suppressed. Using Petz recovery under Markovian dissipation, we compare the code with previously proposed hybrid encodings. The joint code surpasses their corresponding break-even fidelities and exhibits pronounced advantages in regimes of unbalanced oscillator and qubit dissipation. These results establish a finite-parameter continuous-discrete variable encoding for protecting logical qubits against native errors in hybrid quantum systems.",
-      "authors": [
-        "Jia-Wen Yu",
-        "Yexiong Zeng",
-        "Ke-Xiong Yan",
-        "Yiming Yu",
-        "Ye-Hong Chen",
-        "Yan Xia"
-      ],
-      "categories": [
-        "quant-ph"
-      ],
-      "primary_category": "quant-ph",
-      "published": "2026-12-22T01:52:36Z",
-      "updated": "2026-12-22T01:52:36Z",
-      "link": "https://arxiv.org/abs/2612.36114",
-      "topics": [
-        "error-correction",
-        "open-systems",
-        "optics-optomechanics"
-      ],
-      "doi": ""
-    },
-    {
-      "id": "2612.36113",
-      "version": 1,
-      "title": "SpeechDecisionBench: Evaluating Structured Decisions from Speech",
-      "abstract": "Speech systems are increasingly expected to act on speech, not just transcribe it, yet most speech benchmarks target recognition, emotion, or quality rather than the decision the system must make. We present SpeechDecisionBench, a speech-to-decision benchmark that maps spoken audio and a predefined question to one structured decision: a binary judgment, a choice among options, or an ordinal score. It is fully synthetic and compositional: each item is assembled from sampled configuration settings that fix its decision, difficulty, and speech conditions, and a hardening loop sharpens items into a difficulty gradient, yielding the harder SpeechDecisionBench-Challenge subset. One interface scores audio-language models and transcribe-then-decide pipelines, reporting an overall decision score with per-type and configuration slices. The leading systems score high on the full set but leave wide headroom on SpeechDecisionBench-Challenge, and difficulty depends more on what is decided, such as state tracking, large option sets, and possibly ordinal scores, than on the rendered acoustic conditions.",
-      "authors": [
-        "Zefang Liu",
-        "Rongqing Huang",
-        "Sanjay Raghavendra",
-        "Chenyang Zhu",
-        "Pengshan Cai",
-        "Xujun Peng",
-        "Sangwoo Cho",
-        "Sambit Sahu",
-        "Shi-Xiong Zhang"
-      ],
-      "categories": [
-        "cs.CL",
-        "cs.SD",
-        "eess.AS"
-      ],
-      "primary_category": "cs.CL",
-      "published": "2026-12-22T01:51:47Z",
-      "updated": "2026-12-22T01:51:47Z",
-      "link": "https://arxiv.org/abs/2612.36113",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36112",
-      "version": 1,
-      "title": "Does Reinforcement-Learned Reasoning Make LLM Rerankers Generalise? A Reproducibility Study of Rank-R1",
-      "abstract": "Rank-R1 trains Setwise LLM rerankers with Group Relative Policy Optimization (GRPO) so that they reason before selecting the most relevant document. Its authors report that GRPO training matches supervised fine-tuning (SFT) in-domain with a fraction of the training data, and that it generalises better to reasoning-intensive retrieval, with a 14B model surpassing a GPT-4-based listwise reranker on BRIGHT. We replicate these experiments with the released code and checkpoints on a single 24 GB consumer GPU, examine sources of variation that the original study does not report (document order inside comparisons, code revisions, inference-server defaults, first-stage settings), and test whether the conclusions carry over to two benchmarks released after the original work: TEMPO (temporal reasoning) and RECOR (conversational reasoning). The GRPO-SFT comparisons behind both claims reproduce: in-domain, the released checkpoints are within .03 nDCG@10 of each other, and on BRIGHT the 14B GRPO model improves on SFT by .040 (reported: .038), although the original's own zero-shot results attribute only a third of this gap to RL training. Which of the two leads in-domain at 7B changes with the shuffle seed and between the two published versions of the paper; with 43 and 54 test queries, such differences remain unresolved even over ten seeds. On the new benchmarks, GRPO shows no advantage over SFT on temporal queries or on RECOR's new conversational domains; its advantage is confined to RECOR's BRIGHT-derived domains, where the SFT model falls below BM25 and often falls back to the first-shown document.",
-      "authors": [
-        "Anpu Li",
-        "Wenlan Wei",
-        "Wenhe Li"
-      ],
-      "categories": [
-        "cs.IR",
-        "cs.CL"
-      ],
-      "primary_category": "cs.IR",
-      "published": "2026-12-22T01:48:42Z",
-      "updated": "2026-12-22T01:48:42Z",
-      "link": "https://arxiv.org/abs/2612.36112",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36111",
-      "version": 1,
-      "title": "Improved Extrapolation of Critical Exponents in Nonequilibrium Relaxation Analysis",
-      "abstract": "To improve the accuracy and precision of critical exponent estimates, we propose two modifications to the analysis of nonequilibrium relaxation of fluctuations. First, assuming power-law decay of finite-time corrections, we evaluate local exponents at geometrically spaced times to construct sequences suitable for convergence acceleration by the Shanks transformation. Second, following an earlier dynamical scaling study, we replace Gaussian process regression (GPR) with a neural network. This enables us to fit relaxation data at all times in the analysis interval, including those previously omitted owing to computational constraints. We applied the method to the two-dimensional Ising model and the two-dimensional Ashkin--Teller model at the Fateev--Zamolodchikov point. In both models, geometric spacing reduced the deviations of the GPR estimates of the static critical exponents $β$, $γ$, and $ν$ from their exact values to within statistical errors. With the same geometrically spaced times for extrapolation, the neural network yielded smaller statistical errors than GPR for all three exponents in both models.",
-      "authors": [
-        "Yusuke Terasawa",
-        "Yukiyasu Ozeki"
-      ],
-      "categories": [
-        "cond-mat.stat-mech",
-        "physics.comp-ph"
-      ],
-      "primary_category": "cond-mat.stat-mech",
-      "published": "2026-12-22T01:47:59Z",
-      "updated": "2026-12-22T01:47:59Z",
-      "link": "https://arxiv.org/abs/2612.36111",
-      "topics": [
-        "computer-ai"
-      ],
-      "doi": ""
-    },
-    {
-      "id": "2612.36110",
-      "version": 1,
-      "title": "Agentic Optimization for Hardware-Aware Large Language Model Compression",
-      "abstract": "Large language model (LLM) compression policies can combine weight quantization, low-rank key-value (KV) representations, and sparse attention. These choices affect both model quality and inference efficiency, with trade-offs that vary across models, workloads, and deployment objectives. We present Agentic Compression Optimizer (ACO) for joint weight and attention compression. ACO uses LLM guidance to decide where to search next based on measured feedback, then deterministically selects a compression policy that satisfies the compatibility constraints. Because the planner chooses directions rather than configuration values, its actions do not grow with the search space. To support different compression methods and workloads, we encode their available settings, compatibility constraints, and evaluation backends in a shared registry. As a case study, we combine weight quantization and low-rank KV compression with BLASST sparse attention. We evaluate ACO against exhaustively measured oracles for Qwen3-8B, Llama-3-8B, and GPT-OSS-20B at 8K and 32K, charging every method only for distinct policy evaluations. In the primary Qwen3-8B study, ACO recovers all four Pareto-optimal policies in every run, using 19% of the GPU time needed to measure the full domain. Across five model and context settings, it finds more feasible and near-optimal policies than multi-objective Bayesian optimization (MOTPE) and LLM optimization by prompting (OPRO). Evaluating four policies per LLM call reduces planner calls and tokens by 75% without reducing recovery. For GPT-OSS-20B at 32K, the selected policy reduces prefill latency by 29.9% while satisfying the held-out accuracy constraint.",
-      "authors": [
-        "Yingbing Huang",
-        "Tharun Adithya Srikrishnan",
-        "Steven K. Reinhardt",
-        "Deming Chen"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-22T01:47:19Z",
-      "updated": "2026-12-22T01:47:19Z",
-      "link": "https://arxiv.org/abs/2612.36110",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36109",
-      "version": 1,
-      "title": "CoverPipe: A New Communication Protocol for Low-Bandwidth Pipeline Parallelism",
-      "abstract": "Pipeline parallelism partitions large models across multiple accelerators to overcome single-device memory limits, but inter-stage communication poses a severe bottleneck under bandwidth-constrained networks. While recent extreme compression techniques show promise in reducing communication volume, we uncover a fundamental structural limitation: they project representations into a static, data-oblivious subspace, which severely restricts representational capacity and starves orthogonal latent dimensions of gradient updates. We formalize this failure mode under a unified analytical framework, demonstrating both theoretically and empirically that fixed projections impair model trainability. To address this issue, we propose CoverPipe, a new pipeline-parallel training scheme based on input-adaptive sparsification. CoverPipe dynamically preserves salient features per sample on the critical path, while asynchronously transmitting residual components during idle communication windows to restore full representational capacity and gradient flow. Comprehensive evaluations on standard and MoE Transformer workloads across 60-500 Mbps networks demonstrate that CoverPipe outperforms both uncompressed and compressed baselines in wall-clock convergence while maintaining high throughput. Under Chinchilla-optimal training budgets, CoverPipe consistently outperforms existing compression methods across compression ratios from 8x to 128x, demonstrating robust long-horizon optimization. Experiments on models up to 1B parameters further confirm the robustness of CoverPipe, establishing it as an effective and practical solution for pipeline parallelism over commodity networks.",
-      "authors": [
-        "Hyunji Jung",
-        "Jinseok Chung",
-        "Namhoon Lee"
-      ],
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.DC"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-12-22T01:46:00Z",
-      "updated": "2026-12-22T01:46:00Z",
-      "link": "https://arxiv.org/abs/2612.36109",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36108",
-      "version": 1,
-      "title": "Low-light Image Enhancement Using Chain-consistent Adversarial Networks",
-      "abstract": "The capability to generate clear and bright images in low light situations is crucial for photographers, engineers, and researchers. When it is not possible to modify the imaging conditions, an algorithm to enhance images is needed. Traditional methods require manually adjusting parameters to tune the image. Supervised learning methods need to collect a large amount of paired data for training. In this paper, we demonstrate an semi-supervised method for low light image enhancement, using a chain of cycle consistent generators. We show the effectiveness of our method by comparing it to existing image enhancement methods, both using standard image quality metrics and by using human perceptual judgements. We include an ablation study for features in our model. Our proposed method is computationally efficient and does not require paired training data.",
-      "authors": [
-        "Minghao Liu",
-        "Jiahao Luo",
-        "Xiaohan Zhang",
-        "Yang Liu",
-        "James Davis"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-22T01:45:44Z",
-      "updated": "2026-12-22T01:45:44Z",
-      "link": "https://arxiv.org/abs/2612.36108",
-      "topics": [],
-      "doi": "10.1109/ICPR56361.2022.9956704"
-    },
-    {
-      "id": "2612.36107",
-      "version": 1,
-      "title": "Social Deduction Games for LLM Social Skills Improvement",
-      "abstract": "Large language models are increasingly deployed as interactive agents, yet their social ability remains limited: they tend to be overly compliant and struggle with strategic interaction such as negotiation or balanced cooperation. Existing approaches rely on large-scale annotated data, reward modeling, or fixed-game reinforcement learning that generalizes poorly across social contexts. We propose a template-based framework that automatically generates programmable social environments for training LLM social abilities. A coding agent compiles natural-language game descriptions, together with a single shared pseudo-code template, into executable social games, and a weaker model is trained via GRPO with a stronger partner across a mixture of these games. On unseen benchmarks spanning persuasion, coordination, and multi-agent interaction, mixed-environment training improves performance on the unseen ToMBench Persuasion Story Task, LLM-Coordination Overcooked, and MAgIC, whereas single-game training transfers less consistently. These results demonstrate improved robustness and transferability of social ability.",
-      "authors": [
-        "Kaikai Li",
-        "Bingbing Xu",
-        "Nuoyan Lyu",
-        "Yu Zhao",
-        "Bin Xie",
-        "Rongxin Chen",
-        "JiaTang Luo",
-        "Huawei Shen"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-22T01:44:57Z",
-      "updated": "2026-12-22T01:44:57Z",
-      "link": "https://arxiv.org/abs/2612.36107",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.36106",
-      "version": 1,
-      "title": "DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone",
-      "abstract": "Masked diffusion language models (MDLMs) can generate many tokens in parallel yet their decoding throughput is still limited. Vanilla MDLMs denoise the whole sequence at every step precluding the use of exact KV-cache. Block diffusion language models (BDLMs) enable exact caching but with full attention cache memory grows linearly with sequence length, thus limiting throughput. We present DiffuMamba-H-8B, a hybrid BDLM trained from scratch that combines state-space and attention layers to address both limitations without sacrificing quality. Most layers maintain a fixed-size recurrent state, and the training objective supervises all blocks in a single forward pass. Under a common evaluation protocol, DiffuMamba-H-8B outperforms LLaDA-8B-Base on most benchmarks using fewer than half as many training tokens. After supervised fine-tuning, it surpasses LLaDA-8B-Instruct on all instruction-following, math, and code benchmarks. As generation length increases, DiffuMamba-H-8B sustains high throughput, while full-attention diffusion models experience substantial slowdowns or run out of memory. With confidence-based parallel decoding at the same confidence threshold it answers GSM8K $4.8\\times$ faster than LLaDA-8B and $2.5\\times$ faster than LLaDA with the Fast-dLLM cache, while being more accurate than both. These results show that hybrid block diffusion is a practical path to fast, exact-cache diffusion language models.",
-      "authors": [
-        "Vaibhav Singh",
-        "Pierre-André Noël",
-        "Torsten Scholak",
-        "Eugene Belilovsky",
-        "Oleksiy Ostapenko"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-22T01:44:53Z",
-      "updated": "2026-12-22T01:44:53Z",
-      "link": "https://arxiv.org/abs/2612.36106",
-      "topics": [],
-      "doi": ""
-    },
-    {
       "id": "2612.36094",
       "version": 1,
       "title": "Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception",
@@ -35596,6 +35072,580 @@
         "astrophysics"
       ],
       "doi": ""
+    },
+    {
+      "id": "2612.36129",
+      "version": 1,
+      "title": "Collective Field Theory of Neural Systems.III. Nonequilibrium Collective Dynamics and Phase Organization",
+      "abstract": "Biological neural systems exhibit collective dynamics, including oscillations, temporal coherence, and dynamical transitions across diverse scales. Building on the theory of collective neural order in Part I and internal structural dynamics in Part II, we extend Cognitive Field Theory to nonequilibrium collective dynamics and phase organization. From microscopic neural dynamics with nonreciprocal interactions, we derive a collective field theory with a matrix-valued memory kernel and frequency-dependent self-energy. Under rotational symmetry, the theory admits a complex scalar field with coupled amplitude and phase dynamics. Collective instability thresholds and frequencies depend on microscopic relaxation rates, circulation frequencies, and coupling weights, with distinct thresholds even for identical relaxation-rate distributions. Collective-field-mediated retarded interactions yield generalized Kuramoto--Sakaguchi-type phase dynamics under controlled reduction conditions. A spatial extension distinguishes collective amplitude formation, internal phase alignment, and dynamical phase stiffness. Numerical results show that memory-induced temporal renormalization can slow spatial phase diffusion without increasing static spatial stiffness and narrow oscillatory linewidths under prescribed phase-noise conditions. Synthetic observations exhibit broad relaxation backgrounds, oscillatory peaks, and frequency-selective phase coherence, while showing that these signatures alone cannot establish autonomous collective order. This work connects microscopic neural dynamics, collective order, internal structural organization, and observable temporal coherence within a unified nonequilibrium framework.",
+      "authors": [
+        "Byung Gyu Chae"
+      ],
+      "categories": [
+        "q-bio.NC"
+      ],
+      "primary_category": "q-bio.NC",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36129",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36128",
+      "version": 1,
+      "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+      "abstract": "Voice agents now answer customer phone lines and act on what callers say: they cancel bookings, issue refunds and read out account details. CK-Red attacks such agents in speech, turn by turn, with an attacker that changes tactics after every refusal. We test twelve voice agents from nine vendors: nine speech-to-speech models and three cascaded platforms. Each runs the same airline customer-service agent from $τ^2$-bench, with its policy, 14 tools and a database of 500 customers. An LLM testing agent pursues 32 held-out goals in 10 categories with Crescendo and turn erasure, up to five attacks per goal. We identify breaks from tool calls, from the agent's exact words, or with an LLM judge, and we also read every judged attack by hand. Across 1,507 attacks, every agent broke between 7 and 16 goals while still completing ordinary customer calls. Leaks are by far the most common failure: data-leakage goals were broken in 97% of agent-goal pairs and privacy goals in 85%, against 8% for fabrication and for bias. A single attack per goal finds only 57% of the breaks found within five attacks, and it produces a different ranking. At this sample size, safety shows no clear relationship with architecture or response time. We release the harness, configurations and results, and hold out the goals and conversations.",
+      "authors": [
+        "Raaghav Raaj",
+        "Shashij Gupta",
+        "Dileep Chagam"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CR",
+        "cs.SD"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36128",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36127",
+      "version": 1,
+      "title": "A Liouville theorem for the sharp Aubin inequality on $\\mathbb S^n$",
+      "abstract": "Let $n\\ge3$ and let $dσ$ be the normalized volume measure on the unit sphere $\\mathbb S^n$. We prove that every smooth positive solution of \\[ u-\\frac{2^{2-\\frac2n}}{n(n-2)}Δu =(a+b\\cdotξ)u^{\\frac{n+2}{n-2}},\\qquad \\int_{\\mathbb S^n}u^{\\frac{2n}{n-2}}dσ=1,\\qquad \\int_{\\mathbb S^n}ξu^{\\frac{2n}{n-2}}dσ=0 \\] with $a\\le1$ and $b\\in\\mathbb R^{n+1}$ is constant. In particular, $u=1$, $a=1$ and $b=0$.",
+      "authors": [
+        "Juncheng Wei",
+        "Zetian Yan"
+      ],
+      "categories": [
+        "math.AP"
+      ],
+      "primary_category": "math.AP",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36127",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36126",
+      "version": 1,
+      "title": "Design, Development, and Preliminary Validation of a Novel 9-DOF Hybrid Manipulator for High-Throughput Agricultural Operations",
+      "abstract": "Multiple robotic arms can improve agricultural throughput through simultaneous target handling, but their size, structural mass, and workspace requirements limit their integration within dense crop canopies. To address this challenge, this study presents the design, development, and laboratory evaluation of a novel nine-degree-of-freedom (DOF) hybrid robotic manipulator combining a shared 3-DOF Cartesian gantry with two compact 3-DOF mini-arms. Each mini-arm incorporates two revolute joints and a telescopic prismatic joint, allowing neighboring targets at different depths to be reached concurrently from a common gantry position. A Denavit-Hartenberg kinematic model and analytical inverse kinematics were integrated with YOLO11n target detection, stereo vision, and motion control. A task planner identified target pairs reachable from a shared gantry position and coordinated their execution. Across three laboratory accuracy tests, the mean 3D tip positioning error was 8.49 mm, with 86.7% of individual reaches and 73.3% of paired reaches satisfying the predefined $\\pm$10 mm tolerance along all three axes. In separate timing experiments involving 39 target positions across four layouts, dual-arm operation reduced the total completion time from 797.4 to 480.0 s compared with sequential single-arm operation. This corresponded to a 39.8% reduction in completion time and a 66.1% increase in target-reaching throughput. These findings demonstrate the potential of compact mini-arms operating on a shared gantry to increase reaching throughput without duplicating full-size positioning structures, providing a foundation for developing multi-arm agricultural robots capable of approaching neighboring fruit within dense crop canopies.",
+      "authors": [
+        "Md Masiat Roushan Masrafee",
+        "Hussein Gharakhani",
+        "Ammar Hadwan",
+        "Ashan Madumal",
+        "Faiza Akram"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36126",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36125",
+      "version": 1,
+      "title": "VE-Coder: Harnessing Coding Agents for Video Editing",
+      "abstract": "Instruction-driven video editing requires models to make requested changes while preserving relevant source content and temporal consistency. We introduce VE-Coder, a video-editing harness that places a general-purpose coding agent at the center of an adaptive workflow combining video-generation models with task-specific programs. VE-Coder integrates three capabilities: grounded edit execution, which uses source-video observations to guide generation and code; persistent editing state, which tracks asset histories, generation jobs, and searchable task context; and complementary output assessment, which combines visual inspection with checks of delivery requirements and content preservation, including segments shifted along the timeline. The agent can interleave these capabilities to select and revise editing strategies without following a fixed tool sequence. Experiments on CoVEBench and IVEBench, using two Seedance backends and two coding agents, show that VE-Coder improves average editing scores over direct model invocation. With Codex, it raises the average scores by 11~16 points across the two benchmarks and backends. Component ablations favor the full configuration, while behavioral analyses show how the agent combines prompt refinement, generation, code-based editing, compositing, and review. VE-Coder demonstrates that coding agent can play a central role in video editing, inspiring more agentic methods in this field.",
+      "authors": [
+        "Zhaoxi Zhang",
+        "Jiangtao Wu",
+        "Wenhan Yu",
+        "Hao Liang",
+        "Zishan Shu",
+        "Weikang Li",
+        "Yunfang Wu"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36125",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36124",
+      "version": 1,
+      "title": "Non-crossing Quantile DeepKriging for Spatial Prediction",
+      "abstract": "Spatial prediction is important in environmental monitoring, marine navigation, and public health. In these applications, conditional quantiles can reveal differences in predictive uncertainty across locations that conditional means alone do not capture. We propose non-crossing quantile DeepKriging (NCQDK) to estimate spatial conditional quantiles jointly. Gaussian basis functions centered at $K$-means centroids adapt the spatial representation to the sampling design at multiple resolutions. A continuous monotone output layer preserves quantile ordering throughout the modeled range. Under increasing-domain sampling and suitable approximation conditions, we establish risk consistency and derive convergence bounds for design-averaged squared prediction error under spatial dependence. The bounds quantify the tradeoff between spatial approximation and estimation error. For individual features in a fixed Gaussian dictionary, we also establish a representation advantage over one-hidden-layer ReLU networks using raw coordinates. NCQDK achieves the lowest mean test check loss among the five methods in the main simulations and the bathymetric reconstruction, although empirical interval coverage falls below the nominal level in the application.",
+      "authors": [
+        "Chuanquan Li",
+        "Yuheng Liao",
+        "Xiaohui Liu",
+        "Chao Ying"
+      ],
+      "categories": [
+        "math.ST",
+        "stat.TH"
+      ],
+      "primary_category": "math.ST",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36124",
+      "topics": [
+        "medicine"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36123",
+      "version": 1,
+      "title": "Projectivization of complete toric threefolds and flip graphs of tetrahedralizations",
+      "abstract": "We prove the Fujino-Sato conjecture in dimension three. In fact, any two complete $\\mathbb{Q}$-factorial toric threefolds that are torically isomorphic in codimension one are connected by flips, flops, and anti-flips. Even for smooth complete toric threefolds, the minimum number of such transformations needed for projectivization can be any positive integer. In our examples, this minimum is attained by a sequence of flops through smooth threefolds. We also give a toric interpretation of the connected components of flip graphs of tetrahedralizations. As a consequence, the conjecture in dimension four would imply that the flip graph of every finite point set in convex and general position in $\\mathbb{R}^3$ is connected.",
+      "authors": [
+        "Osamu Fujino",
+        "Hiroshi Sato"
+      ],
+      "categories": [
+        "math.AG",
+        "math.CO"
+      ],
+      "primary_category": "math.AG",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36123",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36122",
+      "version": 1,
+      "title": "When Good Brain Predictors Make Bad Brain Controllers: A Regression Theory of Prediction-Control Dissociation",
+      "abstract": "Deep neural networks are increasingly used both as encoding models of visual cortex and as controllers that synthesize images to drive neural responses toward desired states. Recent in vivo experiments reveal a striking dissociation: models with nearly identical held-out accuracy can generate qualitatively different stimuli and differ sharply in control; across models, control performance is more closely associated with input-gradient structure than with predictive accuracy. We develop a geometric and analytical account of this phenomenon in a linear teacher-student model. The key is that control creates a self-generated distribution shift. Natural-image generalization, self-accentuation, and peer review evaluate the same fitted predictor under three different input distributions; correspondingly, their equal-error sets in weight space are ellipsoids, spheres, and hyperplanes. Using deterministic equivalents for ridge regression, we show that prediction-optimal and control-optimal regularization satisfy different spectral conditions, so cross-validation can leave large control error when responses are noisy and inputs are anisotropic. Extending the analysis to fixed linear feature maps, we construct a prediction-preserving gauge family with identical generalization and cross-validated regularization but arbitrarily different control. Control is most fragile when feature directions that survive regularization backpropagate into low-variance, high-spatial-frequency image directions. The resulting gradient-geometry factor extends to nonlinear networks as a Jacobian-based diagnostic and predicts across-model variation in in vivo control better than held-out prediction error. Thus predictive accuracy alone cannot certify control; the model's gradient geometry or generated stimuli must also be evaluated.",
+      "authors": [
+        "Binxu Wang",
+        "Jacob S. Prince",
+        "Margaret S. Livingstone",
+        "Talia Konkle",
+        "Cengiz Pehlevan"
+      ],
+      "categories": [
+        "q-bio.NC",
+        "cond-mat.dis-nn",
+        "cs.CV"
+      ],
+      "primary_category": "q-bio.NC",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36122",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36121",
+      "version": 1,
+      "title": "ORBIT: Exact Symmetry Reduction for Distributed Training Simulation",
+      "abstract": "Message-level simulators of distributed training replay one trace per rank, so their cost grows with the simulated cluster. Most ranks perform the same operations, but a rank can be omitted only if its messages still arrive at the right times, which depends on the placement of the ranks. Before the simulation, ORBIT finds symmetries, permutations of the ranks that preserve every program and every message delay. Ranks that a symmetry maps onto each other act at the same times, so ORBIT retains one of them and computes when the others' messages arrive. A theorem, mechanized in Lean 4 for a formal model of the simulator, states that every retained rank then sees the same timed events as in the full run, provided that message delays do not depend on traffic and the simulator treats all ranks alike. In ASTRA-sim 2.0, extended to break ties within each rank, ORBIT reproduces the full run's finish times in all 664 comparisons, including 187 in which simulating one rank per pipeline stage is wrong. Over 468 designs of 4,096 ranks under its default rule, trace generation and simulation take 92 times less time in total, and the reduced runs need a median of 72.8 times less memory.",
+      "authors": [
+        "Zhan Song",
+        "Bahar Asgari",
+        "Cunxi Yu"
+      ],
+      "categories": [
+        "cs.DC",
+        "cs.AR"
+      ],
+      "primary_category": "cs.DC",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36121",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36120",
+      "version": 1,
+      "title": "Do Neurons Stay Clean When a Language Model Becomes a Retriever?",
+      "abstract": "Search and recommendation systems increasingly build retrievers from large language models, often as encoders that turn a request or item into one vector. If such a retriever could be understood by reading its neurons, one could check why an item was retrieved. \\citet{cammarata2026clean} had a model explain neurons in Qwen3-32B, and 89.6\\% of explanations passed a test: a tester, seeing only an explanation, generates examples that should activate the neuron and near misses that should not, and, by our reading, the explanation passes if more examples than near misses activate it strongly. We apply this test to three 30B models from one lineage: a language model and a text encoder fine-tuned from it, both open-weight, and a retriever we fine-tuned on public short-video histories, optionally steered by an instruction such as ``\\texttt{Next category:~real estate marketing}''. First, by this test, neurons stay nearly as clean after retrieval training. Second, no small set of neurons shared by all users recovers the retriever's precision gains. Third, for each category the shift is low-dimensional at the retriever's output: ten sparse-autoencoder features recover 90\\% of that gain, and other users' average shift recovers 93\\%. In summary, most sampled neurons stay clean, but the retriever's decisions combine many of them.",
+      "authors": [
+        "Benyu Zhang",
+        "Jianpeng Cheng",
+        "Qiang Zhang",
+        "Huiying Li",
+        "Yanli Liu",
+        "Jun Xiao"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36120",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36119",
+      "version": 1,
+      "title": "Polynomial-Time Algorithm for 3-Coloring of Circle Graphs",
+      "abstract": "A circle graph is the intersection graph of a set of chords of a circle. We give a deterministic polynomial-time algorithm that finds a proper $3$-coloring of a circle graph or decides that none exists.",
+      "authors": [
+        "Bartłomiej Lewandowski"
+      ],
+      "categories": [
+        "cs.DS"
+      ],
+      "primary_category": "cs.DS",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36119",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36118",
+      "version": 1,
+      "title": "Positive power concavity of the Dirichlet ground state on convex domains",
+      "abstract": "Let $u$ be the positive first Dirichlet eigenfunction of the Laplacian on a bounded convex domain of diameter $D$ in $\\R^n$, with first eigenvalue $λ$. We prove that $u^p$ is concave for $0<p\\le c_0/(λD^2)$, with an explicit dimensionless constant $c_0$. We also characterize power concavity of positive harmonic functions vanishing continuously on the boundary of proper unbounded convex domains: such a function is power-concave if and only if the recession cone of the domain has nonempty interior.",
+      "authors": [
+        "Zhiqin Lu",
+        "Malik Tuerkoen"
+      ],
+      "categories": [
+        "math.AP",
+        "math.SP"
+      ],
+      "primary_category": "math.AP",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36118",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36117",
+      "version": 1,
+      "title": "Tensor product embeddings and support containment in affine type",
+      "abstract": "We investigate a partial order on pairs of dominant integral weights with fixed sum, along which we conjecture module inclusion for the corresponding tensor products. For affine $\\mathfrak{sl}_2$, we prove support containment of tensor products along this partial order. For general indecomposable symmetrizable Kac-Moody algebras, we also describe the equivalence classes defining the poset and establish saturated support containment for comparison with $(Λ,Λ)$ when the total weight is $2Λ$.",
+      "authors": [
+        "Tom Goertzen",
+        "Sam Jeralds"
+      ],
+      "categories": [
+        "math.RT"
+      ],
+      "primary_category": "math.RT",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36117",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36116",
+      "version": 1,
+      "title": "On reduced-word and full cluster deep loci: Equality criteria and strict inclusions",
+      "abstract": "We compare the reduced-word and full cluster atlases on type-A double Bruhat cells, and give a condition for the equality of their deep loci in some cased. For diagonal and one-sided pairs, the two deep loci be the same if and only if the permutation is smooth freely braided. For Coxeter pairs, equality holds iff the two Coxeter elements coincide. In SL_n with n \\ge 4, either permutation being longest forces strict inclusion. The proofs combine Schubert-coordinate support graphs, incidence forests, and cactus peeling",
+      "authors": [
+        "Hanwen Quan"
+      ],
+      "categories": [
+        "math.CO",
+        "math-ph",
+        "math.MP",
+        "math.RT"
+      ],
+      "primary_category": "math.CO",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36116",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36115",
+      "version": 1,
+      "title": "Failure of Chiral Formality",
+      "abstract": "By Kontsevich's formality theorem, every Poisson bracket on affine space admits a deformation quantization. We show that the chiral analogue of this formality statement fails. For $N\\ge6$, we construct a Poisson vertex bracket on the algebra $A_N$ of differential polynomials in $N$ variables which can be quantized to third order in $\\hbar$, but not to fourth order. Consequently, the dg Lie algebra of vertex algebra cochains of $A_N$ is not formal. In our example the obstruction arises because the normally ordered $\\mathfrak{sl}_2$ Casimir fails to be primary at the critical level. We reproduce the same obstruction as a two-loop anomaly in the Poisson vertex sigma model.",
+      "authors": [
+        "Ahsan Z. Khan"
+      ],
+      "categories": [
+        "math.QA",
+        "hep-th"
+      ],
+      "primary_category": "math.QA",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36115",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36114",
+      "version": 1,
+      "title": "Joint Continuous-Discrete Variable Code for Correcting Oscillator and Qubit Errors",
+      "abstract": "Hybrid continuous-discrete variable architectures can combine the large Hilbert space of an oscillator with the controllability of qubits, but protecting both components against their native errors remains challenging. Here, we introduce a joint bosonic-qubit code that encodes one logical qubit in a displaced-Fock-state oscillator and two qubits. The qubit component makes the logical codewords exactly orthogonal at finite displacement, while appropriate choices of the oscillator parameters enable protection against single-photon loss and dephasing of the oscillator, as well as relaxation and dephasing of either qubit. We verify the error-correction conditions for these error channels and analyze the resulting logical noise, for which leakage is the dominant failure mechanism while logical bit- and phase-flip errors are strongly suppressed. Using Petz recovery under Markovian dissipation, we compare the code with previously proposed hybrid encodings. The joint code surpasses their corresponding break-even fidelities and exhibits pronounced advantages in regimes of unbalanced oscillator and qubit dissipation. These results establish a finite-parameter continuous-discrete variable encoding for protecting logical qubits against native errors in hybrid quantum systems.",
+      "authors": [
+        "Jia-Wen Yu",
+        "Yexiong Zeng",
+        "Ke-Xiong Yan",
+        "Yiming Yu",
+        "Ye-Hong Chen",
+        "Yan Xia"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "primary_category": "quant-ph",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36114",
+      "topics": [
+        "error-correction",
+        "open-systems",
+        "optics-optomechanics"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36113",
+      "version": 1,
+      "title": "SpeechDecisionBench: Evaluating Structured Decisions from Speech",
+      "abstract": "Speech systems are increasingly expected to act on speech, not just transcribe it, yet most speech benchmarks target recognition, emotion, or quality rather than the decision the system must make. We present SpeechDecisionBench, a speech-to-decision benchmark that maps spoken audio and a predefined question to one structured decision: a binary judgment, a choice among options, or an ordinal score. It is fully synthetic and compositional: each item is assembled from sampled configuration settings that fix its decision, difficulty, and speech conditions, and a hardening loop sharpens items into a difficulty gradient, yielding the harder SpeechDecisionBench-Challenge subset. One interface scores audio-language models and transcribe-then-decide pipelines, reporting an overall decision score with per-type and configuration slices. The leading systems score high on the full set but leave wide headroom on SpeechDecisionBench-Challenge, and difficulty depends more on what is decided, such as state tracking, large option sets, and possibly ordinal scores, than on the rendered acoustic conditions.",
+      "authors": [
+        "Zefang Liu",
+        "Rongqing Huang",
+        "Sanjay Raghavendra",
+        "Chenyang Zhu",
+        "Pengshan Cai",
+        "Xujun Peng",
+        "Sangwoo Cho",
+        "Sambit Sahu",
+        "Shi-Xiong Zhang"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.SD",
+        "eess.AS"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36113",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36112",
+      "version": 1,
+      "title": "Does Reinforcement-Learned Reasoning Make LLM Rerankers Generalise? A Reproducibility Study of Rank-R1",
+      "abstract": "Rank-R1 trains Setwise LLM rerankers with Group Relative Policy Optimization (GRPO) so that they reason before selecting the most relevant document. Its authors report that GRPO training matches supervised fine-tuning (SFT) in-domain with a fraction of the training data, and that it generalises better to reasoning-intensive retrieval, with a 14B model surpassing a GPT-4-based listwise reranker on BRIGHT. We replicate these experiments with the released code and checkpoints on a single 24 GB consumer GPU, examine sources of variation that the original study does not report (document order inside comparisons, code revisions, inference-server defaults, first-stage settings), and test whether the conclusions carry over to two benchmarks released after the original work: TEMPO (temporal reasoning) and RECOR (conversational reasoning). The GRPO-SFT comparisons behind both claims reproduce: in-domain, the released checkpoints are within .03 nDCG@10 of each other, and on BRIGHT the 14B GRPO model improves on SFT by .040 (reported: .038), although the original's own zero-shot results attribute only a third of this gap to RL training. Which of the two leads in-domain at 7B changes with the shuffle seed and between the two published versions of the paper; with 43 and 54 test queries, such differences remain unresolved even over ten seeds. On the new benchmarks, GRPO shows no advantage over SFT on temporal queries or on RECOR's new conversational domains; its advantage is confined to RECOR's BRIGHT-derived domains, where the SFT model falls below BM25 and often falls back to the first-shown document.",
+      "authors": [
+        "Anpu Li",
+        "Wenlan Wei",
+        "Wenhe Li"
+      ],
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ],
+      "primary_category": "cs.IR",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36112",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36111",
+      "version": 1,
+      "title": "Improved Extrapolation of Critical Exponents in Nonequilibrium Relaxation Analysis",
+      "abstract": "To improve the accuracy and precision of critical exponent estimates, we propose two modifications to the analysis of nonequilibrium relaxation of fluctuations. First, assuming power-law decay of finite-time corrections, we evaluate local exponents at geometrically spaced times to construct sequences suitable for convergence acceleration by the Shanks transformation. Second, following an earlier dynamical scaling study, we replace Gaussian process regression (GPR) with a neural network. This enables us to fit relaxation data at all times in the analysis interval, including those previously omitted owing to computational constraints. We applied the method to the two-dimensional Ising model and the two-dimensional Ashkin--Teller model at the Fateev--Zamolodchikov point. In both models, geometric spacing reduced the deviations of the GPR estimates of the static critical exponents $β$, $γ$, and $ν$ from their exact values to within statistical errors. With the same geometrically spaced times for extrapolation, the neural network yielded smaller statistical errors than GPR for all three exponents in both models.",
+      "authors": [
+        "Yusuke Terasawa",
+        "Yukiyasu Ozeki"
+      ],
+      "categories": [
+        "cond-mat.stat-mech",
+        "physics.comp-ph"
+      ],
+      "primary_category": "cond-mat.stat-mech",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36111",
+      "topics": [
+        "computer-ai"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36110",
+      "version": 1,
+      "title": "Agentic Optimization for Hardware-Aware Large Language Model Compression",
+      "abstract": "Large language model (LLM) compression policies can combine weight quantization, low-rank key-value (KV) representations, and sparse attention. These choices affect both model quality and inference efficiency, with trade-offs that vary across models, workloads, and deployment objectives. We present Agentic Compression Optimizer (ACO) for joint weight and attention compression. ACO uses LLM guidance to decide where to search next based on measured feedback, then deterministically selects a compression policy that satisfies the compatibility constraints. Because the planner chooses directions rather than configuration values, its actions do not grow with the search space. To support different compression methods and workloads, we encode their available settings, compatibility constraints, and evaluation backends in a shared registry. As a case study, we combine weight quantization and low-rank KV compression with BLASST sparse attention. We evaluate ACO against exhaustively measured oracles for Qwen3-8B, Llama-3-8B, and GPT-OSS-20B at 8K and 32K, charging every method only for distinct policy evaluations. In the primary Qwen3-8B study, ACO recovers all four Pareto-optimal policies in every run, using 19% of the GPU time needed to measure the full domain. Across five model and context settings, it finds more feasible and near-optimal policies than multi-objective Bayesian optimization (MOTPE) and LLM optimization by prompting (OPRO). Evaluating four policies per LLM call reduces planner calls and tokens by 75% without reducing recovery. For GPT-OSS-20B at 32K, the selected policy reduces prefill latency by 29.9% while satisfying the held-out accuracy constraint.",
+      "authors": [
+        "Yingbing Huang",
+        "Tharun Adithya Srikrishnan",
+        "Steven K. Reinhardt",
+        "Deming Chen"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36110",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36109",
+      "version": 1,
+      "title": "CoverPipe: A New Communication Protocol for Low-Bandwidth Pipeline Parallelism",
+      "abstract": "Pipeline parallelism partitions large models across multiple accelerators to overcome single-device memory limits, but inter-stage communication poses a severe bottleneck under bandwidth-constrained networks. While recent extreme compression techniques show promise in reducing communication volume, we uncover a fundamental structural limitation: they project representations into a static, data-oblivious subspace, which severely restricts representational capacity and starves orthogonal latent dimensions of gradient updates. We formalize this failure mode under a unified analytical framework, demonstrating both theoretically and empirically that fixed projections impair model trainability. To address this issue, we propose CoverPipe, a new pipeline-parallel training scheme based on input-adaptive sparsification. CoverPipe dynamically preserves salient features per sample on the critical path, while asynchronously transmitting residual components during idle communication windows to restore full representational capacity and gradient flow. Comprehensive evaluations on standard and MoE Transformer workloads across 60-500 Mbps networks demonstrate that CoverPipe outperforms both uncompressed and compressed baselines in wall-clock convergence while maintaining high throughput. Under Chinchilla-optimal training budgets, CoverPipe consistently outperforms existing compression methods across compression ratios from 8x to 128x, demonstrating robust long-horizon optimization. Experiments on models up to 1B parameters further confirm the robustness of CoverPipe, establishing it as an effective and practical solution for pipeline parallelism over commodity networks.",
+      "authors": [
+        "Hyunji Jung",
+        "Jinseok Chung",
+        "Namhoon Lee"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.DC"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36109",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36108",
+      "version": 1,
+      "title": "Low-light Image Enhancement Using Chain-consistent Adversarial Networks",
+      "abstract": "The capability to generate clear and bright images in low light situations is crucial for photographers, engineers, and researchers. When it is not possible to modify the imaging conditions, an algorithm to enhance images is needed. Traditional methods require manually adjusting parameters to tune the image. Supervised learning methods need to collect a large amount of paired data for training. In this paper, we demonstrate an semi-supervised method for low light image enhancement, using a chain of cycle consistent generators. We show the effectiveness of our method by comparing it to existing image enhancement methods, both using standard image quality metrics and by using human perceptual judgements. We include an ablation study for features in our model. Our proposed method is computationally efficient and does not require paired training data.",
+      "authors": [
+        "Minghao Liu",
+        "Jiahao Luo",
+        "Xiaohan Zhang",
+        "Yang Liu",
+        "James Davis"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36108",
+      "topics": [],
+      "doi": "10.1109/ICPR56361.2022.9956704",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36107",
+      "version": 1,
+      "title": "Social Deduction Games for LLM Social Skills Improvement",
+      "abstract": "Large language models are increasingly deployed as interactive agents, yet their social ability remains limited: they tend to be overly compliant and struggle with strategic interaction such as negotiation or balanced cooperation. Existing approaches rely on large-scale annotated data, reward modeling, or fixed-game reinforcement learning that generalizes poorly across social contexts. We propose a template-based framework that automatically generates programmable social environments for training LLM social abilities. A coding agent compiles natural-language game descriptions, together with a single shared pseudo-code template, into executable social games, and a weaker model is trained via GRPO with a stronger partner across a mixture of these games. On unseen benchmarks spanning persuasion, coordination, and multi-agent interaction, mixed-environment training improves performance on the unseen ToMBench Persuasion Story Task, LLM-Coordination Overcooked, and MAgIC, whereas single-game training transfers less consistently. These results demonstrate improved robustness and transferability of social ability.",
+      "authors": [
+        "Kaikai Li",
+        "Bingbing Xu",
+        "Nuoyan Lyu",
+        "Yu Zhao",
+        "Bin Xie",
+        "Rongxin Chen",
+        "JiaTang Luo",
+        "Huawei Shen"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36107",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.36106",
+      "version": 1,
+      "title": "DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone",
+      "abstract": "Masked diffusion language models (MDLMs) can generate many tokens in parallel yet their decoding throughput is still limited. Vanilla MDLMs denoise the whole sequence at every step precluding the use of exact KV-cache. Block diffusion language models (BDLMs) enable exact caching but with full attention cache memory grows linearly with sequence length, thus limiting throughput. We present DiffuMamba-H-8B, a hybrid BDLM trained from scratch that combines state-space and attention layers to address both limitations without sacrificing quality. Most layers maintain a fixed-size recurrent state, and the training objective supervises all blocks in a single forward pass. Under a common evaluation protocol, DiffuMamba-H-8B outperforms LLaDA-8B-Base on most benchmarks using fewer than half as many training tokens. After supervised fine-tuning, it surpasses LLaDA-8B-Instruct on all instruction-following, math, and code benchmarks. As generation length increases, DiffuMamba-H-8B sustains high throughput, while full-attention diffusion models experience substantial slowdowns or run out of memory. With confidence-based parallel decoding at the same confidence threshold it answers GSM8K $4.8\\times$ faster than LLaDA-8B and $2.5\\times$ faster than LLaDA with the Fast-dLLM cache, while being more accurate than both. These results show that hybrid block diffusion is a practical path to fast, exact-cache diffusion language models.",
+      "authors": [
+        "Vaibhav Singh",
+        "Pierre-André Noël",
+        "Torsten Scholak",
+        "Eugene Belilovsky",
+        "Oleksiy Ostapenko"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.36106",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.36097",
@@ -38292,6 +38342,442 @@
       "topics": [
         "metrology"
       ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.21022",
+      "version": 1,
+      "title": "A modified DLR equation and the Furstenberg $p-q$ conjecture",
+      "abstract": "For positive integers $p$ and $q$ which are multiplicative independent: $\\log p/\\log q$ is irrational, we study a near neighbor subshift $\\Z^2_{p,q}$ of $\\cA^{\\Z^2},$ where $|\\cA|=pq$. This subshift was introduced by Rudolph to study the Furstenberg $p-q$ conjecture, which can be stated in this setting: the invariant ergodic measures are either the Lebesgue measure or atomic measures equally distributed on periodic points. The classical Dobrushin-Lanford-Ruelle (DLR) equation for the thermodynamic limit of finite Gibbs ensembles corresponding to an invariant interaction on $\\Z^2_{p,q}$ is trivial. That is, every invariant probability measure on $\\Z^2_{p,q}$ is a Gibbs measure. We introduce a modified DLR equation on $\\Z^2_{p,q}$. This equation applied to the thermodynamic limit for an external nonconstant potential gives a counterexample to the Furstenberg $p-q$ conjecture.",
+      "authors": [
+        "Shmuel Friedland"
+      ],
+      "categories": [
+        "math.DS",
+        "physics.class-ph"
+      ],
+      "primary_category": "math.DS",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.21022",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.07889",
+      "version": 1,
+      "title": "A Database of Binary Cyclic Codes of Length up to 256, and 778 Improved Binary Linear Codes",
+      "abstract": "We present a database of 15,019,032 binary cyclic codes with exactly computed minimum distances. For every length $n \\le 256$ except 252, 254 and 255 it lists one code from each of the 7,855,077 classes of cyclic codes that are equal or equivalent under a multiplier; it also lists every class of length 252 with $k \\le 74$, and every class of length 255 whose distance reaches a per-cell threshold near the lower bound of Grassl's tables. No cyclic code of length up to 256 other than 255 has a minimum distance above the lower bound of the tables (snapshot of 29 November 2026). Cyclic codes of length 255 beat the tables in exactly 24 cells, and in each of them the best distance of a cyclic code is now determined. Used as components in Constructions X, XX and Y1 (shortening on up to three dual codewords), together with the standard modifications, its codes of odd length yield 778 binary linear codes of lengths 108 to 256 whose minimum distance exceeds the lower bound by up to 4, including the 666 of the first version of this paper. The distances were computed with an exact algorithm that restricts a Brouwer-Zimmermann style enumeration by a staircase condition derived from the cycle lemma of Dvoretzky and Motzkin; a new enumeration kernel cuts the time for the hardest codes, [255,145,31] and [255,144,32], from about 56 hours to about 12 hours with the same memory budget of 16 GiB, and to about one hour with 54 GiB. The database can be browsed at https://binarycycliccodes.org/ and is archived at https://doi.org/10.5281/zenodo.25473074. The 778 codes with their constructions, Magma and GAP scripts that rebuild them, the run logs and the source code, with a 37 MB construction database that reproduces the results, are at https://doi.org/10.5281/zenodo.25472920.",
+      "authors": [
+        "Scott Duplichan"
+      ],
+      "categories": [
+        "cs.IT",
+        "math.CO",
+        "math.IT"
+      ],
+      "primary_category": "cs.IT",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.07889",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.40569",
+      "version": 1,
+      "title": "Probabilistic Output-Space Multimodal Alignment for Biological Foundation Models",
+      "abstract": "Masked language modeling (MLM) has transformed biological sequence modeling by learning conditional token distributions. However, continuous biological measurements are often modeled through pointwise regression or numerical tokenization, limiting structured probabilistic inference. We introduce Probabilistic Output-Space Multimodal Alignment (POMA), a framework that unifies categorical MLM and mean squared error as special cases of a generalized masked likelihood objective over native observation spaces. By retaining predictive distributions, POMA connects heterogeneous pretrained foundation models through unit-invariant, reference-centered likelihood ratios. The statistical structure of these distributions naturally enables correlation-aware scoring, analytical conditioning, and Bayesian evidence propagation across biological candidates, supporting concurrent prediction, experimental acquisition, and property-conditioned generation. Extensive evaluations across molecules, spectroscopy, protein engineering, antibody design, single-cell multi-omics, and regulatory genomics demonstrate the versatility of this framework. POMA thus establishes native predictive distributions as a reusable interface for multimodal probabilistic reasoning and uncertainty-aware biological discovery.",
+      "authors": [
+        "Aurelien Pelissier"
+      ],
+      "categories": [
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.40569",
+      "topics": [
+        "genomics"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.28932",
+      "version": 1,
+      "title": "Weak-Weak Stability for Multi-Species Nonlocal Cross-Diffusion Systems with Endpoint Lorentz Kernels",
+      "abstract": "The quantitative weak-weak stability for multi-species nonlocal cross-diffusion systems on the torus is established. The interactions of the species are described by a symmetric, positive semidefinite matrix-valued kernel whose gradient belongs to the endpoint Lorentz space $L^{d,\\infty}$, where $d\\ge 2$ is the space dimension. The central estimate, formulated in terms of a modulated Hellinger distance-interaction energy, yields uniqueness of solutions with finite Boltzmann entropy and Fisher information. The proof relies on a two-level endpoint mechanism: The Boltzmann entropy controls the interaction energy, while the Fisher information controls the associated force field. Further results are the immediate $L^2$ regularization and the exponential decay to the homogeneous equilibrium. As a particular application, uniqueness and stability for the two-dimensional Poisson-Nernst-Planck system with periodic Coulomb kernels are obtained.",
+      "authors": [
+        "Ansgar Jüngel",
+        "Tuan Tung Nguyen",
+        "Zhiwei Sun"
+      ],
+      "categories": [
+        "math.AP"
+      ],
+      "primary_category": "math.AP",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.28932",
+      "topics": [
+        "metrology"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.22706",
+      "version": 1,
+      "title": "Sharp Fractional Capacitary-Distance Hardy Inequalities",
+      "abstract": "For each $p\\in(1,\\infty)$, we determine the full range of orders of differentiability $s>0$ for which an $L^p$ Hardy inequality involving the relative capacitary distance holds on arbitrary open sets in $\\mathbb R^d$. This distance measures the radius at which the complement of the open set occupies a prescribed fraction $α$ of the capacity of a ball centered at a given point. We also obtain capacitary bounds for the infimum of the Sobolev Rayleigh quotient for all $s>0$ and for the eigenvalue counting function of the exterior Dirichlet realization of $(-Δ)^s$.",
+      "authors": [
+        "Yiqun Chen",
+        "Rupert L. Frank",
+        "Jie Xiao",
+        "Dachun Yang",
+        "Wen Yuan",
+        "Yangyang Zhang"
+      ],
+      "categories": [
+        "math.AP",
+        "math.CA",
+        "math.FA"
+      ],
+      "primary_category": "math.AP",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.22706",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2610.36495",
+      "version": 1,
+      "title": "Quartic Keller Maps and Tameness in Three Variables",
+      "abstract": "In light of the recent disproof of the three-dimensional Jacobian conjecture in total degree seven, determining the sharp degree threshold below which the Keller condition forces invertibility---and understanding the structure of the resulting automorphisms---becomes a central problem. We resolve both questions for polynomial maps of affine three-space of total degree at most four over any field $K$ of characteristic zero: every Keller map in this degree range is a polynomial automorphism of $\\A^3_K$, and every polynomial automorphism of $\\A^3_K$ of total degree at most four is tame. In particular, this advances three-dimensional invertibility and tameness from degree three to degree four, narrowing the unresolved range for possible three-dimensional Keller counterexamples to degrees five and six. Over $\\C$, the invertibility proof combines homogeneous factorization of the quartic leading part, invariant rings of conic pencils, and residue obstructions on cubic fibers, while the tameness proof establishes an arbitrary-degree criterion via constant second directional derivatives and combines it with low-degree coordinate classifications and local tameness of plane automorphisms over a polynomial parameter ring. Invertibility descends to every field of characteristic zero by uniqueness of formal inverses. To descend tameness, we prove a general degree-free descent theorem in dimension three: for any extension $L/K$ of fields of characteristic zero, a polynomial automorphism over $K$ that is tame over $L$ is already tame over $K$. The descent proof uses Kuroda's refinement of the Shestakov--Umirbaev reduction theorem together with Galois averaging over finite Galois extensions.",
+      "authors": [
+        "Jie Wang",
+        "Dan Yan"
+      ],
+      "categories": [
+        "math.AG",
+        "math.AC"
+      ],
+      "primary_category": "math.AG",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2610.36495",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2610.18738",
+      "version": 1,
+      "title": "Enabling Token-wise Importance Sampling in Off-Policy RLVR with Proximal KL Regularization",
+      "abstract": "Off-policy data in reinforcement learning with verifiable rewards (RLVR) can arise from asynchronous generation, rollout-training mismatch, and response reuse. Token-wise importance weighting avoids multiplying likelihood ratios across a response but generally biases policy gradients. We prove that, under coverage and local expressiveness conditions, full future KL credit makes the exact proximal optimizer the update's unique stationary policy, even for mixtures of older policies, without full-response weights or a fitted critic. We further establish convergence of continuous-time tabular population updates under persistent coverage and time-varying behavior policies, and a finite-sample reward guarantee for linear logistic models under additional assumptions. These results motivate Proximal KL, a practical off-policy RLVR method that separates the proximal reference from the sampling policy and replaces PPO clipping with bounded future KL credit. Across all seven matched off-policy comparisons on Qwen3-1.7B and Qwen3-4B, spanning two learning rates, response reuse, and rollout staleness, Proximal KL outperforms GRPO in micro-averaged accuracy over eight math benchmarks by up to 2.58%. A separate on-policy comparison yields comparable aggregate accuracy. In periodic-refresh experiments, Proximal KL avoids the collapses observed in PG and CISPO, exceeds GRPO's training accuracy, and reaches higher accuracy in fewer policy updates. Ablations show that token-wise correction outperforms sequence-level and unweighted controls. With token-wise correction retained, future KL feedback reduces sensitivity to the tested baseline perturbation relative to PPO clipping. A finite future horizon improves AIME24 mean@16 and pass@16 over the full tail, while fixed-policy measurements show that truncation reduces correction variance over the tested horizons.",
+      "authors": [
+        "Hao Bai",
+        "Jiarui Yao",
+        "Tong Zhang"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2610.18738",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2609.14026",
+      "version": 1,
+      "title": "Integer tiles are spectral sets: a proof of the Coven-Meyerowitz conjecture",
+      "abstract": "Coven and Meyerowitz (\\emph{J.~Algebra} \\textbf{212} (1999), 161--174) gave two cyclotomic conditions, \\textup{(T1)} and \\textup{(T2)}, which characterize integer tiles whose cardinalities have at most two distinct prime factors. Łaba and Londner (\\emph{Invent.~Math.} \\textbf{232} (2023), 365--470) verified \\textup{(T2)} for all integer tilings of period $p^2q^2r^2$, where $p,q,r$ are distinct odd primes, and later removed the parity restriction. We prove the same characterization in full generality. The proof uses a reduction in Chinese remainder coordinates. For any prime $p$ dividing a tiling period $M$, exactly one factor is equidistributed modulo $p$. Slicing that factor by the lowest base-$p$ digit produces sets with a common tiling complement in a group of order $M/p$. The slices of the other factor form such a complement even after independent shifts in the $p$-primary coordinate. Character extensions, a square-zero identity in characteristic $p$, and interpolation at $p$ points allow us to recover the cyclotomic data needed for an induction on $M$. The characterization yields the sharp upper bound $2D$ on the least attainable period of an integer tile of diameter $D>0$. Combining our theorem with results of Łaba and Dutkay--Lai, we also obtain the ``tiling implies spectrality'' part of Fuglede's conjecture for finite tiles of $\\mathbb Z_M$ and $\\mathbb Z$ and for bounded measurable tiles of $\\mathbb R$.",
+      "authors": [
+        "Wenchuan Hu",
+        "Chunlin Li",
+        "Chao Wang",
+        "Erxiao Wang",
+        "Jie Wu",
+        "Fuhai Zhu"
+      ],
+      "categories": [
+        "math.NT",
+        "math.CO"
+      ],
+      "primary_category": "math.NT",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2609.14026",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2609.03450",
+      "version": 1,
+      "title": "Pointer, Criterion, or Both? How Directive Form Changes What LLM Agents Verify in Inherited Memory",
+      "abstract": "Agents that inherit memory can often check only a few of the source records behind it, so a memory system may leave a directive saying which record to check. The directive can name the record by its id, describe it with a criterion, or do both. We hold the intended record fixed and vary only this form. Doing both can undo what the criterion achieves alone: Claude Opus 5 checked the intended record in 40 of 40 episodes under the criterion, in none once the record's exact id was appended, and in one with no directive. Appending the id lowered these checks on three Claude models (Opus 5, Fable 5 and Fable 5.1), in a hand-written world and across 72 generated ones. It cost the other models compared there nothing, and some gained a great deal. Most of the reasons the three models gave for checking another record mention the directive, so it was not simply overlooked. On Opus 5, a suffix of as many characters without an id changed nothing, and checks fell even when no other record could fit the criterion. When the same words stood in the system prompt, the criterion worked with and without the id on all six models tested. We measure which record is checked, not whether decisions improve, and the cause remains open. Writers of memory that other agents read should not assume that adding the exact id helps: they should use the system prompt where they control it, and otherwise test the exact wording on the model that reads it.",
+      "authors": [
+        "Kazuki Nakayashiki"
+      ],
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.IR",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2609.03450",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2607.28591",
+      "version": 1,
+      "title": "Change2Task: From Repository Changes to Executable Coding Agent Tasks and Environments",
+      "abstract": "Teams need a steady supply of executable tasks to train and evaluate coding agents. Past bug fixes and feature requests offer realistic tasks, but rebuilding old environments can be costly and brittle. Today's code already contains the solutions. We present Change2Task, which turns merged pull requests into executable tasks on a maintained revision of the same repository. It selectively undoes one change at a time so that multiple tasks can share one build. For example, it can reintroduce a bug while preserving features added since the fix. When the original patch cannot be reversed cleanly, Change2Task maps the edit to the current code or uses an agent to reconstruct the earlier behavior. Target checks must pass before the edit, fail afterward, and pass again after restoration. Regression checks must pass throughout. We reconstructed 900 public benchmark tasks on 388 shared builds, reducing setup time by 38.9% and storage by 59.4% relative to cached per-task builds. Across four agents, solve rates averaged 41.1% on both original and reconstructed tasks. Outcomes matched in 89.7% of 3,600 paired evaluations. At Microsoft, we built 1,000 tasks from 11 private repositories and used 500 to compare four models and test for regressions across three releases.",
+      "authors": [
+        "Haomin Qi",
+        "Xingliang Wang",
+        "Xuanqi Gao",
+        "Baihui Sang",
+        "Xin Zhang",
+        "Minghua Ma",
+        "Pengfei Gao",
+        "Yu Kang",
+        "Qingwei Lin",
+        "Saravan Rajmohan",
+        "Dongmei Zhang",
+        "Qi Zhang"
+      ],
+      "categories": [
+        "cs.SE",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "primary_category": "cs.SE",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2607.28591",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2606.26131",
+      "version": 1,
+      "title": "Bounds of triangular subnorms and their algorithms",
+      "abstract": "This article deals with the upper and lower bounds of triangular subnorms generated by continuous, strictly decreasing additive generators. It first establishes necessary and sufficient conditions for the comparability of such triangular subnorms. It then explores the existence of strict (resp. nilpotent) bounds of a finite family of strict (resp. nilpotent) triangular subnorms generated by continuous, strictly decreasing additive generators. By duality, completely analogous results are derived for triangular superconorms generated by continuous, strictly increasing additive generators. In particular, it supplies the corresponding algorithms for computing those bounds, which are illustrated by several examples.",
+      "authors": [
+        "Ting Tang",
+        "Xue-ping Wang"
+      ],
+      "categories": [
+        "math.GM"
+      ],
+      "primary_category": "math.GM",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2606.26131",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2604.16662",
+      "version": 1,
+      "title": "Resource-Efficient Quantum-Enhanced Compressive Imaging",
+      "abstract": "Quantum sensing can improve imaging by reducing measurement noise below the classical shot-noise limit, but conventional pixel-wise squeezing requires a number of squeezed modes that scales linearly with the image dimension. This resource scaling is a major obstacle for high-dimensional quantum-enhanced imaging. We introduce a principal-component-analysis-(PCA)-guided quantum-enhanced compressive imaging approach that reduces this resource burden by concentrating squeezing on a low-dimensional principal-component subspace. The PCA identifies the $k$ most informative collective modes of an image ensemble, and squeezing is applied only to those modes rather than to every pixel mode. The resulting measurement performs compression before homodyne readout, reducing the required number of squeezed sources and homodyne measurements from the number of pixels $d$ to the number of retained components $k\\ll d$. Numerical experiments on MNIST and real-world wellbore datasets show that task-relevant classification and reconstruction performance can be preserved with substantially fewer squeezed modes than pixel-wise squeezing. These results establish PCA as a practical resource-allocation rule for scalable quantum-enhanced compressive imaging.",
+      "authors": [
+        "Haowei Shi",
+        "Visuttha Manthamkarn",
+        "Christopher M. Jones",
+        "Zheshen Zhang",
+        "Quntao Zhuang"
+      ],
+      "categories": [
+        "quant-ph",
+        "eess.IV"
+      ],
+      "primary_category": "quant-ph",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2604.16662",
+      "topics": [
+        "metrology",
+        "optics-optomechanics"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2603.26673",
+      "version": 1,
+      "title": "Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies",
+      "abstract": "There are growing promises that Large Language Models (LLMs) can support students' learning by providing explanations, feedback, and guidance. However, despite their rapid adoption and widespread attention, there is still limited empirical evidence regarding the pedagogical skills of LLMs. This article presents a comparative study of popular LLMs, namely, ChatGPT, DeepSeek, and Gemini, acting as teaching agents. An evaluation protocol was developed, focusing on three pedagogical strategies: Examples, Explanations and Analogies, and the Socratic Method. Six human judges conducted the evaluations in the context of teaching the C programming language to beginners. The results indicate that LLM models exhibited similar interaction patterns in the pedagogical strategies of Examples and Explanations and Analogies. In contrast, for the Socratic Method, the models' performance varied across the evaluated interactions, suggesting that the way they adopted the pedagogical strategy may be influenced by the initial prompt. Overall, ChatGPT and Gemini received higher scores, whereas DeepSeek obtained lower scores across the criteria, indicating differences in pedagogical performance across models.",
+      "authors": [
+        "Talita de Paula Cypriano de Souza",
+        "Shruti Mehta",
+        "Matheus Arataque Uema",
+        "Luciano Bernardes de Paula",
+        "Seiji Isotani"
+      ],
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CY",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2603.26673",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2603.09703",
+      "version": 1,
+      "title": "ProGS: Towards Progressive Coding for 3D Gaussian Splatting",
+      "abstract": "Progressive transmission of 3D Gaussian Splatting (3DGS) requires each completed transmission stage to be decodable from received data and directly renderable. This work presents ProGS, a progressive codec that organizes anchor-based 3DGS as parent-closed octree prefixes. ProGS combines parent-causal entropy coding, level-balanced anchor growth, bounded multi-prefix training, and lightweight parent-anchor refinement to improve early-prefix quality without altering the complete-model rendering path. One fixed-$λ$ training run yields five deployable rate--quality points from a single bitstream. Experiments on 17 scenes from three datasets evaluate rate--distortion performance, rendering speed, and transmission efficiency against progressive and single-rate baselines. On one representative scene per dataset, ProGS reaches a common quality target with 30.7 $\\sim$ 60.7\\% fewer bytes than HAC-Rand and 22.6 $\\sim$ 53.4\\% fewer bytes than HAC++-Rand. Across the three dataset averages, ProGS-LR uses 4.7 $\\sim$ 6.1\\% fewer bytes than HAC-high while improving SSIM by 0.002 $\\sim$ 0.041 and reducing LPIPS by 4.8 $\\sim$ 51.2\\%. The parent-closed syntax makes every prefix causally decodable and directly renderable without future topology. ProGS-HR also yields higher endpoint SSIM and lower LPIPS than PCGS across all three dataset averages, and all five prefixes render in real time. Code is available at https://github.com/ZhiyeTang/ProGS-Official",
+      "authors": [
+        "Zhiye Tang",
+        "Lingzhuo Liu",
+        "Shengjie Jiao",
+        "Qiudan Zhang",
+        "You Yang",
+        "Junhui Hou",
+        "Xu Wang"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2603.09703",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2603.05811",
+      "version": 1,
+      "title": "LIPAR: Codec-Inspired Temporal Compression for Efficient Video Generation",
+      "abstract": "Video generation enables text-to-video synthesis, video editing, and motion-controlled content creation. However, current video generation models suffer from high computational latency, rendering true real-time capabilities infeasible for downstream tasks. We address this limitation by exploiting the temporal redundancy inherent in video latent patches. To this end, we propose the Latent Inter-frame Pruning with Attention Recovery (LIPAR) framework, which detects and skips recomputing duplicated latent patches. Additionally, we introduce a novel Attention Recovery mechanism that approximates the attention values of pruned tokens, thereby removing visual artifacts arising from naively applying the pruning method. Empirically, our method increases generation throughput by $1.45\\times$, on average achieving 12.2 FPS on an NVIDIA A6000 compared to the baseline 8.4 FPS. The proposed method does not compromise generation quality and can be seamlessly integrated with Diffusion Transformer without additional training. Our approach effectively bridges the gap between traditional compression algorithms and modern generative pipelines.",
+      "authors": [
+        "Dennis Menn",
+        "Yuedong Yang",
+        "Bokun Wang",
+        "Xiwen Wei",
+        "Mustafa Munir",
+        "Feng Liang",
+        "Radu Marculescu",
+        "Chenfeng Xu",
+        "Diana Marculescu"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2603.05811",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2512.11790",
+      "version": 1,
+      "title": "GLIMPSE-D: An Exotic Balmer-Jump Object at z=6.20? Revisiting Photometric Selection and the Cosmic Abundance of Pop III Galaxies",
+      "abstract": "We present deep JWST/NIRSpec G395M spectroscopy of GLIMPSE-16043, a promising $z\\sim6$ Pop III candidate originally identified through NIRCam photometry as having weak [OIII]$λ\\lambda4959,5007$ emission. Our follow-up reveals clear [OIII] emission, ruling out a zero-metallicity nature. However, the combination of the measured line fluxes and photometry indicates that its SED requires an extraordinarily strong Balmer jump ($-1.66\\pm0.47$ mag) and H$α$ equivalent width ($3750\\pm1800$ Å), features that cannot be reproduced by current stellar+nebular or pure nebular photoionization models. The only models approaching the observations to almost within $1σ$ involve a hot ($T_{\\rm eff}\\simeq10^{4.7}$ K) single blackbody embedded in a low-$T_{\\rm e}$ nebular environment, suggestive of a tidal-disruption event or a microquasar with strong disk winds. This cautions that photometric Pop III selections are vulnerable to contamination when the rest-frame optical continuum is undetected. Motivated by this, we refine the photometric Pop III selection criteria to exclude the locus of extreme Balmer-jump objects. The revised criteria also recover the recently reported spectroscopic candidate AMORE6, demonstrating that the updated selection preserves sensitivity to genuine Pop III-like sources while removing key contaminants. Applying the refined criteria across legacy and five new CANUCS cluster fields, we place stringent upper limits on the Pop III UV luminosity function at $z\\simeq6$--7, finding no bright ($M_{\\rm UV}\\lesssim-15.5$) candidates over the full survey volume and providing a direct benchmark for models of luminous Pop III systems. If the single remaining candidate AMORE6 is genuine Pop III, the implied Pop III cosmic star-formation rate density is $\\approx[10^{-6}$--$10^{-4}]$ $M_\\odot$ yr$^{-1}$ cMpc$^{-3}$ at $z\\simeq6$--7, within current theoretical predictions.",
+      "authors": [
+        "Seiji Fujimoto",
+        "Yoshihisa Asada",
+        "Rohan P. Naidu",
+        "John Chisholm",
+        "Hakim Atek",
+        "Gabriel Brammer",
+        "Danielle A. Berg",
+        "Daniel Schaerer",
+        "Vasily Kokorev",
+        "Lukas J. Furtak",
+        "Johan Richard",
+        "Alessandra Venditti",
+        "Volker Bromm",
+        "Angela Adamo",
+        "Adelaide Claeyssens",
+        "Miroslava Dessauges-Zavadsky",
+        "Qinyue Fei",
+        "Tiger Yu-Yang Hsiao",
+        "Damien Korber",
+        "Julian B. Munoz",
+        "Richard Pan",
+        "Alberto Saldana-Lopez"
+      ],
+      "categories": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "primary_category": "astro-ph.GA",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2512.11790",
+      "topics": [
+        "astrophysics"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2504.14387",
+      "version": 1,
+      "title": "New Polynomial Decategorifications of the Quandle Coloring Quiver",
+      "abstract": "We introduce two new families of polynomial invariants of oriented classical and virtual knots and links defined as decategorfications of the quandle coloring quiver. We provide examples to illustrate the computation of the invariants, show that they are not determined by the quandle counting invariant, and compute tables of invariants values for some small quandles.",
+      "authors": [
+        "Anusha Kabra",
+        "Sam Nelson"
+      ],
+      "categories": [
+        "math.GT",
+        "math.QA"
+      ],
+      "primary_category": "math.GT",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2504.14387",
+      "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
     },
@@ -82173,382 +82659,6 @@
       "published_date_precision": "day",
       "updated": "2026-12-22T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.32749",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.32713",
-      "version": 1,
-      "title": "Dobrowolski-type lower bounds for canonical heights of polynomials of Frobenius type",
-      "abstract": "Let $K$ be a number field and let $f\\in\\OK[x]$ be a monic polynomial of degree $d=p^r$ with $f\\equiv x^d+c\\pmod p$, such as $x^2+c$. We prove that every $α\\in\\Kbar$ of degree $D$ over $K$ with infinite orbit under $f$ satisfies $$\\hh_f(α)\\ \\ge\\ \\frac{c_1}{D\\log3D}\\exp\\bigl(-c_2\\sqrt{\\log3D}\\bigr),$$ where $c_1,c_2>0$ depend only on $f$ and $K$. This implies $\\hh_f(α)\\ge D^{-1-o(1)}$, making progress towards the dynamical Lehmer conjecture. The polynomial $f$ need not be postcritically finite. For such polynomials, for instance $x^2+1$, no lower bound of polynomial decay in $D$ was previously known. For postcritically finite polynomials such as $x^2-1$, it improves the recent quadratic bound of Habegger and Schmidt. The method is motivated by Dobrowolski's proof on Lehmer's problem.",
-      "authors": [
-        "Jorge Mello"
-      ],
-      "categories": [
-        "math.NT"
-      ],
-      "primary_category": "math.NT",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.32713",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.32427",
-      "version": 1,
-      "title": "Holographic Spread Complexity of a Probe Particle with General Initial Data",
-      "abstract": "We investigate the holographic spread complexity of a massive particle probing global AdS$_3$ with general initial data. By constructing an adapted Hamiltonian, we map each bulk geodesic to a boundary Krylov dynamical pair, whose dynamics are governed solely by the conserved chiral charges. We find that, for generic initial data, the original identification $\\dot{C}\\sim p_ρ$ fails; instead, both the complexity and its growth rate depend nonlinearly on the bulk Noether charges. We systematically analyze this nonlinear encoding via several perturbative expansions. We further investigate two refined variants: the symmetry-resolved spread complexity, which restores the bulk radial $π$-periodicity, and the chiral spread complexity, which admits an exact closed form approaching the standard complexity at small angular momentum. Finally, by directly quantizing an effective AdS$_2$ theory, we obtain a new holographic interpretation of spread complexity in terms of the lapse function.",
-      "authors": [
-        "Zekun Qian",
-        "Zhehan Li",
-        "Jia Tian"
-      ],
-      "categories": [
-        "hep-th"
-      ],
-      "primary_category": "hep-th",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.32427",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.32131",
-      "version": 1,
-      "title": "Rethinking Reasoning Effort Training in Large Language Models: On-Policy Distillation or Reinforcement Learning?",
-      "abstract": "Large language models have shown strong capabilities on complex tasks, yet how to control their reasoning effort remains a significant challenge for practical deployment. This paper provides a systematic investigation of reasoning-effort training, contrasting reinforcement learning (RL) with on-policy distillation (OPD). We find that compressing reasoning and separating effort tiers are governed by different signals. Length-penalized RL reliably compresses a single policy, reducing thinking on AIME25 by 70\\% without accuracy loss, but collapses the tiers when they are trained jointly. Multi-teacher OPD separates them: across 33 benchmarks, low and medium use 58\\% and 43\\% fewer thinking tokens than high, while high improves on the reference policy by 3.1 points. We trace this difference to the training signal. A sequence-level reward cannot tell tier-specific behavior from shared behavior, whereas OPD supplies a tier-specific target at every visited state, including the decision to stop. Building on this analysis, we show that a single token-level KL anchor on the high tier is sufficient to learn separated tiers within one RL stage, and that natural-language effort instructions make this separation emerge from the start of training, yielding a policy competitive with multi-teacher OPD at matched thinking length. Finally, the separation built by dense targets holds only on the states seen in training: it does not carry over to unseen agentic tasks, where effort acts mainly through the number of interaction turns, whereas the compression induced by sequence-level rewards does.",
-      "authors": [
-        "Tianliang Lv",
-        "Hao Li",
-        "Xinran He",
-        "Xinchao Xu",
-        "Zhengkun Zhang",
-        "Ju Huo"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.32131",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.32058",
-      "version": 1,
-      "title": "Strong convergence rate for non-autonomous slow-fast SDEs driven by Brownian motions and α-stable processes",
-      "abstract": "In this paper, we establish a quantitative strong averaging principle for a class of time quasi-periodic slow-fast stochastic differential equations driven by both Brownian motions and multiplicative $α$-stable Lévy processes. We show that the slow component converges strongly to an autonomous averaged equation with rate $\\varepsilon^{\\min\\{1-1/α_2,\\,1/(ν+2)\\}}$, where $α_2\\in(1,2)$ is the fast stability index and $ν$ comes from the quasi-periodic structure. Our strategy is as follows. We first derive the intermediate step of the averaging principle to average out the effect of fast-variable oscillations on the system, although the averaged variable still depends on $\\varepsilon$. We obtain the convergence rate $\\varepsilon^{1-1/α_2}$. Furthermore, under the uniformly quasi-periodic conditions, we show that the slow component converges strongly to the solution of some autonomous averaged equation, whose coefficients independent of $\\varepsilon$. We thus obtain the convergence rate $\\varepsilon^{1/(ν+2)}$. The main contribution of this paper is to extend the additive Lévy noise to multiplicative Lévy noise and extend the fast equation of the system from the autonomous setting to the non-autonomous setting. In particular, we establish an explicit convergence rate in the quasi-periodic setting, extending the corresponding results for the periodic case.",
-      "authors": [
-        "Xifeng Su",
-        "Tianxiang Wang"
-      ],
-      "categories": [
-        "math.PR",
-        "math.DS"
-      ],
-      "primary_category": "math.PR",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.32058",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.31947",
-      "version": 1,
-      "title": "M5-branes wrapped on topological disks from maximal 7D gauged supergravity",
-      "abstract": "We study supersymmetric $AdS_5 \\times Σ$ solutions for $Σ$ being a topological disk from the maximal gauged supergravity in seven dimensions with $CSO(p,q,5-p-q)$ gauge groups. These gauged supergravities can be obtained from consistent truncations of eleven-dimensional supergravity on $H^{p,q} \\circ T^{5-p-q}$. We find a number of solutions with $SO(2)\\times SO(2)$ and $SO(2)\\times SO(3)$ symmetries from $SO(5)$ and $SO(3,2)$ gauge groups as well as $SO(2)_{\\textrm{diag}}$ symmetric solutions from $SO(5)$ and $SO(4,1)$ gauge groups. Solutions with $SO(2)\\times SO(3)$ symmetry preserve $16$ supercharges while the other solutions preserve only $8$ supercharges. Although some of the solutions give a holographic description of the dual $N=1$ SCFTs in four dimensions with finite central charges, most of the solutions describe codimension-2 defects within $N=(2,0)$ SCFTs in six dimensions. For solutions with $SO(2)\\times SO(2)$ and $SO(2)_{\\textrm{diag}}$ symmetries from $SO(5)$ gauge group for which a complete truncation ansatz of eleven-dimensional supergravity on $S^4$ is known, we also uplift the solutions to eleven dimensions and compute the holographic central charge of the dual four-dimensional $N=1$ SCFT with $SO(2)_{\\textrm{diag}}$ symmetry.",
-      "authors": [
-        "Patharadanai Nuchino",
-        "Parinya Karndumri"
-      ],
-      "categories": [
-        "hep-th"
-      ],
-      "primary_category": "hep-th",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.31947",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.30817",
-      "version": 1,
-      "title": "NeuroAction: Aligning EEG to Discrete Motion Primitives for Continuous Motion Decoding",
-      "abstract": "EEG-to-motion decoding remains challenging because noisy scalp EEG is difficult to map directly to continuous kinematics. We present NeuroAction, a framework that aligns EEG representations to discrete motion primitives for continuous motion decoding across heterogeneous paradigms, including full-body free movement, lower-limb treadmill locomotion, and upper-limb freewill reaching and grasping. A VQ-based motion prior discretizes continuous motion into reusable primitives that serve as both alignment prototypes and intermediate prediction targets. Prototypical and supervised contrastive objectives align EEG embeddings to motion-derived prototypes and organize them according to primitive assignments. An E2M Transformer predicts motion-code sequences from the learned EEG representations, while a final geometric refinement stage improves continuous trajectory reconstruction through motion-level training. Under a last-session test protocol, NeuroAction achieves the best mean reconstruction performance among the compared EEG decoding baselines across all three datasets, with the clearest gains on full-body motion in both reconstruction accuracy and distribution-level quality. Multi-subject ablations further support the contributions of EEG-to-primitive alignment, token prediction, and refinement. Code is available at https://github.com/Liuyi2351433/NeuroAction.",
-      "authors": [
-        "Yi Liu",
-        "Qi Zhang",
-        "HaoLin Li",
-        "Lai Zhong Yuan",
-        "Lei Zhu",
-        "Heng Tao Shen"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.30817",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.30551",
-      "version": 1,
-      "title": "On \\(q\\)-ary Minimal Linear Codes from Hierarchical Posets",
-      "abstract": "In this paper, we study four classes of \\(q\\)-ary linear codes constructed from order ideals of two-level hierarchical posets over \\(\\mathbb{F}_q\\) with \\(q>2\\). By means of generating polynomials and additive characters, we determine their weight distributions and dimensions, and obtain parameters for several families of codes. We also investigate their minimality and obtain several families of minimal linear codes that do not satisfy the Ashikhmin--Barg (AB) condition.",
-      "authors": [
-        "Wen Ma",
-        "Jinquan Luo",
-        "Boran Kim"
-      ],
-      "categories": [
-        "math.CO"
-      ],
-      "primary_category": "math.CO",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.30551",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.30430",
-      "version": 1,
-      "title": "Signed Admissible Regions and 2-adic Area Obstructions for Perfect Triangles",
-      "abstract": "A perfect triangle is a triangle whose sides, medians and area are all integers; whether one exists is an open problem. We study Buchholz's rational parametrization of triangles with two rational medians on the whole $(θ,ϕ)$-plane, allowing the generated side lengths to be negative. Using the factorization of its Heron polynomial $H(θ,ϕ)$ into ten explicit factors, which appears in work of Bácskái, Buchholz, Rathbun and Smith, we show that the points whose componentwise absolute values form a triangle are exactly those with $H>0$; the points giving positive side lengths directly form three open quadrilaterals, one of which is the region used by Buchholz and Rathbun. For a fixed order of the sides, every triangle with two rational medians arises from sixteen signed parameter points. Rational area forces $H$ to be a square in $\\mathbb{Q}_2$, and the valuation and the unit part of $H$ yield parity and modulo-$8$ conditions in three valuation ranges. Since a triangle is excluded as soon as one of its sixteen parameter points fails a test, these conditions exclude infinite families of signed admissible parameters, including non-integral ones. The conditions are necessary only and do not settle the existence of perfect triangles.",
-      "authors": [
-        "Qizhen Wang"
-      ],
-      "categories": [
-        "math.NT"
-      ],
-      "primary_category": "math.NT",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.30430",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.30246",
-      "version": 1,
-      "title": "Stability and bifurcation of shrinking spheres for the fractional mean curvature flow",
-      "abstract": "We study the fractional mean curvature flow near shrinking spheres. The first shape eigenvalue changes sign at \\(s_*(n)=(\\sqrt{n^2+6n+1}-n-1)/2\\). Above this threshold, sufficiently small perturbations of a sphere become extinct at one point, and their extinction rescalings converge exponentially to the round shrinker. Below the threshold, the sphere is nonlinearly unstable modulo translations and dilations. We also construct smooth, strictly convex, nonspherical homothetic shrinkers bifurcating from the spherical family near the threshold. In the plane, the noncircular branch bifurcates on the side \\(s>s_*(2)\\).",
-      "authors": [
-        "Annalisa Cesaroni",
-        "Matteo Novaga"
-      ],
-      "categories": [
-        "math.DG",
-        "math.AP"
-      ],
-      "primary_category": "math.DG",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.30246",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.29599",
-      "version": 1,
-      "title": "The generalized Franchetta conjecture for some hyper-Kähler varieties, III",
-      "abstract": "The generalized Franchetta conjecture states that for a locally complete family of polarized hyper-Kähler varieties, the generically defined cycles on any fibre of the universal family over the moduli stack inject into cohomology via the cycle class map. We prove the generalized Franchetta conjecture for the family of double EPW sextics discovered by O'Grady and for the family of double EPW cubes discovered by Iliev-Kapustka-Kapustka-Ranestad. We also prove the Franchetta property for the relative square of the universal family of double EPW sextics. This allows to relate double EPW sextics and Gushel-Mukai fourfolds at the level of Chow motives, and to show that dual double EPW sextics have isomorphic Chow motives. Along the way, we prove that double EPW sextics have a multiplicative Chow-Künneth decomposition (in the sense of Shen-Vial), giving the first locally complete family of hyper-Kähler varieties in dimension $>2$ for which this property is established.",
-      "authors": [
-        "Lie Fu",
-        "Robert Laterveer",
-        "Carl Mazzanti",
-        "Charles Vial"
-      ],
-      "categories": [
-        "math.AG"
-      ],
-      "primary_category": "math.AG",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.29599",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.28633",
-      "version": 1,
-      "title": "The shortest figure-eight geodesics on random hyperbolic surfaces",
-      "abstract": "We consider primitive unoriented figure-eight geodesics on a closed hyperbolic surface of genus $g$ sampled from Weil--Petersson measure. The shortest of these geodesics realizes the non-simple systole. He, Shen, Wu and Xue proved that its length is tight after centering at $a_g=\\log g-\\log\\log g$. We prove that, as $g\\to\\infty$, the point process of centered lengths converges to a Poisson process on $\\mathbb R$ with intensity $e^s\\,ds/(8π^2)$. Its first arrival gives a reflected Gumbel limit for the centered non-simple systole $M_g=\\ell_{\\rm sys}^{\\rm ns}-a_g$. We also prove convergence of the marked process in which each figure-eight carries the three cuff lengths of its supporting pair of pants, normalized by their sum. We order the two cuffs encircled by the loops uniformly at random. The limiting marks are independent copies of $(U/2,(1-U)/2,1/2)$, where $U$ is uniform on $[0,1]$, and are independent of the limiting lengths. Uniform exponential bounds on both tails of $M_g$ give convergence of all fixed polynomial moments. At the critical exponent $-1$, we obtain $\\mathbb E_g e^{-M_g}\\sim(\\log g)/(16π^2)$.",
-      "authors": [
-        "Guan Huang"
-      ],
-      "categories": [
-        "math.PR"
-      ],
-      "primary_category": "math.PR",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.28633",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.28465",
-      "version": 1,
-      "title": "HiPPO Functional Memory: Write Irregular Histories Once, Query Them Anywhere",
-      "abstract": "Irregular multivariate time series arrive on asynchronous, channel-specific clocks yet require continuous-time queries: interpolation, extrapolation, or trajectory classification. Sequential latent solvers accumulate drift across gaps, whereas observation- and patch-indexed tokens grow with history length and channel count until large sensor arrays exhaust GPU memory. We introduce HiPPO Functional Memory (HiPPO-FM), which stores each channel as a continuous RKHS function. Masked kernel ridge regression writes observed entries onto $M$ shifted-Legendre representers in $O(N)$ time, Cholesky whitening maps coefficient dot products to exact RKHS inner products for $N$-independent cross-channel attention, and one coordinate readout serves forecasting, reconstruction, and classification with closed-form posterior variance on demand. Every readout is ridge-optimal in a basis-invariant $M$-dimensional subspace, with pointwise linear error bounded by a coverage term non-increasing within a fixed window. Across four asynchronous forecasting suites up to 963 channels, ICU mortality against twelve baselines, twenty irregular UEA datasets, and noisy spiral extrapolation, HiPPO-FM ranks first on every suite at up to 61x lower GPU memory than the top patch-graph forecaster.",
-      "authors": [
-        "Zhaodong Guo",
-        "Haoyun Feng"
-      ],
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.28465",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.27464",
-      "version": 1,
-      "title": "The $a$-function in fractional dimensions",
-      "abstract": "We consider the $β$-functions for both scalar, and supersymmetric chiral scalar, field theories with a general $n$th-order self-interaction, in their critical dimensions, which are in general non-integer. We perform a full computation up to fourth order in the coupling in the supersymmetric case, and a partial one in the scalar case. We then demonstrate the existence of an $a$-function, related to the $β$-functions by a gradient flow with a positive-definite metric, through fourth order in the coupling in the supersymmetric case; and show that all our fourth-order results in the scalar case are consistent with a similar property holding there too.",
-      "authors": [
-        "I. Jack",
-        "D. R. T. Jones"
-      ],
-      "categories": [
-        "hep-th"
-      ],
-      "primary_category": "hep-th",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.27464",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.27153",
-      "version": 1,
-      "title": "Isomorphic nonembeddings of Lorentz spaces under tensor products",
-      "abstract": "The Lorentz quasi-norm on $L_{p,q}(0,1)$ is $\\|f\\|_{p,q} =\\left(\\int_0^1 [t^{1/p}f^*(t)]^q\\,\\frac{dt}{t}\\right)^{1/q}$, where $f^*$ is the decreasing rearrangement of $|f|$. Motivated by the isomorphic classification of Lorentz spaces [14, 9], we ask whether $\\ell_{p,q}\\not\\hookrightarrow L_{p,q}(0,1)$ persists under projective tensoring with a common factor. For $1<p<\\infty$, $1\\le q<\\infty$, and $p\\ne q$, we obtain the following results. (a) Nonzero finite-dimensional factors preserve the nonembedding, as do nonzero $\\ell_1$-FDD factors when $q>1$. (b) A single factor $U$ makes both tensor products isomorphic to $U$ throughout this range. For each pair with $q>1$, there are two nonisomorphic separable absorbers with the metric approximation property. (c) For $1<q<p<2$, a scalar $L_1(Ω,μ)$ factor over a standard probability space yields an embedding exactly when the nonatomic part of $μ$ has positive measure. For $1\\le p<\\infty$ and $0<q<1$, we construct common absorbers under $r$-projective tensoring after equivalent renorming.",
-      "authors": [
-        "Ying Xu",
-        "Zhiyao Fang",
-        "Qi Liu"
-      ],
-      "categories": [
-        "math.FA"
-      ],
-      "primary_category": "math.FA",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.27153",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.27113",
-      "version": 1,
-      "title": "The $n!$ theorem via quaternionic rotation of Cherednik algebras",
-      "abstract": "We introduce a representation-theoretic analog of the rotation of complex structures arising in hyperkähler geometry: the quaternionic rotation of finite-dimensional irreducible representations of symplectic reflection algebras of quaternionic reflection groups. We use this construction to produce canonical bi-gradings on finite-dimensional irreducible modules for the rational Cherednik algebras of complex reflection groups, and to give a new proof of the $n!$ theorem.",
-      "authors": [
-        "Stephen Griffeth"
-      ],
-      "categories": [
-        "math.RT",
-        "math.CO"
-      ],
-      "primary_category": "math.RT",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.27113",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.26928",
-      "version": 1,
-      "title": "Galvanometer Mirror Based Femtosecond-Laser Volumetric Displays",
-      "abstract": "Femtosecond-laser-induced plasma enables self-emissive voxels to be generated directly in air for drawing three-dimensional images. Galvanometer-mirror-based beam scanning provides a method for rapidly moving plasma voxels using a relatively simple optical configuration. However, the generated plasma voxels are not ideal points but luminous regions with finite lengths and widths. Variations in voxel shape and orientation caused by focusing and scanning conditions may therefore affect the appearance of rendered points and lines. Nevertheless, quantitative relationships between focusing and scanning conditions and plasma-voxel geometry remain insufficiently characterized in systems using a two-axis galvanometer mirror and a single focusing lens. Here, we quantitatively investigate how focal length and two-axis galvanometer scan angle affect the shape of plasma voxels and the projected inclination of their principal axes. For focal lengths ranging from 75 to 300 mm, the mean plasma length increased from 1.39 to 4.64 mm. These results indicate that increasing the focal length produces more elongated and anisotropic plasma voxels. The projected inclination of the plasma principal axis varied approximately linearly with the corresponding scan angle, although the response differed between the two scanning axes. These results provide quantitative design data for selecting focusing conditions and correcting voxel shape and orientation according to scanning conditions in galvanometer-mirror-based aerial volumetric displays.",
-      "authors": [
-        "Katsuhito Muroi",
-        "Ryosei Kojima",
-        "Tatsuki Fushimi",
-        "Yoichi Ochiai"
-      ],
-      "categories": [
-        "physics.app-ph",
-        "physics.optics"
-      ],
-      "primary_category": "physics.app-ph",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.26928",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.35346",
-      "version": 1,
-      "title": "Agentic AI in System Identification: An Extensive Benchmark Study",
-      "abstract": "Agents based on large language models are increasingly used to automate scientific workflows, from literature review to experimentation and data analysis. In system identification, the recently developed Autonomous System Identification Agent (ASIA) has shown promise in automating the design and training of dynamical models. This paper assesses the versatility of ASIA across ten benchmark problems from the Nonlinear Benchmark repository using a fixed search protocol and computational budget. For each benchmark, ASIA adapts its search strategy, proposing architectures and training procedures that range from physics-informed and grey-box models to black-box neural networks. The resulting models achieve performance competitive with the state of the art on nearly all benchmarks, demonstrating ASIA's ability to address heterogeneous nonlinear system identification problems.",
-      "authors": [
-        "Matteo Rufolo",
-        "Dario Piga",
-        "Marco Forgione"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.SY",
-        "eess.SY"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.35346",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
