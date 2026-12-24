@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:17:03.318731+00:00",
+  "generated_at": "2026-12-24T01:50:14.089653+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -36327,11 +36327,13 @@
         "q-fin.ST"
       ],
       "primary_category": "q-fin.TR",
-      "published": "2026-12-22T00:54:34Z",
-      "updated": "2026-12-22T00:54:34Z",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.36065",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.36064",
@@ -36347,11 +36349,13 @@
         "nucl-th"
       ],
       "primary_category": "hep-ph",
-      "published": "2026-12-22T00:52:54Z",
-      "updated": "2026-12-22T00:52:54Z",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.36064",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.36063",
@@ -36373,11 +36377,13 @@
         "cs.CV"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-12-22T00:47:31Z",
-      "updated": "2026-12-22T00:47:31Z",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.36063",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.36062",
@@ -36393,11 +36399,13 @@
         "quant-ph"
       ],
       "primary_category": "quant-ph",
-      "published": "2026-12-22T00:47:16Z",
-      "updated": "2026-12-22T00:47:16Z",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.36062",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.36061",
@@ -36420,11 +36428,13 @@
         "cs.CY"
       ],
       "primary_category": "cs.LG",
-      "published": "2026-12-22T00:45:16Z",
-      "updated": "2026-12-22T00:45:16Z",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.36061",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.36060",
@@ -36441,13 +36451,15 @@
         "cs.AI"
       ],
       "primary_category": "cs.AI",
-      "published": "2026-12-22T00:43:58Z",
-      "updated": "2026-12-22T00:43:58Z",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.36060",
       "topics": [
         "genomics"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.36059",
@@ -36461,11 +36473,13 @@
         "cs.HC"
       ],
       "primary_category": "cs.HC",
-      "published": "2026-12-22T00:39:45Z",
-      "updated": "2026-12-22T00:39:45Z",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.36059",
       "topics": [],
-      "doi": "10.1145/3856830.3876112"
+      "doi": "10.1145/3856830.3876112",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.36058",
@@ -36482,11 +36496,13 @@
         "cs.CR"
       ],
       "primary_category": "cs.CR",
-      "published": "2026-12-22T00:39:31Z",
-      "updated": "2026-12-22T00:39:31Z",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.36058",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.36057",
@@ -36501,11 +36517,13 @@
         "stat.ME"
       ],
       "primary_category": "stat.ME",
-      "published": "2026-12-22T00:37:47Z",
-      "updated": "2026-12-22T00:37:47Z",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.36057",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.36056",
@@ -36527,11 +36545,13 @@
         "cs.AI"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-12-22T00:37:31Z",
-      "updated": "2026-12-22T00:37:31Z",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.36056",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.36055",
@@ -37430,6 +37450,288 @@
       "link": "https://arxiv.org/abs/2310.09973",
       "topics": [],
       "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.29770",
+      "version": 1,
+      "title": "The Verified Limit Order Book: Formal Proofs, Near-Zero Extraction Tax, and Asynchronous Shells for Market Simulation",
+      "abstract": "Errors in limit order book reconstruction, such as stale queue positions or incorrect cached volumes, can distort simulated fills. We present the Verified Market Simulator (VMS), a formally verified engine that reconstructs the book and tracks the queue position of every resting order from historical order-by-order data. The engine is developed in Rocq and extracted to OCaml 5. We prove that its size-augmented AVL queues refine a functional list specification over whole message traces, with identical queue-position deltas. The proofs establish book-invariant preservation and price-level time priority. A verified runtime guard rejects invalid messages. The Rocq proofs are axiom-free. Extraction relies on trusted mappings to native OCaml primitives. On a full-depth AAPL trace of 5.58 million messages, the extracted tree engine produced bit-for-bit identical books and used 0.98 times the CPU time of a hand-written OCaml engine with the same design. Extraction added 6-8% to the list engine's CPU time, and the runtime guard added 29% to the extracted tree engine's CPU time. The unguarded extracted tree engine used 0.88 times the CPU time of the fastest correct hand-written list engine on the same trace. The results distinguish code-generation overhead from the costs of input validation and the gains from replacing linear queue scans with logarithmic tree operations.",
+      "authors": [
+        "Alexander Litchev",
+        "Michael Okeke",
+        "Maksymilian Sieklinski",
+        "Nick Firoozye",
+        "Philip Treleaven"
+      ],
+      "categories": [
+        "q-fin.TR",
+        "cs.CE",
+        "cs.LO"
+      ],
+      "primary_category": "q-fin.TR",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.29770",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.00295",
+      "version": 1,
+      "title": "Sharp transitions between optimal therapy regimes reveal robust dosing strategies against drug-induced persistence",
+      "abstract": "Anti-cancer drug treatment can induce tumor cells to adopt reversible drug-tolerant persister states, facilitating resistance evolution and eventual treatment failure. Although low-dose and intermittent therapies have been proposed as alternatives to maximum-tolerated-dose (MTD) therapy in this setting, it remains unclear when and why these strategies are optimal. To address this question, we develop a mathematical model of drug-induced persistence where the drug promotes switching to a drug-tolerant state or inhibits reversions to sensitivity in a dose-dependent manner. We uncover sharp transitions between qualitatively distinct therapy regimes, including intermittent high-dose and continuous low-dose therapy, driven by the relative dose sensitivities of cell death and phenotypic switching. We find that intermittent treatment is optimal when the drug inhibits reversions at doses too low to effectively kill drug-sensitive cells. Finally, we exploit the simple structure of optimal therapies to identify effective alternatives to MTD therapy under incomplete knowledge of the underlying dynamics.",
+      "authors": [
+        "Einar Bjarki Gunnarsson"
+      ],
+      "categories": [
+        "q-bio.PE"
+      ],
+      "primary_category": "q-bio.PE",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.00295",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2610.25879",
+      "version": 1,
+      "title": "Cling: Supporting Cross-Page Coordination with Human-Directed, In-Situ, and Small-Step Automation",
+      "abstract": "Web-based information work spans independently developed pages, with goals and coordination needs often emerging through browsing. Manual coordination requires repeated low-level actions, yet explicitly specifying operations for automation can interrupt engagement with information that shapes users' next steps. Our approach constructs reusable, schema-based page representations and identifies coordination actions through correspondences across schemas. We instantiate this approach in Cling, which surfaces coordination opportunities in situ for users to select, configure, and execute incrementally while directing the broader task. A technical evaluation demonstrates accurate identification of useful opportunities across diverse domains. Across three tasks (n=12), Cling nearly halved 240s RMST versus manual interaction and an end-to-end AI agent, with 61% fewer clicks and 80% fewer tab switches than manual interaction. We find that Cling supported control and verification as actions unfolded, while accommodating intent as it emerged and evolved through information encountered on the page.",
+      "authors": [
+        "Zhicheng Huang",
+        "Yining Cao",
+        "Haijun Xia"
+      ],
+      "categories": [
+        "cs.HC"
+      ],
+      "primary_category": "cs.HC",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2610.25879",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2610.24317",
+      "version": 1,
+      "title": "Encoding Hyperuniformity in Geometric Networks: Structural Signatures and Diffusion Dynamics",
+      "abstract": "Disordered hyperuniformity is a recently discovered exotic state exhibiting anomalously suppressed density fluctuations at long wavelengths, and its generalization to network systems remains an important open question. Here, we show that, across a wide range of systems, geometric networks retain substantially more long-wavelength density information from the underlying point configurations than Delaunay triangulations. Within geometric networks, hyperuniformity manifests as suppressed vertex-to-vertex fluctuations in a range of network structural observables, including closeness centrality, vertex strength, and eigenvector centrality. These measures not only distinguish hyperuniform networks from non-hyperuniform ones, but also separate near-hyperuniform configurations from hyperuniform systems with strong local disorder, solving a central challenge in network hyperuniformity. We connect these structural signatures to network dynamics by introducing a relaxation-time centrality based on diffusion and demonstrate that hyperuniform geometric networks exhibit more homogeneous relaxation behavior than non-hyperuniform geometric networks. These results reveal how the suppression of large-scale density fluctuations manifests in both network structure and diffusion dynamics.",
+      "authors": [
+        "Yongyi Wang",
+        "Eli Newby",
+        "Yang Jiao",
+        "Salvatore Torquato",
+        "Réka Albert"
+      ],
+      "categories": [
+        "cond-mat.stat-mech"
+      ],
+      "primary_category": "cond-mat.stat-mech",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2610.24317",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2609.23964",
+      "version": 1,
+      "title": "Non-Archimedean Poincaré series and geodesics on the Bruhat-Tits tree",
+      "abstract": "Adapting a construction of Kurihara in the setting of Drinfeld modular forms, we define Poincaré series on the Drinfeld half-plane $Ω$. These series are built from products of meromorphic $1$-forms that are naturally associated to geodesics on the Bruhat-Tits tree. We establish convergence under a finiteness condition on the geodesics, verify this condition in several cases, and give sufficient conditions for the resulting cusp forms to be nonzero. For the principal congruence subgroup $Γ(\\mathfrak{n})$ of $GL_2(\\mathbb{F}_q[T])$, we construct explicit linearly independent families of Poincaré series by lifting certain $k$-forms from the components of the analytic reduction of $Γ(\\mathfrak{n})\\backslashΩ$. We then obtain the Drinfeld modular forms $h$ and $Δ$ as Poincaré series (up to a sign). Finally, for cocompact groups attached to quaternion algebras over $\\mathbb{F}_q(T)$ that split at $\\infty$, we show that the Poincaré series span the whole space of modular forms of given weight and type.",
+      "authors": [
+        "Milan Berger-Guesneau",
+        "Mihran Papikian"
+      ],
+      "categories": [
+        "math.NT"
+      ],
+      "primary_category": "math.NT",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2609.23964",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2609.16510",
+      "version": 1,
+      "title": "Causal Path Analysis from Perturbational and Population-Scale Single-Cell Data with Multiscale Confounding and Measurement Error",
+      "abstract": "Single-cell perturbation experiments provide causal information on gene regulation, whereas population-scale single-cell studies characterize gene expression and phenotypes in human populations. We develop a framework that integrates these complementary data sources for causal path analysis. Rather than assuming that a perturbational gene network transfers directly to the target population, we use externally learned ancestral relationships to constrain the network topology and re-estimate its direct edges and effects from population data. To address latent heterogeneity and measurement error in multiscale single-cell measurements, we develop a surrogate-variable procedure operating at both the cell and subject levels, combined with errors-in-variables correction for network and outcome regressions. We establish theoretical guarantees for confounder recovery and high-dimensional estimation of network and gene-outcome effects. Simulations demonstrate the importance of jointly correcting confounding and measurement error. An application to acute myeloid leukemia identifies distinct regulatory pathways linking transcriptional regulators to blast count.",
+      "authors": [
+        "Kwangmoon Park",
+        "Hongzhe Li"
+      ],
+      "categories": [
+        "stat.ME",
+        "stat.AP",
+        "stat.ML"
+      ],
+      "primary_category": "stat.ME",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2609.16510",
+      "topics": [
+        "biology"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2608.15109",
+      "version": 1,
+      "title": "Constraint-Aware Synthetic Tabular Data Generation via Inter-Column Constraint Discovery with LLM Agents",
+      "abstract": "Generating structurally valid synthetic tabular data remains difficult: outputs with high statistical fidelity and downstream utility can still violate semantically meaningful domain constraints. We study the discovery and enforcement of three complementary inter-column constraint families---equations, linear inequalities, and logical dependencies. Our unified tool-grounded workflow represents all three as machine-executable hypotheses and applies a common interface for full-table validation, deterministic diagnosis, and counterexample-guided revision. A generator-agnostic postprocessor coordinates family-specific repairs on outputs from unchanged tabular generators. Across curated behavioral audits and end-to-end evaluations, the complete workflow improves held-out violation detection over one-shot direct prompting, while postprocessing yields zero measured violations for every retained, applicable constraint, improves downstream utility on most datasets, and largely preserves univariate marginals.",
+      "authors": [
+        "Jianxing Zhao",
+        "Mao Guan",
+        "Dongyu Liu"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2608.15109",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2608.13775",
+      "version": 1,
+      "title": "Structured Payment in Pawnshop Borrowing: Mandates vs. Choice",
+      "abstract": "Pawn loans offer borrowers a substantial degree of repayment flexibility in exchange for a harsh penalty in case of default: forfeit of collateral worth more than the loan amount along with any payments made toward recovery. Using a large RCT conducted in Mexico City, we document key stylized facts about pawn lending and explore the merits of replacing flexibility with structured repayment contracts in this important but understudied form of credit. Our experimental design includes a mandatory frequent-payments arm, a (status quo) flexible payments arm, and a choice between the two. This design point-identifies not only the average treatment effect, but also the effects of treatment on the treated and the untreated along with the average selection on gains, allowing a rigorous study of mandates versus choice. Although the average treatment effect of assigning borrowers to structured payments is a 19% decrease in their financial cost and a 17.5% decrease in the probability of default, only 11% of borrowers choose structured repayment contracts voluntarily. We show that structured repayment reduces financial costs for nearly all borrowers, including those who would not freely choose it, and find no evidence of selection on gains in cost savings.",
+      "authors": [
+        "Francis J. DiTraglia",
+        "Craig McIntosh",
+        "Isaac Meza",
+        "Joyce Sadka",
+        "Enrique Seira"
+      ],
+      "categories": [
+        "econ.GN",
+        "q-fin.EC"
+      ],
+      "primary_category": "econ.GN",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2608.13775",
+      "topics": [],
+      "doi": "10.1093/restud/rdag115,",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2604.10333",
+      "version": 1,
+      "title": "Zero-shot World Models Are Developmentally Efficient Learners",
+      "abstract": "Young children demonstrate early abilities to understand their physical world, estimating depth, motion, object coherence, interactions, and many other aspects of physical scene understanding. Children are both data-efficient and flexible cognitive systems, creating competence despite extremely limited training data, while generalizing to myriad untrained tasks -- a major challenge even for today's best AI systems. Here we introduce a novel computational hypothesis for these abilities, the Zero-shot World Model (ZWM). ZWM is based on three principles: a sparse temporally-factored predictor that decouples appearance from dynamics; zero-shot estimation through approximate causal inference; and composition of inferences to build more complex abilities. We show that ZWM can be learned from the first-person experience of a single child, rapidly generating competence across multiple physical understanding benchmarks. It also shows progressive, staged emergence of capacities during learning and builds brain-like internal representations. Our work presents a blueprint for efficient and flexible learning from human-scale data, advancing both a computational account of children's early physical understanding and a path toward data-efficient AI systems.",
+      "authors": [
+        "Khai Loong Aw",
+        "Klemen Kotar",
+        "Wanhee Lee",
+        "Seungwoo Kim",
+        "Khaled Jedoui",
+        "Rahul Venkatesh",
+        "Lilian Naing Chen",
+        "Michael C. Frank",
+        "Daniel L. K. Yamins"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2604.10333",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2511.19903",
+      "version": 1,
+      "title": "Homogeneous potentials, Poisson and symplectic geometry",
+      "abstract": "The Lagrange identity expresses the second derivative of the moment of inertia of a system of material points in terms of kinetic energy and homogeneous potential energy, which implies the well-known result by Jacobi on the instability of a system of gravitating bodies. In this work, it is proven that if a Hamiltonian system satisfies the Lagrange identity, then it possesses tensor invariants (including absolute integral invariants) that, apparently, cannot be expressed in terms of the basic tensor invariants via differentiation and standard tensor operations. An Euler-type Liouville vector field is constructed that defines the scaling symmetry of these tensor invariants, including the canonical symplectic structure and the Hamiltonian function. A new class of Hamiltonian systems possessing similar additional tensor invariants is also considered.",
+      "authors": [
+        "E. A. Kudryavtseva",
+        "A. V. Tsiganov"
+      ],
+      "categories": [
+        "nlin.SI",
+        "math-ph",
+        "math.DS",
+        "math.MP",
+        "math.SG"
+      ],
+      "primary_category": "nlin.SI",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2511.19903",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2510.03957",
+      "version": 1,
+      "title": "Supersymmetries in the theory of W-algebras",
+      "abstract": "Let $\\mathfrak{g}$ be a basic Lie superalgebra and $f$ be an odd nilpotent element in an $\\mathfrak{osp}(1|2)$ subalgebra of $\\mathfrak{g}$. We provide a mathematical proof of the statement that the W-algebra $W^k(\\mathfrak{g},F)$ for $F=-\\frac{1}{2}[f,f]$ is a vertex subalgebra of the SUSY W-algebra $W_{N=1}^k(\\mathfrak{g},f)$, and that it commutes with all weight $\\frac{1}{2}$ fields in $W_{N=1}^k(\\mathfrak{g},f)$. Note that this has been long believed by physicists. In particular, when $f$ is a minimal nilpotent, we explicitly describe superfields which generate $W^k_{N=1}(\\mathfrak{g},f)$ as a SUSY vertex algebra and their OPE relations in terms of the $N=1$ $Λ$-bracket introduced by Heluani-Kac. In the last part of this paper, we define $N=2,3$, and small or big $N=4$ SUSY vertex operator algebras as conformal extensions of $W^k_{N=1}(\\mathfrak{sl}(2|1),f_{\\text{min}})$, $W^k_{N=1}(\\mathfrak{osp}(3|2),f_{\\text{min}})$, $W^k_{N=1}(\\mathfrak{psl}(2|2),f_{\\text{min}})$, and $W^k_{N=1}(D(2,1;α)\\oplus \\mathbb{C},f_{\\text{min}})$, respectively, for the minimal odd nilpotent $f_{\\text{min}}$, and examine some examples.",
+      "authors": [
+        "Andrew Linshaw",
+        "Arim Song",
+        "Uhi Rinn Suh"
+      ],
+      "categories": [
+        "math-ph",
+        "math.MP"
+      ],
+      "primary_category": "math-ph",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2510.03957",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2302.14619",
+      "version": 1,
+      "title": "Principle of Least Distinguishability for Quantum Theory",
+      "abstract": "We show that the theoretical formulations of a quantum system can be derived from a principle of least distinguishability, which minimizes a distinguishability functional subject to physical constraints. To recover the Schrödinger equation, we define the distinguishability functional to include (i) the relative entropy between probability distributions with and without random fluctuations, and (ii) the difference between the averaged dynamical action and the classical least action, scaled by the Planck constant. This formulation reduces to the classical least action principle when the random fluctuations vanish. The principle provides a unified framework for incorporating physical constraints into the quantization procedure that avoids the ambiguity associated with the ordering of quantization and implementation of constraint. Beyond reproducing established quantum formulations for non-relativistic systems and field theories, the framework yields new theoretical results, including generalized Schrödinger equations, information-theoretic origin of the Bohm quantum potential, and quantum correction terms when quantizing scalar fields coupled with gravitational fields. After the Schrödinger equation is obtained, the principle can be further extended by adopting information-distance calculated based on the wave functions to obtain important rules such as quantization conditions, quantum descriptions for identical particles, the Lüders' rule in quantum measurements. The principle shows that classical action characterizes deterministic dynamics, whereas intrinsic uncertainty motivates an information-theoretic measure of distinguishability whose minimization defines the quantum dynamics. The broad range of standard results it recovers suggest that the principle of least distinguishability may serve as a foundational principle for quantum theory.",
+      "authors": [
+        "Jianhao M. Yang"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "primary_category": "quant-ph",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2302.14619",
+      "topics": [],
+      "doi": "10.1007/s10701-024-00757-7",
       "metadata_source": "arXiv OAI-PMH"
     },
     {
@@ -53318,6 +53620,27 @@
       "topics": [
         "many-body"
       ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.28101",
+      "version": 1,
+      "title": "The Bend Is in the Data: Apparent Beam Elevation Offsets in Six Public LiDAR Datasets, Estimated from Gravity",
+      "abstract": "LiDAR-inertial odometry (LIO) methods are compared on public datasets whose sensor calibration is taken as correct. Running five open-source LIO methods on thirteen datasets, we find that on most of them every method's trajectory bends against gravity into a bowl or a dome, its tilt growing linearly with distance by a few tenths of a degree per 100 m. On six datasets, the bend is set by the LiDAR unit, not by the method: the published point clouds behave as if every beam elevation were off by a constant of the unit, 0.075 to 0.24 deg, which makes flat ground look like a shallow cone. We measure the bend against the dataset's own accelerometer, without a reference trajectory, and take as each unit's correction the elevation offset that cancels it. Although the methods' sensitivities to the offset differ by up to a factor of two, the offsets at which they stop bending lie within 0.02 deg of their median (except one method on two units), and held-out sequences confirm the corrections within 0.02 deg on six of seven units. On KITTI's raw recordings, the procedure gives +0.202 deg; earlier work applies 0.205 to 0.22 deg. On held-out sequences with a level reference, the corrections reduce the bend on 116 of 118 method-sequence pairs, lower the absolute position error by more than 3% on 90 of 119 (raising it on 9), and halve the vertical error. We release the corrections and an open-source tool that writes corrected recordings.",
+      "authors": [
+        "Jose Luis Blanco-Claraco"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-21T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-23T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.28101",
+      "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
     },
@@ -82167,322 +82490,6 @@
       "topics": [
         "cond-mat"
       ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.35322",
-      "version": 1,
-      "title": "Quantum teleportation between atomic and telecommunication wavelengths using whispering gallery mode resonators",
-      "abstract": "Quantum teleportation is a key building block for implementing hybrid quantum networks operating across multiple wavelength regimes. To efficiently interface atomic quantum memories with flying qubits transmitted through optical fiber channels, narrowband entangled photons with controllable bandwidths and tunable central wavelengths bridging atomic transitions and telecommunication wavelengths are highly desirable. Here, we demonstrate quantum teleportation between atomic and telecommunication wavelengths using independent narrowband photon sources based on whispering gallery mode resonators (WGMRs). The generated signal photons are tuned near the cesium D2 transition, while the idler photons lie in the telecom O-band. By leveraging the bandwidth tunability of WGMRs via evanescent coupling, we achieve spectral matching between independent narrowband sources and high-visibility Hong-Ou-Mandel interference. We experimentally realize quantum teleportation of photonic polarization states mediated by telecom photons, achieving teleportation fidelities exceeding the classical limit. Our results demonstrate the versatility of WGMR-based photon sources as a promising platform for hybrid quantum networks.",
-      "authors": [
-        "Yen-Ju Chen",
-        "Sheng-Hsuan Huang",
-        "Thomas Dirmeier",
-        "Kaisa Laiho",
-        "Dmitry V. Strekalov",
-        "Andrea Aiello",
-        "Gerd Leuchs",
-        "Christoph Marquardt"
-      ],
-      "categories": [
-        "quant-ph",
-        "physics.optics"
-      ],
-      "primary_category": "quant-ph",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.35322",
-      "topics": [
-        "entanglement-steering",
-        "networks",
-        "optics-optomechanics"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.35321",
-      "version": 1,
-      "title": "Loop-linear graft blend improves the mechanical properties of polymer nanocomposites",
-      "abstract": "Grafted nanoparticles (gNPs) mechanically reinforce the polymer matrix through graft-matrix entanglements along with inter-particle graft-graft entanglements, which depend on graft length, grafting density, and nanoparticle (NP) loading. Here we show, by chemistry-specific coarse-grained molecular dynamics of poly(methyl methacrylate)-grafted silica, that the loop graft fraction $λ_{\\mathrm{loop}}$, the ratio of loops to total grafts on each particle, drives toughness through the type of load-bearing entanglements rather than the total number. At equal grafted mass, toughness peaks at $λ_{\\mathrm{loop}} = 0.33$ in matrix-free gNP assemblies and falls at 0 and 1. This is because the share of inter-particle threading of non-concatenated loops and linear grafts in the network drives toughness. In composites, the matrix screens inter-particle threading with alternative load-bearing graft-matrix entanglements, and the blended corona still carries a larger share of these bridging entanglements and shows the highest relative viscosity relative to the matrix. This advantage grows with NP content, as interparticle threading and entanglements become prevalent, but weakens from sparse to dense grafting, where added entanglements form inside a particle's corona. These findings affirm graft topology as a route to engineering a mechanically effective interfacial entanglement network in polymer nanocomposites.",
-      "authors": [
-        "Sri Maddukuri",
-        "Pinar Akcora",
-        "Sinan Keten"
-      ],
-      "categories": [
-        "cond-mat.soft",
-        "cond-mat.mtrl-sci"
-      ],
-      "primary_category": "cond-mat.soft",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.35321",
-      "topics": [
-        "entanglement-steering"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.35320",
-      "version": 1,
-      "title": "Fusion.BiTab: Scalable Integration of Bi-dimensional Tables",
-      "abstract": "Data Fusion, a fundamental challenge in Data Management, aims to reconcile heterogeneous information representations across data sources to enable unified access to both schema-level and instance-level data. Traditional approaches are typically tailored to specific domains, supervised, and limited in scalability. In contrast, LLMs provide a domain-independent, unsupervised alternative, however, being much less accurate on complex (semi-)structured data compared to text. Here, we introduce Fusion.BiTab, a novel, scalable, domain-independent LLM-based Data Fusion system for both relational and Bi-dimensional tables. By combining novel Fusion Operators with an AI-driven multi-objective (accuracy, cost, or latency) Fusion Optimizer, the system mitigates LLM-induced hallucinations and achieves high accuracy even on large Bi-dimensional tables leveraging a novel partitioning optimization.We evaluate Fusion.BiTab on seven large-scale datasets, demonstrating up to a 55.24% improvement in F1 over vanilla LLMs on key downstream tasks, including Instance-level Merge, and up to a 41.9% improvement in schema matching F1 over state-of-the-art (SOTA) systems.",
-      "authors": [
-        "Gyanendra Shrestha",
-        "Sai Ganesh Akula",
-        "Todor Ivanov",
-        "Anna Pyayt",
-        "Michael Gubanov"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.DB"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.35320",
-      "topics": [],
-      "doi": "10.1145/3862322.3863617",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.35318",
-      "version": 1,
-      "title": "Mixed-Norm Estimates for Product Fractional Integrals and Hyperbolic Riesz Potentials",
-      "abstract": "We study the boundedness of the product fractional integral $I_{α,β}^{n,m}$ between mixed Lebesgue spaces on $\\mathbb R^n\\times\\mathbb R^m$. We treat both orders of integration and, in the plane, characterize boundedness for every orientation of the coordinate axes and determine the size of the operator norm as a function of the angle. A rotation through $π/4$ transforms the kernel $|t^2-u^2|^{α-1}$ into a constant multiple of a product kernel, yielding mixed-norm estimates for the (extended) hyperbolic Riesz potential $\\mathcal H_α$ on the whole plane. In higher dimensions, we consider the hyperbolic Riesz potential $\\widetilde I_α$, whose kernel is supported on the forward light cone in $\\mathbb R^n\\times\\mathbb R$, with $n\\geq2$. We characterize boundedness from $L_x^{p_1}L_y^{p_2}$ to $L_x^{q_1}L_y^{q_2}$, with the norm in the time variable $y$ taken before the norm in the spatial variable $x$, for $\\frac{n-1}2<α<\\frac{n+1}2$ when $n\\ge3$ and for $\\frac34\\leα<\\frac32$ when $n=2$. For the analytic continuation of the normalized kernel to $\\frac12\\leα<\\frac{n+1}2$ we prove bounds when $p_2\\le2\\le q_2$; these include estimates for the inhomogeneous wave equation in every dimension $n\\ge2$. The proof combines a partial Fourier transform in time with estimates for oscillatory convolutions in space and an interpolation argument.",
-      "authors": [
-        "Eric T. Sawyer",
-        "Zhen Shuang"
-      ],
-      "categories": [
-        "math.CA"
-      ],
-      "primary_category": "math.CA",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.35318",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.35317",
-      "version": 1,
-      "title": "SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs",
-      "abstract": "Retrieval-augmented generation (RAG) extends the factual reach of speech language models (SpeechLLMs). Recent speech RAG systems search while the user is speaking but always wait for the result, adding latency even when the model could answer correctly from parametric knowledge. We propose SPAR, a framework that fine-tunes a streaming SpeechLLM for selective and proactive RAG. While the user is speaking, the model initiates retrieval as soon as the partial question is specific enough (proactive). It then drafts an answer and judges whether it can be trusted, waiting for the retrieved passages only when its own knowledge falls short (selective). On two spoken QA datasets, SPAR matches the accuracy of streaming baselines that always retrieve, proactively or at the end of the question, while answering 19-34% of questions without waiting for retrieval. With 3 s of added search latency, it lowers mean time to first token by up to 1.15 s.",
-      "authors": [
-        "Mahmoud Al Ismail",
-        "Yangyang R. Xia"
-      ],
-      "categories": [
-        "cs.CL",
-        "eess.AS"
-      ],
-      "primary_category": "cs.CL",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.35317",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.35316",
-      "version": 1,
-      "title": "Evidence for a Hierarchy of Gravitational Deficits in Milky Way Dwarf Spheroidals",
-      "abstract": "The most massive satellite halos in collisionless cold dark matter (CDM) simulations are systematically denser than inferred from stellar kinematics of Milky Way dwarf spheroidal galaxies, giving rise to the too-big-to-fail problem. Whether this discrepancy follows a universal relation with baryonic structure remains unclear. We match nine Milky Way dwarf spheroidals by luminosity to Via Lactea II subhalos ranked by present-day maximum circular speed. The simulated subhalos have already undergone collisionless tidal evolution. Under this rank-matching scheme, the fractional deficit in nonstellar acceleration at the half-light radius rises from 29\\% to 59\\% below a mean stellar density of $2.2\\times10^{-3}\\,M_\\odot\\,{\\rm pc}^{-3}$. The deficit also rises from 25\\% to 57\\% above a three-dimensional half-light radius of 330 pc. Fits with two thresholds recover both scales when we include Antlia II and Crater II and reveal a possible second transition at a half-light radius of $\\sim1.08$ kpc, beyond which the combined deficit reaches 90--93\\%. The observed deficits cluster into distinct levels, favoring a stepwise rather than a smooth dependence on stellar structure. These characteristic scales provide empirical constraints on how baryonic structure and dark matter dynamics shape the too-big-to-fail discrepancy in the Milky Way.",
-      "authors": [
-        "Zhicheng He",
-        "Huiyuan Wang",
-        "Enci Wang",
-        "Yu Rong"
-      ],
-      "categories": [
-        "astro-ph.GA"
-      ],
-      "primary_category": "astro-ph.GA",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.35316",
-      "topics": [
-        "astrophysics"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.35315",
-      "version": 1,
-      "title": "The weighted logarithmic Minkowski problem",
-      "abstract": "The Orlicz Minkowski problem generalizes the $L_p$ Minkowski problem from the $L_p$ to the Orlicz setting. Much of its study has focused on the case corresponding to $p\\ge 1$. The Orlicz Minkowski problem corresponding to the critical case of $p=0$, the logarithmic Minkowski problem, has not yet been appropriately formulated due to the complications arising from the subspace concentration of the cone-volume measure. In this paper, we introduce the weighted cone-volume measure and provide sufficiency results for the corresponding weighted logarithmic Minkowski problem. The weighted cone-volume measure exhibits a looser concentration condition than the cone-volume measure, so a greater class of measures can be seen as the weighted cone-volume measure of a convex body.",
-      "authors": [
-        "Lily Liu"
-      ],
-      "categories": [
-        "math.MG"
-      ],
-      "primary_category": "math.MG",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.35315",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.35314",
-      "version": 1,
-      "title": "Smooth Modules for Affine Lie Superalgebras",
-      "abstract": "We construct smooth modules for untwisted affine Lie superalgebras. For affine $\\osp$, we give an irreducibility criterion and determine how parity reversal allows distinct inducing data to yield isomorphic modules. For an admissible triple $(N_1,N_2,r)$ and an even Lie superalgebra homomorphism $φ$ with $φ(h(N_1+N_2+1))\\ne0$, we classify the submodules and simple subquotients at the critical level and give Wakimoto realizations of both standard modules at every level.",
-      "authors": [
-        "Lingen Ding",
-        "Xiangqian Guo",
-        "Yan Wang",
-        "Jiaxuan Yao"
-      ],
-      "categories": [
-        "math.RT"
-      ],
-      "primary_category": "math.RT",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.35314",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.35313",
-      "version": 1,
-      "title": "A Unified View of Residual Norm Minimizing Krylov Subspace Methods",
-      "abstract": "The generalized minimal residual method (GMRES) introduced in 1986 by Saad and Schultz is arguably the most popular iterative solver for linear systems with non-singular but otherwise generic matrices. Most implementations and analyses of the method understand the minimization of the residual norm in terms of the norm induced by the standard $\\ell_2$-inner product. In addition, the distinction of left-, right- and split-preconditioning has led to an unfortunate and confusing variety of GMRES implementations. This requires the mindful user to delve deep into documentations and source code to understand precisely which variant and stopping criterion is being applied. In this paper, we re-derive GMRES from first principles laid out by Saad and Schultz. We emphasize that the choice of preconditioner, and the choice of inner product-induced norm for residual minimization are two distinct ideas; a fact that is not reflected by the majority of available GMRES implementations. We refer to the method ensuing from these first principles as \"canonical\" GMRES. Our derivation provides a unified view and analysis of residual norm minimizing Krylov subspace methods and it untangles the variety of GMRES variants in the literature. It is guided by a separation of primal (solution-type) and dual (residual-type) vectors, a distinction necessary in infinite dimensions but undoubtedly helpful also for discretized, finite-dimensional linear systems. We provide a reference implementation of canonical GMRES in MATLAB/Octave and Python.",
-      "authors": [
-        "Roland Herzog",
-        "Kirk M. Soodhalter"
-      ],
-      "categories": [
-        "math.NA",
-        "cs.MS",
-        "cs.NA"
-      ],
-      "primary_category": "math.NA",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.35313",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.35312",
-      "version": 1,
-      "title": "Automatic Calibration for mm-Wave MIMO-SAR Imaging via Inverse Simulation",
-      "abstract": "Millimeter-wave multiple-input multiple-output synthetic aperture radar (MIMO-SAR) systems enable high-resolution non-invasive imaging but require precise system calibration to mitigate hardware-induced phase offsets. Conventional calibration techniques typically rely on a measurement of an idealized scatterer such as a metallic plate as calibration target. The analytical compensation factors applied during calibration require precise prior knowledge of the target's distance, tilt, and scattering behavior, as well as of the transmitters' and receivers' phase centers. These requirements limit reconstruction quality in practice, as such prior knowledge always has limited accuracy. We present an inverse simulation calibration framework that jointly estimates the pose of a calibration target, the system phase offsets, and the phase centers, using a differentiable forward simulation of the target in place of the analytical model. We show that this joint problem is ill-posed unless the system phase is restricted to the form supported by the hardware: the phase contributions of the transmitter and receiver channels add separately. This restriction also allows correcting errors in the assumed pose of the calibration target and in the antenna phase centers, provided that such errors change the round-trip path length in a way that cannot be separated into independent transmitter- and receiver-dependent terms. This condition can be evaluated from the array geometry before any measurement is taken. Experimental validation with a $10\\times31$ MIMO-SAR system operating at 235--270~GHz shows that the plate-based auto-calibration improves the focused signal on an extended metallic object by 3.4 dB over a conventional calibration.",
-      "authors": [
-        "Mohamed Saleh",
-        "Matthias Kahl",
-        "Muhammad Sabir Sultan Nawaz",
-        "Peter Haring Bolívar",
-        "Andreas Kolb"
-      ],
-      "categories": [
-        "cs.CV",
-        "eess.SP"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.35312",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.35311",
-      "version": 1,
-      "title": "TOFU: Tokens or Fragments of UTF-8? Inspecting Tokenizer Vocabularies at the Byte Level",
-      "abstract": "Byte-level tokenizers can encode any string, but they store only some characters as whole tokens and spell the rest with fragments of their UTF-8 bytes. Which characters are stored whole is a property of the vocabulary that existing tools, built around segmenting a given text, do not show. We present TOFU, an open-source browser tool that lays out each Unicode block by its UTF-8 byte structure and shows, for every character, whether a tokenizer stores it whole and, if not, how it is split. Applying it to eight widely used tokenizers, we find that coverage follows language priorities more than vocabulary size, and that it separates vocabularies that add to the extra bytes UTF-8 gives to non-Latin scripts from those that absorb them. The byte view also shows that Unicode order decides which Han characters share a byte prefix, and reordering the block gives small gains for small byte-level language models.",
-      "authors": [
-        "Junhong Liang",
-        "Ethan Pan",
-        "Yizhan Huang",
-        "Sanhanat Sivapiromrat",
-        "Fajri Koto",
-        "Ej Zhou"
-      ],
-      "categories": [
-        "cs.CL"
-      ],
-      "primary_category": "cs.CL",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.35311",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.35310",
-      "version": 1,
-      "title": "Instance Reweighting for Adversarial Training Helps Only Against the Training Attack",
-      "abstract": "Adversarial training is one of the most effective defenses against adversarial examples, but it is computationally expensive due to the repeated generation of adversarial samples. In practice, efficient yet suboptimal attacks (i.e., PGD) are used during training, motivating approaches that aim to improve AT without increasing its cost. Among these, instance reweighting has gained significant attention. Through a series of experiments across multiple architectures, datasets, and reweighting strategies, we show that: (i) existing instance reweighting methods are often compared under unfair or statistically unsound evaluation protocols, and (ii) their apparent robustness gains typically hold only against the specific attack used during training, failing to generalize to stronger evaluations (i.e., APGD and AutoAttack). These findings indicate that instance reweighting may provide a misleading sense of robustness.",
-      "authors": [
-        "Giovanni Scodeller",
-        "Dario Lazzaro",
-        "Emanuele Ledda",
-        "Antonio Emanuele Cinà",
-        "Battista Biggio",
-        "Giorgio Fumera",
-        "Davide Anguita",
-        "Fabio Roli",
-        "Luca Oneto"
-      ],
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.35310",
-      "topics": [],
-      "doi": "10.1007/978-3-032-38398-3_60",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.35309",
-      "version": 1,
-      "title": "Classifying Dark Ships in Sentinel-1 Imagery: How Much Does the Image Add Beyond Length, and Does It Hold in New Waters?",
-      "abstract": "Ships that switch off their AIS transponder (\"dark\" ships) can only be typed from the image. We ask how much a Sentinel-1 image adds to the one cue that can be measured from it with no AIS at all: ship length. We use 197,701 AIS-matched chips of 16,098 vessels from ten US regions in 2024-2025, plus 2,995 vessels in Danish waters, and test Cargo vs. Tanker. We split by vessel and hold out whole regions. Four results stand out. First, at 10 m pixel spacing most berthed ships cannot be found in the image (22% are found within 50 m of land, 86% beyond 300 m), so we evaluate open water only. Second, exact AIS length is a strong baseline partly because ships are built in series: 98.8% of vessels share their exact length with another vessel, so a length model works partly as a design lookup. Third, when length is known only to about 10 m, as it would be for a dark ship, adding a CNN raises AUC from 81.3 to 92.4 within the training regions and from 76.5 to 85.0 on an untouched New York test. Fourth, this gain is fragile. In the untouched Chesapeake region, where most cargo ships were large vessels at anchor (likely bulk carriers), the image model fell to 65.8 AUC and adding it made the length model worse (-6.3). A post-hoc check suggests the model had learned that stopped ships are usually tankers, which holds in the training regions (54% of stopped ships) but not in the test regions (14%). On higher-resolution Umbra and Capella images the image matches length within one sensor and falls below it across sensors. We recommend held-out regions, per-region reporting and length baselines for any ship-typing claim. Code and data are public.",
-      "authors": [
-        "Mousa Shaya"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.CV"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-21T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-22T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.35309",
-      "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
     }
