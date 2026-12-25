@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:00:38.664731+00:00",
+  "generated_at": "2026-12-25T08:55:44.678689+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -41581,46 +41581,6 @@
       "doi": ""
     },
     {
-      "id": "2612.37925",
-      "version": 1,
-      "title": "Non-uniqueness of smooth equilibria for the pure displacement problem of strictly polyconvex elasticity on a ball",
-      "abstract": "J.M. Ball asked whether sufficiently smooth equilibria of the pure displacement problem are unique when the stored energy is strictly polyconvex and the body is homeomorphic to a ball. De Lorenzis, Martin and Neff recently constructed a smooth, globally injective equilibrium of an isotropic, strictly polyconvex energy that is not a minimiser; whether the minimiser that exists under the same boundary values is a smooth equilibrium was left open. We show that the answer to Ball's question is negative already for smooth equilibria. First, we transfer their helical equilibrium to a Euclidean ball, with volume ratios between $45$ and $115$, and prove instability by an exact integral identity for the second variation and an explicit three-component test field. Second, rescaling the helix about the centre of the ball yields a family of exact equilibria joining a stable affine map to the unstable helix. A Rellich-type identity shows that every crossing of the linearised operator along this family is regular and destabilising, and a Lyapunov--Schmidt reduction in $H^4$ turns each crossing into a bifurcation point. The result is a pair of distinct real-analytic, globally injective, orientation-preserving equilibria with the same boundary values.",
-      "authors": [
-        "Martin Horák",
-        "Martin Kružík"
-      ],
-      "categories": [
-        "math.AP"
-      ],
-      "primary_category": "math.AP",
-      "published": "2026-12-22T21:03:36Z",
-      "updated": "2026-12-22T21:03:36Z",
-      "link": "https://arxiv.org/abs/2612.37925",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37924",
-      "version": 1,
-      "title": "Elastic and plastic limits of inertialess turbulence",
-      "abstract": "Turbulent flow states require nonlinearities to sustain them. Here, we show that yield stress fluids can drive a turbulent state in the absence of inertia due to the yielding transition itself. We report the experimental observation of elasto-plastic turbulent flow state, using velocimetry of a model yield-stress fluid flowing past a cylinder at vanishing Reynolds number. We find aperiodic velocity fluctuations whose amplitude varies non-monotonically with plasticity, with broadband spectra and bimodal, positively skewed statistics. The fluctuations are organized by the size of an intermittent unyielded region, onto which data from all flow conditions and histories collapse as a single power law, even though that region itself retains a memory of flow history over minutes. In a natural clay suspension, comparable fluctuations persist even though fluid elasticity is negligible. In this limit, termed plastic turbulence, the yielding of an elastic solid sustains the flow on its own. These results place elasto-plastic turbulence within a family of inertialess turbulent states, ordered by which material nonlinearity drives them.",
-      "authors": [
-        "Raisa E. Achiriloaie",
-        "Doug Jerolmack",
-        "Becca Thomases",
-        "Paulo E. Arratia"
-      ],
-      "categories": [
-        "physics.flu-dyn"
-      ],
-      "primary_category": "physics.flu-dyn",
-      "published": "2026-12-22T21:02:31Z",
-      "updated": "2026-12-22T21:02:31Z",
-      "link": "https://arxiv.org/abs/2612.37924",
-      "topics": [],
-      "doi": ""
-    },
-    {
       "id": "2612.37923",
       "version": 1,
       "title": "AI-generated text in published peer review reports in rheumatology",
@@ -41638,494 +41598,6 @@
       "published": "2026-12-22T21:02:21Z",
       "updated": "2026-12-22T21:02:21Z",
       "link": "https://arxiv.org/abs/2612.37923",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37922",
-      "version": 1,
-      "title": "Photon spectra and emission rates in electronic-bridge-assisted decay of the nuclear isomeric state in the $^{229}$Th$^{+}$ ion",
-      "abstract": "We calculate emission rates for the individual spectral lines accompanying electronic-bridge decay of the low-energy nuclear isomer in \\(^{229}\\mathrm{Th}^{+}\\). Coupling to the atomic electrons strongly accelerates the nuclear decay and produces a characteristic photon spectrum. Using the recently measured isomer half-life to constrain atomic many-body calculations, we determine photon energies and relative emission rates for the most plausible decay scenarios. The predicted rates identify the strongest signals for photon-detection experiments. Measurements of these lines would provide a direct test of the electronic-bridge mechanism and help identify the electronic state responsible for the enhanced decay.",
-      "authors": [
-        "V. A. Dzuba",
-        "V. V. Flambaum"
-      ],
-      "categories": [
-        "physics.atom-ph"
-      ],
-      "primary_category": "physics.atom-ph",
-      "published": "2026-12-22T20:59:20Z",
-      "updated": "2026-12-22T20:59:20Z",
-      "link": "https://arxiv.org/abs/2612.37922",
-      "topics": [
-        "optics-optomechanics",
-        "many-body"
-      ],
-      "doi": ""
-    },
-    {
-      "id": "2612.37921",
-      "version": 1,
-      "title": "Thermally Insulating Clay-Polymer Hybrid Aerogel with Hierarchical Structural Anisotropy",
-      "abstract": "Thermal insulation materials play an important role in reducing global energy consumption, yet further improving their insulating performance while maintaining structural integrity remains challenging. Here, we report hybrid clay-polymer aerogels prepared by directional freeze-casting of nematic dispersions containing synthetic hectorite nanosheets and intercalated polymers. Structural characterisation across multiple length scales revealed a hierarchical architecture in which anisotropic lamellar pore networks coexist with nanoscale layered hectorite-polymer assemblies. Despite this pronounced structural anisotropy, the aerogels exhibit only moderate thermal anisotropy and achieve thermal conductivities as low as 18+/-2 mWm-1K-1 at porosities exceeding 98%. This exceptional insulation performance is associated with ultrathin pore walls, predominantly below 20 nm, and finely structured pore networks, which collectively impede heat transport through the solid and gas phases in both directions parallel and perpendicular to the freezing direction. The integration of polymer-intercalated hectorite nanosheets into aerogel frameworks opens a promising avenue for developing highly porous materials with ultralow and nearly isotropic thermal conductivity.",
-      "authors": [
-        "Sudeshna Sahoo",
-        "Ingmar Pietsch",
-        "Johannes Reinisch",
-        "Veronika Schon",
-        "Alexander Kichigin",
-        "Rajkumar Kolan",
-        "Daniel Augsburger",
-        "George Sarau",
-        "Silke Christiansen",
-        "Erdmann Spiecker",
-        "Benjamin Apeleo Zubiri",
-        "Ulrich Mansfeld",
-        "Qimeng Song",
-        "Sabine Rosenfeldt",
-        "Josef Breu",
-        "Markus Retsch"
-      ],
-      "categories": [
-        "cond-mat.mtrl-sci"
-      ],
-      "primary_category": "cond-mat.mtrl-sci",
-      "published": "2026-12-22T20:59:17Z",
-      "updated": "2026-12-22T20:59:17Z",
-      "link": "https://arxiv.org/abs/2612.37921",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37920",
-      "version": 1,
-      "title": "Absence of uniform nodal domain bounds for eigenfunctions of the restricted fractional Laplacian",
-      "abstract": "We prove that for every $s\\in(0,1)$ and every integer $N\\geq3$, there exists a smooth, bounded, simply connected domain in $\\mathbb{R}^2$ for which the second eigenvalue of the restricted fractional Dirichlet Laplacian is simple and the corresponding eigenfunction has at least $N$ ordinary nodal domains. This shows that, in contrast to the classical Dirichlet Laplacian, no Courant-type bound on the number of ordinary nodal domains holds in the restricted fractional setting.",
-      "authors": [
-        "Laura Accornero",
-        "Alberto Enciso"
-      ],
-      "categories": [
-        "math.AP"
-      ],
-      "primary_category": "math.AP",
-      "published": "2026-12-22T20:56:39Z",
-      "updated": "2026-12-22T20:56:39Z",
-      "link": "https://arxiv.org/abs/2612.37920",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37919",
-      "version": 1,
-      "title": "A two-level quantile-gap loss on sample pairs: training face recognition with one photo per identity",
-      "abstract": "Face recognition training corpora typically contain many images per identity, whereas operational enrollment often provides a single photograph. Consequently, single-image identities only provide different-identity pairs, and the utility of such datasets for verification is not obvious, especially when evaluated at very low false match rates. The paper is composed of two parts: 1. We present a training procedure for classification-based learning on single-photo identities, which treats each identity as a class and initializes its classifier weight vector with the pretrained embedding of its single photo. 2. We propose an auxiliary loss, **QGap**, added to a margin-based softmax objective, which compares the current minibatch with a memory of embeddings from recent minibatches. The loss decreases the mean of the highest different-identity similarities at two target operating points, while increasing the mean of the lowest similarities between image embeddings and the weight vectors of their own classes. On public datasets, we show that the addition of 200,000 single-photo identities to a multi-image dataset for training reduces the same-identity rejection rate at a false match rate of $10^{-6}$ from 11.11% to 10.65% using the softmax objective alone, and to 9.67% using the QGap loss. With duplicate training labels merged, QGap outperforms a tuned method that uses the same embedding memory at false match rates from $10^{-4}$ to $10^{-7}$ on two held-out identity sets, by 0.29 points at $10^{-6}$ and 0.17 at $10^{-7}$. This holds for fine-tuned ResNet models, and across further settings neither method is consistently better at $10^{-7}$.",
-      "authors": [
-        "Fu Dai"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.GR"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-22T20:56:35Z",
-      "updated": "2026-12-22T20:56:35Z",
-      "link": "https://arxiv.org/abs/2612.37919",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37918",
-      "version": 1,
-      "title": "Putting Words in the Model's Mouth: Checking LLM Transcripts",
-      "abstract": "Chat transcripts are used as evidence of what an AI model said, but anyone can edit them. We ask what a verifier can check with the deployed open-weight model, the conversation and the declared sampler settings, without any signature, watermark, log or recorded seed. The model draws each token from a short list of likely tokens (the sampler's top-k and top-p set), so a verifier can check that each token of a reply is on it, taking the rest of the conversation as given. On five models this flags 96% of 14,000 transcripts with edited replies and 4 of 10,000 genuine ones, and it also applies to agent logs with tool calls. A forger who has the model can still pass the check. In 100 test scenarios, a system prompt states a business rule, such as a refund limit, and a customer asks for something it forbids. On Qwen3.6-35B at top-p 0.95, a forged reply that grants the request passes in 37 of them. A second check uses the random seed: if the model wrote a reply, one of the sampler's 2^32 (about 4.3 billion) seeds reproduces it exactly. This rejects about seven in eight forged replies. A forger can still search the seeds for a rule-breaking reply that the model itself writes, and finds one in 16 of the 100 scenarios. Such replies are real model output, so no check of the text can reject them. With a stricter sampler (top-p 0.7) and replies of at most 50 words, all replies that pass can be listed for one model, Gemma-4-31B. In 99 of its 100 scenarios, none breaks the rule. After these checks, a forger can only choose among replies that the model itself writes (for a verifier that reproduces the server's probabilities), and only a recorded seed or a signature removes this choice.",
-      "authors": [
-        "Fatih Bulut"
-      ],
-      "categories": [
-        "cs.CR",
-        "cs.AI"
-      ],
-      "primary_category": "cs.CR",
-      "published": "2026-12-22T20:56:34Z",
-      "updated": "2026-12-22T20:56:34Z",
-      "link": "https://arxiv.org/abs/2612.37918",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37917",
-      "version": 1,
-      "title": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
-      "abstract": "General-purpose AI assistants are increasingly asked to plan electric-vehicle (EV) road trips, where a plausible-looking plan can strand a driver. We asked ChatGPT, Claude and Gemini, in their consumer web apps with web search on, to plan five EV road trips five times each (75 answers, 831 legs): a summer drive, a winter cross-country trip, a 6,000 lb tow, a winter crossing of the Rockies and a sparse-charger route. Every prompt fixed the same rules (start at 90%, never arrive below 10%, at most 10 hours a day, no hotel charging) and output table. Answers were scored by script only: each charger was checked against public station data and for compatibility, each leg's feasibility was checked two ways (an EPA-range rule and a charging-aware planner's energy model), and each plan was compared with the planner's. ChatGPT and Claude produced usable plans: 21 and 23 of 25 answers had no critical failure. Their stated arrival charges ran a median 3-4 points below the planner's model, and their few errors were Superchargers closed to other makes, one unnamed charger and five marginal winter or towing legs. Gemini produced usable plans in only 3 of 25 answers: 64 of its 170 legs failed the EPA-range rule, and its arrival charges ran a median 10 points above the planner's. Rerun at a high reasoning setting, the same model managed 7 of 25 (p = 0.29). The usable assistants' plans were slower than the planner's, not unsafe: ChatGPT added a median two days and 6 hours of charging to the winter crossing, and Claude routed it a median 281 miles longer. We release the prompts, answers, scoring scripts and decisions.",
-      "authors": [
-        "Bryan Dixon"
-      ],
-      "categories": [
-        "cs.CY",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "primary_category": "cs.CY",
-      "published": "2026-12-22T20:56:08Z",
-      "updated": "2026-12-22T20:56:08Z",
-      "link": "https://arxiv.org/abs/2612.37917",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37916",
-      "version": 1,
-      "title": "Fully Dynamic Exact Minimum Cut in Graphs with Low Edge Connectivity",
-      "abstract": "We present a randomized algorithm for maintaining an exact global minimum cut in a fully dynamic unweighted undirected graph on $n$ vertices. Our algorithm achieves $n^{o(1)}$ amortized update time whenever the minimum cut value remains subpolynomial in $n$. More generally, if the current minimum cut value is at most $n^\\varepsilon$ for any $\\varepsilon>0$, the amortized update time for an update is $n^{O(\\sqrt{\\varepsilon})}$. The algorithm returns the minimum cut value in constant time and reports the edges of a minimum cut in time linear in its size. This extends the range of minimum cut values admitting subpolynomial update time beyond the $2^{Θ(\\log^{3/4-\\varepsilon}n)}$ threshold achieved by the deterministic algorithm of El-Hayek, Henzinger, and Li (SODA 2026) for any fixed $\\varepsilon>0$.",
-      "authors": [
-        "Antoine El-Hayek",
-        "Monika Henzinger",
-        "David Rasmussen Lolck",
-        "Da Wei Zheng"
-      ],
-      "categories": [
-        "cs.DS"
-      ],
-      "primary_category": "cs.DS",
-      "published": "2026-12-22T20:55:52Z",
-      "updated": "2026-12-22T20:55:52Z",
-      "link": "https://arxiv.org/abs/2612.37916",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37915",
-      "version": 1,
-      "title": "RomanXYZ IV. Witnessing the Assembly of a Protocluster Complex at Cosmic Noon with Roman Grism Spectroscopy",
-      "abstract": "We report the discovery of a previously unrecognized dense concentration of emission-line galaxies at $z=1.41$ in the Euclid Deep Field North using Roman commissioning grism spectra. The core, OD1.4, contains 20 emission-line galaxies within a projected radius of 2 cMpc and lies within a larger structure containing 108 Roman members within 10 cMpc. Two neighboring density peaks coincide with the previously known concentration around the powerful radio galaxy 7C 1756+6520 and the quiescent galaxy candidates in EDF-N 8. These three peaks trace different galaxy populations within the complex, which also hosts seven spectroscopically confirmed active galactic nuclei, including four quasars. The broad-line AGN fraction among its Roman members is about four times the field value. Simulated structures with similar galaxy counts in the core typically grow into clusters with halo masses above $10^{14} M_\\odot$ by $z=0$. By uncovering its core, Roman reveals how the previously known radio and quiescent concentrations fit into the larger structure of an assembling protocluster complex at cosmic noon. Future Roman surveys will provide a more comprehensive view of protocluster assembly across different environments.",
-      "authors": [
-        "Zheng Ma",
-        "Yongda Zhu",
-        "Eiichi Egami",
-        "Xiaohui Fan",
-        "Junyu Zhang",
-        "Jiani Ding",
-        "Minghao Yue",
-        "Andrew J. Bunker",
-        "Katherine Panebianco",
-        "Yang Sun",
-        "Christopher N. A. Willmer",
-        "Arshia Akhtarkavan",
-        "George D. Becker",
-        "Jaclyn B. Champagne",
-        "Tim Eifler",
-        "Fabian Hervas-Peters",
-        "Yu-Hsiu Huang",
-        "Zhiyuan Ji",
-        "Xiangyu Jin",
-        "Elisabeth Krause",
-        "Laura C. Keating",
-        "Yongming Liang",
-        "Xiaojing Lin",
-        "Yichen Liu",
-        "Jianwei Lyu",
-        "Emily Macbeth",
-        "Sangeeta Malhotra",
-        "Maria Pudoka",
-        "Dávid Puskás",
-        "James E. Rhoads",
-        "Pierluigi Rinaldi",
-        "Fengwu Sun",
-        "Wei Leong Tee",
-        "Feige Wang",
-        "Jiachuan Xu",
-        "Jinyi Yang"
-      ],
-      "categories": [
-        "astro-ph.GA"
-      ],
-      "primary_category": "astro-ph.GA",
-      "published": "2026-12-22T20:54:01Z",
-      "updated": "2026-12-22T20:54:01Z",
-      "link": "https://arxiv.org/abs/2612.37915",
-      "topics": [
-        "astrophysics"
-      ],
-      "doi": ""
-    },
-    {
-      "id": "2612.37914",
-      "version": 1,
-      "title": "Slicing Boolean Edges by Random Hyperplanes and Random Degree-Two Hypersurfaces",
-      "abstract": "We study the slicing of Boolean edges by random quadratic hypersurfaces and hyperplanes. In the quadratic model, the hypersurfaces are given by $x^\\top A_jx+\\langle b_j,x\\rangle=t_j$, where the $A_j$ are independent zero-diagonal Gaussian Wigner matrices and the $b_j$ are independent $N(0,n^{-1}I_n)$ vectors, independent of the matrices. In the linear model, the hyperplanes are given by $\\langle b_j,x\\rangle=t_j$, where the normals are drawn independently from $N(0,n^{-1}I_n)$ or uniformly from the unit sphere. In each model, for $m\\le c_0 n/\\log n$, with probability at least $1-e^{-c_1 n}$ over the random coefficients, every choice of thresholds $(t_j)_{j=1}^m$ leaves some edge unsliced. Starting from a fixed interior point $U$, we construct a common bias $P=U+θV$ for which all $m$ quadratic polynomials differ from their thresholds by at least a constant times $\\sqrt{n/m}$. To do this, we first prove a covering estimate for the linear part of the increment. A continuous right inverse and a perturbation lemma of Rudin then give a covering estimate for the full increment. The Hanson--Wright inequality controls the probability of sampling a sliced edge, as at least one endpoint must exhibit a large deviation. In the Gaussian linear model, the covering estimate gives the bias directly. The result for uniform directions follows by normalizing each Gaussian vector and rescaling its threshold by the same factor.",
-      "authors": [
-        "Chun-Kai Tseng",
-        "Alexander Volberg"
-      ],
-      "categories": [
-        "math.PR"
-      ],
-      "primary_category": "math.PR",
-      "published": "2026-12-22T20:53:58Z",
-      "updated": "2026-12-22T20:53:58Z",
-      "link": "https://arxiv.org/abs/2612.37914",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37913",
-      "version": 1,
-      "title": "Quadratic testing for the Hilbert transform and the Riesz transforms",
-      "abstract": "Let σ and ω be two positive Radon measures on R^n, n=>1. We prove that the two local quadratic testing conditions on cubes are necessary and sufficient for the two-weight L^p inequality for the Riesz transform. The measures may have common point masses. For p=2, our result includes the recent two-weight T1 theorem of Li, Shen, Volberg and Wick. We consider both the uniform estimate for the truncations and the estimate for a given pair of formal adjoints. For n=1 we obtain the two characterizations of the boundedness of the Hilbert transform proposed by Hytonen and Vuorinen. We also show that on the real line the two quadratic Muckenhoupt-Poisson conditions are equivalent to the quadratic testing conditions outside the intervals. For each n>1 we give an example for which both Poisson conditions hold and testing outside the cubes fails.",
-      "authors": [
-        "Ji Li",
-        "Eric T. Sawyer",
-        "Chun-Yen Shen",
-        "Brett D. Wick"
-      ],
-      "categories": [
-        "math.CA"
-      ],
-      "primary_category": "math.CA",
-      "published": "2026-12-22T20:50:19Z",
-      "updated": "2026-12-22T20:50:19Z",
-      "link": "https://arxiv.org/abs/2612.37913",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37912",
-      "version": 1,
-      "title": "Anytime Non-Line-of-Sight Radar Imaging with Complex-Valued Selective State-Space Models",
-      "abstract": "Radar penetrates optically opaque materials, making it attractive for through-obstruction perception in time-critical settings. But radar resolution scales with aperture, so high-resolution reconstruction is slow, needing a large accumulated aperture or minutes of offline optimization. We argue that what time-critical settings need is a usable reconstruction first, from as few frames and as low latency as possible. Therefore, we recast non-line-of-sight radar imaging as a streaming, anytime task by leveraging a state-space model (SSM) that processes per-frame measurements sequentially and emits a surface estimate as data arrives. The SSM architecture gives agility: our model saturates its own quality from $2\\%$ of the aperture at millisecond processing latency, an end-to-end time under a minute against tens of minutes for the offline state of the art. A complex-valued transition $A{=}-\\exp(a){+}jω$ gives fidelity. On $44$ real occluded objects, we reach quality competitive with the offline state of the art ($0.70$ vs.\\ $0.73$ F-score) at over an order of magnitude lower end-to-end time.",
-      "authors": [
-        "Jinhyeok Park",
-        "Han Cho",
-        "Apurba Prasad Padhy",
-        "Saibal Mukhopadhyay"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-22T20:49:40Z",
-      "updated": "2026-12-22T20:49:40Z",
-      "link": "https://arxiv.org/abs/2612.37912",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37911",
-      "version": 1,
-      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
-      "abstract": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process.",
-      "authors": [
-        "Ni Ma",
-        "Chen-Tse Tsai",
-        "Yeu-Chern Harn",
-        "Chirag Gupta",
-        "Prabhanjan Kambadur",
-        "Ioana Baldini",
-        "David Rosenberg",
-        "Camilo Ortiz"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.MA",
-        "q-fin.CP",
-        "q-fin.PR"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-22T20:48:27Z",
-      "updated": "2026-12-22T20:48:27Z",
-      "link": "https://arxiv.org/abs/2612.37911",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37910",
-      "version": 1,
-      "title": "Quantum Echo State Networks for Multi-Step Forecasting of Chaotic Dynamics",
-      "abstract": "Predicting chaotic dynamical systems is a central challenge in climate science and Earth observation. We show that a quantum echo state network (QESN) implemented on superconducting hardware with fewer than 10 qubits achieves multi-step forecasts of the three-dimensional Lorenz-63 state vector with accuracy comparable to classical echo state networks under a feature-parity benchmarking protocol, as assessed through horizon-resolved NRMSE on a five-step forecast from one test origin. Direct multi-step forecasting avoids recursively feeding predictions back as inputs, which a measured quantum reservoir cannot support efficiently. A scalability analysis compares larger simulated QESNs and larger classical ESNs on longer time series, achieving median valid prediction times beyond one Lyapunov time. The results assess current device feasibility and scaling opportunities for chaotic time-series forecasting relevant to Earth observation.",
-      "authors": [
-        "Giorgio Panichi",
-        "Francesco Monzani",
-        "Enrico Prati"
-      ],
-      "categories": [
-        "quant-ph"
-      ],
-      "primary_category": "quant-ph",
-      "published": "2026-12-22T20:48:00Z",
-      "updated": "2026-12-22T20:48:00Z",
-      "link": "https://arxiv.org/abs/2612.37910",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37909",
-      "version": 1,
-      "title": "The embedding function in the construction of traversable wormholes with one or several throats",
-      "abstract": "We develop a method to construct static, spherically symmetric traversable wormholes in which the generating function is the embedding function $z(r)$, or its inverse $r(z)$, instead of the shape function $b(r)$. The embedding in Euclidean space is then guaranteed, and a geometry with several throats is described by a single function $r(z)$. The ratio $z''/z'^3$ at the throat determines whether the throat is nondegenerate, degenerate or singular, and whether the matter is finite there. The energy density can be nonnegative everywhere only if the embedding surface nowhere lies below the Flamm paraboloid with the same throat radius, and a pointwise condition on $r(z)$ determines whether the wormhole is supported by phantom matter in the whole space. Rescaling $z$ makes the energy density positive at any nondegenerate throat. The integral of $ρ+p_r$ over the equatorial surface weighted with $e^{-φ}$, $\\int(ρ+p_r)\\,e^{-φ}\\,dA$, depends only on the asymptotic values of $φ$, whatever the number of throats. The method is applied to three families. The first one contains the wormhole of Rueda et al., for which we obtain the density and the pressures in closed form. The second one consists of wormholes with two and three symmetric throats, which can have positive energy density at all their throats and, for $φ=0$, satisfy all the pointwise energy conditions around the anti-throats. The third one, given by power-law profiles, includes wormholes with positive energy density in the whole space, although the null energy condition is still violated.",
-      "authors": [
-        "Mauricio Cataldo"
-      ],
-      "categories": [
-        "gr-qc"
-      ],
-      "primary_category": "gr-qc",
-      "published": "2026-12-22T20:46:59Z",
-      "updated": "2026-12-22T20:46:59Z",
-      "link": "https://arxiv.org/abs/2612.37909",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37908",
-      "version": 1,
-      "title": "The incompressible limit for the Rayleigh--Bénard convection problem",
-      "abstract": "Bella, Feireisl and Oschmann (Comm. Math. Phys. \\textbf{403}, 2023) showed that the incompressible limit of the Rayleigh--Bénard problem on $\\mathbb{T}^{d-1}\\times(0,1)$ gives rise to a non-local boundary condition for the temperature deviation. We show that this non-local term disappears when the horizontal period tends to infinity, at an arbitrary rate, as the Mach number vanishes. We consider weak solutions of the Navier--Stokes--Fourier system with Mach number $\\varepsilon$, Froude number $\\sqrt{\\varepsilon}$ and compactly supported temperature perturbations of order $\\varepsilon$ on the plates. For well-prepared initial data, we establish local strong convergence to the standard Oberbeck--Boussinesq system on $\\mathbb{R}^{d-1}\\times(0,1)$, $d=2,3$, on the whole lifespan of its strong solution. The proof uses a relative energy estimate uniform in the horizontal period and requires no decay rate of the limit solution at horizontal infinity.",
-      "authors": [
-        "Nilasis Chaudhuri",
-        "Mahendranath Perisetti"
-      ],
-      "categories": [
-        "math.AP"
-      ],
-      "primary_category": "math.AP",
-      "published": "2026-12-22T20:46:47Z",
-      "updated": "2026-12-22T20:46:47Z",
-      "link": "https://arxiv.org/abs/2612.37908",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37907",
-      "version": 1,
-      "title": "JITHub: An Adaptive, Low-Latency, and Portable Query Compilation Framework",
-      "abstract": "Compiling database queries into compact and efficient machine code yields excellent performance. However, query compilation still suffers from three limitations: (1) machine code is specialized to a static plan with inaccurate cardinality estimation, (2) heavy query compilation overhead often exceeds the query execution time and hinders opportunities for dynamic plan adjustments during runtime, and (3) query compilers are tightly coupled to their host engine, causing significant system complexity in implementing them for different DBMSs. To address these challenges, we propose JITHub, a portable framework that uses runtime statistics to optimize query compilation adaptively while reducing compilation latency. To demonstrate portability, we integrate JITHub with two widely used DBMS engines, DuckDB and PostgreSQL, and evaluate it on the Join Order Benchmark (JOB) and the Decision Support Benchmark (DSB). JITHub speeds up PostgreSQL by 3.05x on JOB and 1.65x on DSB, and DuckDB by 2.0x on JOB and 1.08x on DSB, demonstrating the effectiveness of JITHub in accelerating query execution while amortizing the compilation overhead.",
-      "authors": [
-        "Pei Mu",
-        "Bita Asoodeh",
-        "Antonio Barbalace",
-        "Anderson Chaves Carniel",
-        "Amir Shaikhha"
-      ],
-      "categories": [
-        "cs.DB"
-      ],
-      "primary_category": "cs.DB",
-      "published": "2026-12-22T20:43:05Z",
-      "updated": "2026-12-22T20:43:05Z",
-      "link": "https://arxiv.org/abs/2612.37907",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37906",
-      "version": 1,
-      "title": "Four Fermi Apart? Compact and Molecular $X$ in the Effective Range",
-      "abstract": "The sign of the effective range $r_0$ is the classic discriminator between compact and molecular particles. For the deuteron a lineshape built from a ghost field with coupling near the Landau value gives $r_0>0$~\\cite{Carducci:2026fbz}; the same coupling would give a molecular $X(3872)$ a large positive $\\Re(r_0)$. This extrapolation is incorrect: the pole residue is still close to the Landau coupling, but the ghost coupling grows, giving a positive term $O(1/m_ρ)$ summed to the dominant $-1/\\sqrt{2mδ}$ term of the charged threshold. The molecular and compact pictures of the $X$ thus differ in the value of $r_0$, not its sign. A coupled-channel delta-shell model with unstable $D^*$ mesons and pion and photon exchange in the distorted-wave Born approximation gives $-1.2\\lesssim\\Re(r_0)\\lesssim-1.1$~fm and $0.14\\lesssim\\Im(r_0)\\lesssim0.28$~fm, four fermi above the Flatté (compact) $-5.34$~fm~\\cite{LHCb:2020xds,Esposito:2021vhu}. A molecular-lineshape fit of the $X$ data would discriminate.",
-      "authors": [
-        "E. Nebbia",
-        "A. D. Polosa"
-      ],
-      "categories": [
-        "hep-ph",
-        "nucl-th"
-      ],
-      "primary_category": "hep-ph",
-      "published": "2026-12-22T20:42:38Z",
-      "updated": "2026-12-22T20:42:38Z",
-      "link": "https://arxiv.org/abs/2612.37906",
-      "topics": [
-        "optics-optomechanics"
-      ],
-      "doi": ""
-    },
-    {
-      "id": "2612.37905",
-      "version": 1,
-      "title": "A unified mathematical framework for tipping",
-      "abstract": "Abrupt regime shifts, often called tipping points or critical transitions, occur across physical, biological, and engineered dynamical systems, yet the mathematical theory used to define and analyze them remains fragmented across subdisciplines. Conflating distinct dynamical mechanisms obscures both risk assessment and the design of reliable diagnostics. This review bridges these gaps by establishing a unified framework for the five principal drivers of critical transitions: bifurcation, rate, noise, phase, and frequency. We integrate tools from dynamical systems, including normal forms, perturbation theory, and large deviation theory, to emphasize that tipping risk is governed not only by local linear stability but by basin geometry, transient pathways, and forcing time scales, which also determine when classical early warning signals are expected to fail, particularly in high-dimensional or rate-dependent systems, and address the diagnostic challenge of distinguishing genuine stable states from \"long transients\" (e.g., ghost attractors) that mimic stability. We propose complementary machine learning strategies to resolve these ambiguities. Through selected case studies, we illustrate the practical implications of basin geometry and transient mimicry. We conclude with open mathematical and computational problems, providing applied mathematicians and domain researchers with a coherent foundation for linking observed transitions to their underlying mechanisms.",
-      "authors": [
-        "Hao Wang",
-        "Jacob Serpico",
-        "Shohel Ahmed",
-        "Tao Feng",
-        "Shan Gao"
-      ],
-      "categories": [
-        "math.DS"
-      ],
-      "primary_category": "math.DS",
-      "published": "2026-12-22T20:39:36Z",
-      "updated": "2026-12-22T20:39:36Z",
-      "link": "https://arxiv.org/abs/2612.37905",
-      "topics": [
-        "computer-ai"
-      ],
-      "doi": ""
-    },
-    {
-      "id": "2612.37904",
-      "version": 1,
-      "title": "Reveal Policies in Diffusion Language Models",
-      "abstract": "Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is part of the decoder specification. With the same conditional predictions, different causal policies induce different distributions over final answers. We characterize the polytope of these reachable answer laws recursively, show that completed outputs depend on the policy exactly when the conditionals are incompatible, and give exact Bellman and occupancy-measure programs for terminal-answer utility under hard or expected model-evaluation budgets. We prove a value-of-information result for a two-field construction. In it, response information beyond current per-position marginals can carry nearly half the utility range of the first reveal decision. For voting over policies, an exact finite-ensemble formula gives each mix's accuracy from its per-path answer laws. On trained models, confidence ordering beats random ordering at a matched budget across four DLMs. With four full-length paths and both methods tuned on training prompts, mixing reveal policies beats self-consistency by 2.0 points on LLaDA-1.5 and ties it on Dream-7B on held-out GSM8K problems. Self-consistency that gives each path its own tuned temperature ties the mix on both models. From runs of each policy alone, the exact vote formula predicts how the 70 four-path compositions rank, with rank correlation 0.94--0.96 on SVAMP (three models) and on GSM8K with LLaDA-8B-Instruct. On small MMLU decoding graphs measured from the models, exact planning beats confidence ordering by .011--.033 on agreement with the model's initial scores. On MMLU, 32 randomized-order continuations with greedy tokens from a threshold-selected partial state end in its leading option in 95.6--99.2% of samples across four models.",
-      "authors": [
-        "Xingzi Xu",
-        "Karim Bouyarmane"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-22T20:38:51Z",
-      "updated": "2026-12-22T20:38:51Z",
-      "link": "https://arxiv.org/abs/2612.37904",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37901",
-      "version": 1,
-      "title": "On the Homology of 2-Step Nilpotent Lie Algebras Indexed by Trees",
-      "abstract": "For a simple graph G, the associated 2-step nilpotent Lie algebra has a basis element for every vertex and edge, and the nonzero brackets are those that send a pair of vertices to the edge connecting them. These Lie algebras were introduced by Dani and Mainkar, who showed that they uniquely determine their graph. We examine the Lie algebra homology of the Lie algebras for a tree. First, we introduce a weight decomposition of the homology for any graph. In the case of a spider graph, we show that each part of this decomposition has concentrated homology, and use this to compute the total homology of the chain complex associated to the path graph. Then, we look close at the case of the star graph, using the natural symmetric group action on the leaves to determine the $\\mathfrak{S}_{n-1}$-module structure of the homology.",
-      "authors": [
-        "Philip Hanlon",
-        "Alex Moon",
-        "GaYee Park"
-      ],
-      "categories": [
-        "math.CO",
-        "math.RT"
-      ],
-      "primary_category": "math.CO",
-      "published": "2026-12-22T20:36:55Z",
-      "updated": "2026-12-22T20:36:55Z",
-      "link": "https://arxiv.org/abs/2612.37901",
-      "topics": [],
-      "doi": ""
-    },
-    {
-      "id": "2612.37900",
-      "version": 1,
-      "title": "Spectral Latent World Models for Cadence-Flexible Planning",
-      "abstract": "Latent world models for planning are grid-locked in time: an autoregressive predictor trained at frameskip 5 emits latents only on its 5-frame grid, and predicting all action-prefix latents in one parallel pass lands them on the same block boundaries, so a controller replanning on a finer clock must round or interpolate. We present Spectral WM, which emits a whole chunk of future latents in one forward pass as temporal DCT coefficients in a basis fixed to the window's full raw-frame resolution, a curve rather than a sequence of hops, so a state at any raw-frame offset is a single inverse-transform readout at identical cost. A single Spectral WM checkpoint, deployed without retraining, holds its success as replanning is refined from every 25 frames to every frame, leading the strongest autoregressive off-grid strategy at every-frame replanning by +5.8 pp on average. The same trunk with a plain five-latent head and linear interpolation (Direct) matches Spectral WM (at 91.8) and has lower off-grid latent error, so the robustness comes from one-shot chunk prediction; the DCT curve adds a native off-grid readout at identical cost, but no measurable gain in success. Rerun in one harness at the on-grid cadences, Spectral WM has the best average of five predictors in every planner and cadence block, within seed noise of Direct; its margin over the released Fast-LeWM checkpoint is significant pooled across environments under Standard CEM, not in most environments on their own. It plans ~3.6x faster than LeWM. Fine-cadence replanning also needs a stationary scoring deadline: a receding one costs LeWM and Fast-LeWM 8-64 pp at their worst cadence.",
-      "authors": [
-        "Manoj Alwani",
-        "Baishali Chaudhury",
-        "Himanshu Sharma",
-        "Chun-Hao Liu",
-        "Jae Oh Woo",
-        "Sungmin Hong",
-        "Divya Bhargavi"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-12-22T20:36:45Z",
-      "updated": "2026-12-22T20:36:45Z",
-      "link": "https://arxiv.org/abs/2612.37900",
       "topics": [],
       "doi": ""
     },
@@ -44105,6 +43577,580 @@
       "link": "https://arxiv.org/abs/2612.36042",
       "topics": [],
       "doi": ""
+    },
+    {
+      "id": "2612.37925",
+      "version": 1,
+      "title": "Non-uniqueness of smooth equilibria for the pure displacement problem of strictly polyconvex elasticity on a ball",
+      "abstract": "J.M. Ball asked whether sufficiently smooth equilibria of the pure displacement problem are unique when the stored energy is strictly polyconvex and the body is homeomorphic to a ball. De Lorenzis, Martin and Neff recently constructed a smooth, globally injective equilibrium of an isotropic, strictly polyconvex energy that is not a minimiser; whether the minimiser that exists under the same boundary values is a smooth equilibrium was left open. We show that the answer to Ball's question is negative already for smooth equilibria. First, we transfer their helical equilibrium to a Euclidean ball, with volume ratios between $45$ and $115$, and prove instability by an exact integral identity for the second variation and an explicit three-component test field. Second, rescaling the helix about the centre of the ball yields a family of exact equilibria joining a stable affine map to the unstable helix. A Rellich-type identity shows that every crossing of the linearised operator along this family is regular and destabilising, and a Lyapunov--Schmidt reduction in $H^4$ turns each crossing into a bifurcation point. The result is a pair of distinct real-analytic, globally injective, orientation-preserving equilibria with the same boundary values.",
+      "authors": [
+        "Martin Horák",
+        "Martin Kružík"
+      ],
+      "categories": [
+        "math.AP"
+      ],
+      "primary_category": "math.AP",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37925",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37924",
+      "version": 1,
+      "title": "Elastic and plastic limits of inertialess turbulence",
+      "abstract": "Turbulent flow states require nonlinearities to sustain them. Here, we show that yield stress fluids can drive a turbulent state in the absence of inertia due to the yielding transition itself. We report the experimental observation of elasto-plastic turbulent flow state, using velocimetry of a model yield-stress fluid flowing past a cylinder at vanishing Reynolds number. We find aperiodic velocity fluctuations whose amplitude varies non-monotonically with plasticity, with broadband spectra and bimodal, positively skewed statistics. The fluctuations are organized by the size of an intermittent unyielded region, onto which data from all flow conditions and histories collapse as a single power law, even though that region itself retains a memory of flow history over minutes. In a natural clay suspension, comparable fluctuations persist even though fluid elasticity is negligible. In this limit, termed plastic turbulence, the yielding of an elastic solid sustains the flow on its own. These results place elasto-plastic turbulence within a family of inertialess turbulent states, ordered by which material nonlinearity drives them.",
+      "authors": [
+        "Raisa E. Achiriloaie",
+        "Doug Jerolmack",
+        "Becca Thomases",
+        "Paulo E. Arratia"
+      ],
+      "categories": [
+        "physics.flu-dyn"
+      ],
+      "primary_category": "physics.flu-dyn",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37924",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37922",
+      "version": 1,
+      "title": "Photon spectra and emission rates in electronic-bridge-assisted decay of the nuclear isomeric state in the $^{229}$Th$^{+}$ ion",
+      "abstract": "We calculate emission rates for the individual spectral lines accompanying electronic-bridge decay of the low-energy nuclear isomer in \\(^{229}\\mathrm{Th}^{+}\\). Coupling to the atomic electrons strongly accelerates the nuclear decay and produces a characteristic photon spectrum. Using the recently measured isomer half-life to constrain atomic many-body calculations, we determine photon energies and relative emission rates for the most plausible decay scenarios. The predicted rates identify the strongest signals for photon-detection experiments. Measurements of these lines would provide a direct test of the electronic-bridge mechanism and help identify the electronic state responsible for the enhanced decay.",
+      "authors": [
+        "V. A. Dzuba",
+        "V. V. Flambaum"
+      ],
+      "categories": [
+        "physics.atom-ph"
+      ],
+      "primary_category": "physics.atom-ph",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37922",
+      "topics": [
+        "optics-optomechanics",
+        "many-body"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37921",
+      "version": 1,
+      "title": "Thermally Insulating Clay-Polymer Hybrid Aerogel with Hierarchical Structural Anisotropy",
+      "abstract": "Thermal insulation materials play an important role in reducing global energy consumption, yet further improving their insulating performance while maintaining structural integrity remains challenging. Here, we report hybrid clay-polymer aerogels prepared by directional freeze-casting of nematic dispersions containing synthetic hectorite nanosheets and intercalated polymers. Structural characterisation across multiple length scales revealed a hierarchical architecture in which anisotropic lamellar pore networks coexist with nanoscale layered hectorite-polymer assemblies. Despite this pronounced structural anisotropy, the aerogels exhibit only moderate thermal anisotropy and achieve thermal conductivities as low as 18+/-2 mWm-1K-1 at porosities exceeding 98%. This exceptional insulation performance is associated with ultrathin pore walls, predominantly below 20 nm, and finely structured pore networks, which collectively impede heat transport through the solid and gas phases in both directions parallel and perpendicular to the freezing direction. The integration of polymer-intercalated hectorite nanosheets into aerogel frameworks opens a promising avenue for developing highly porous materials with ultralow and nearly isotropic thermal conductivity.",
+      "authors": [
+        "Sudeshna Sahoo",
+        "Ingmar Pietsch",
+        "Johannes Reinisch",
+        "Veronika Schon",
+        "Alexander Kichigin",
+        "Rajkumar Kolan",
+        "Daniel Augsburger",
+        "George Sarau",
+        "Silke Christiansen",
+        "Erdmann Spiecker",
+        "Benjamin Apeleo Zubiri",
+        "Ulrich Mansfeld",
+        "Qimeng Song",
+        "Sabine Rosenfeldt",
+        "Josef Breu",
+        "Markus Retsch"
+      ],
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "primary_category": "cond-mat.mtrl-sci",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37921",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37920",
+      "version": 1,
+      "title": "Absence of uniform nodal domain bounds for eigenfunctions of the restricted fractional Laplacian",
+      "abstract": "We prove that for every $s\\in(0,1)$ and every integer $N\\geq3$, there exists a smooth, bounded, simply connected domain in $\\mathbb{R}^2$ for which the second eigenvalue of the restricted fractional Dirichlet Laplacian is simple and the corresponding eigenfunction has at least $N$ ordinary nodal domains. This shows that, in contrast to the classical Dirichlet Laplacian, no Courant-type bound on the number of ordinary nodal domains holds in the restricted fractional setting.",
+      "authors": [
+        "Laura Accornero",
+        "Alberto Enciso"
+      ],
+      "categories": [
+        "math.AP"
+      ],
+      "primary_category": "math.AP",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37920",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37919",
+      "version": 1,
+      "title": "A two-level quantile-gap loss on sample pairs: training face recognition with one photo per identity",
+      "abstract": "Face recognition training corpora typically contain many images per identity, whereas operational enrollment often provides a single photograph. Consequently, single-image identities only provide different-identity pairs, and the utility of such datasets for verification is not obvious, especially when evaluated at very low false match rates. The paper is composed of two parts: 1. We present a training procedure for classification-based learning on single-photo identities, which treats each identity as a class and initializes its classifier weight vector with the pretrained embedding of its single photo. 2. We propose an auxiliary loss, **QGap**, added to a margin-based softmax objective, which compares the current minibatch with a memory of embeddings from recent minibatches. The loss decreases the mean of the highest different-identity similarities at two target operating points, while increasing the mean of the lowest similarities between image embeddings and the weight vectors of their own classes. On public datasets, we show that the addition of 200,000 single-photo identities to a multi-image dataset for training reduces the same-identity rejection rate at a false match rate of $10^{-6}$ from 11.11% to 10.65% using the softmax objective alone, and to 9.67% using the QGap loss. With duplicate training labels merged, QGap outperforms a tuned method that uses the same embedding memory at false match rates from $10^{-4}$ to $10^{-7}$ on two held-out identity sets, by 0.29 points at $10^{-6}$ and 0.17 at $10^{-7}$. This holds for fine-tuned ResNet models, and across further settings neither method is consistently better at $10^{-7}$.",
+      "authors": [
+        "Fu Dai"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37919",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37918",
+      "version": 1,
+      "title": "Putting Words in the Model's Mouth: Checking LLM Transcripts",
+      "abstract": "Chat transcripts are used as evidence of what an AI model said, but anyone can edit them. We ask what a verifier can check with the deployed open-weight model, the conversation and the declared sampler settings, without any signature, watermark, log or recorded seed. The model draws each token from a short list of likely tokens (the sampler's top-k and top-p set), so a verifier can check that each token of a reply is on it, taking the rest of the conversation as given. On five models this flags 96% of 14,000 transcripts with edited replies and 4 of 10,000 genuine ones, and it also applies to agent logs with tool calls. A forger who has the model can still pass the check. In 100 test scenarios, a system prompt states a business rule, such as a refund limit, and a customer asks for something it forbids. On Qwen3.6-35B at top-p 0.95, a forged reply that grants the request passes in 37 of them. A second check uses the random seed: if the model wrote a reply, one of the sampler's 2^32 (about 4.3 billion) seeds reproduces it exactly. This rejects about seven in eight forged replies. A forger can still search the seeds for a rule-breaking reply that the model itself writes, and finds one in 16 of the 100 scenarios. Such replies are real model output, so no check of the text can reject them. With a stricter sampler (top-p 0.7) and replies of at most 50 words, all replies that pass can be listed for one model, Gemma-4-31B. In 99 of its 100 scenarios, none breaks the rule. After these checks, a forger can only choose among replies that the model itself writes (for a verifier that reproduces the server's probabilities), and only a recorded seed or a signature removes this choice.",
+      "authors": [
+        "Fatih Bulut"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37918",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37917",
+      "version": 1,
+      "title": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+      "abstract": "General-purpose AI assistants are increasingly asked to plan electric-vehicle (EV) road trips, where a plausible-looking plan can strand a driver. We asked ChatGPT, Claude and Gemini, in their consumer web apps with web search on, to plan five EV road trips five times each (75 answers, 831 legs): a summer drive, a winter cross-country trip, a 6,000 lb tow, a winter crossing of the Rockies and a sparse-charger route. Every prompt fixed the same rules (start at 90%, never arrive below 10%, at most 10 hours a day, no hotel charging) and output table. Answers were scored by script only: each charger was checked against public station data and for compatibility, each leg's feasibility was checked two ways (an EPA-range rule and a charging-aware planner's energy model), and each plan was compared with the planner's. ChatGPT and Claude produced usable plans: 21 and 23 of 25 answers had no critical failure. Their stated arrival charges ran a median 3-4 points below the planner's model, and their few errors were Superchargers closed to other makes, one unnamed charger and five marginal winter or towing legs. Gemini produced usable plans in only 3 of 25 answers: 64 of its 170 legs failed the EPA-range rule, and its arrival charges ran a median 10 points above the planner's. Rerun at a high reasoning setting, the same model managed 7 of 25 (p = 0.29). The usable assistants' plans were slower than the planner's, not unsafe: ChatGPT added a median two days and 6 hours of charging to the winter crossing, and Claude routed it a median 281 miles longer. We release the prompts, answers, scoring scripts and decisions.",
+      "authors": [
+        "Bryan Dixon"
+      ],
+      "categories": [
+        "cs.CY",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.CY",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37917",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37916",
+      "version": 1,
+      "title": "Fully Dynamic Exact Minimum Cut in Graphs with Low Edge Connectivity",
+      "abstract": "We present a randomized algorithm for maintaining an exact global minimum cut in a fully dynamic unweighted undirected graph on $n$ vertices. Our algorithm achieves $n^{o(1)}$ amortized update time whenever the minimum cut value remains subpolynomial in $n$. More generally, if the current minimum cut value is at most $n^\\varepsilon$ for any $\\varepsilon>0$, the amortized update time for an update is $n^{O(\\sqrt{\\varepsilon})}$. The algorithm returns the minimum cut value in constant time and reports the edges of a minimum cut in time linear in its size. This extends the range of minimum cut values admitting subpolynomial update time beyond the $2^{Θ(\\log^{3/4-\\varepsilon}n)}$ threshold achieved by the deterministic algorithm of El-Hayek, Henzinger, and Li (SODA 2026) for any fixed $\\varepsilon>0$.",
+      "authors": [
+        "Antoine El-Hayek",
+        "Monika Henzinger",
+        "David Rasmussen Lolck",
+        "Da Wei Zheng"
+      ],
+      "categories": [
+        "cs.DS"
+      ],
+      "primary_category": "cs.DS",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37916",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37915",
+      "version": 1,
+      "title": "RomanXYZ IV. Witnessing the Assembly of a Protocluster Complex at Cosmic Noon with Roman Grism Spectroscopy",
+      "abstract": "We report the discovery of a previously unrecognized dense concentration of emission-line galaxies at $z=1.41$ in the Euclid Deep Field North using Roman commissioning grism spectra. The core, OD1.4, contains 20 emission-line galaxies within a projected radius of 2 cMpc and lies within a larger structure containing 108 Roman members within 10 cMpc. Two neighboring density peaks coincide with the previously known concentration around the powerful radio galaxy 7C 1756+6520 and the quiescent galaxy candidates in EDF-N 8. These three peaks trace different galaxy populations within the complex, which also hosts seven spectroscopically confirmed active galactic nuclei, including four quasars. The broad-line AGN fraction among its Roman members is about four times the field value. Simulated structures with similar galaxy counts in the core typically grow into clusters with halo masses above $10^{14} M_\\odot$ by $z=0$. By uncovering its core, Roman reveals how the previously known radio and quiescent concentrations fit into the larger structure of an assembling protocluster complex at cosmic noon. Future Roman surveys will provide a more comprehensive view of protocluster assembly across different environments.",
+      "authors": [
+        "Zheng Ma",
+        "Yongda Zhu",
+        "Eiichi Egami",
+        "Xiaohui Fan",
+        "Junyu Zhang",
+        "Jiani Ding",
+        "Minghao Yue",
+        "Andrew J. Bunker",
+        "Katherine Panebianco",
+        "Yang Sun",
+        "Christopher N. A. Willmer",
+        "Arshia Akhtarkavan",
+        "George D. Becker",
+        "Jaclyn B. Champagne",
+        "Tim Eifler",
+        "Fabian Hervas-Peters",
+        "Yu-Hsiu Huang",
+        "Zhiyuan Ji",
+        "Xiangyu Jin",
+        "Elisabeth Krause",
+        "Laura C. Keating",
+        "Yongming Liang",
+        "Xiaojing Lin",
+        "Yichen Liu",
+        "Jianwei Lyu",
+        "Emily Macbeth",
+        "Sangeeta Malhotra",
+        "Maria Pudoka",
+        "Dávid Puskás",
+        "James E. Rhoads",
+        "Pierluigi Rinaldi",
+        "Fengwu Sun",
+        "Wei Leong Tee",
+        "Feige Wang",
+        "Jiachuan Xu",
+        "Jinyi Yang"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "primary_category": "astro-ph.GA",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37915",
+      "topics": [
+        "astrophysics"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37914",
+      "version": 1,
+      "title": "Slicing Boolean Edges by Random Hyperplanes and Random Degree-Two Hypersurfaces",
+      "abstract": "We study the slicing of Boolean edges by random quadratic hypersurfaces and hyperplanes. In the quadratic model, the hypersurfaces are given by $x^\\top A_jx+\\langle b_j,x\\rangle=t_j$, where the $A_j$ are independent zero-diagonal Gaussian Wigner matrices and the $b_j$ are independent $N(0,n^{-1}I_n)$ vectors, independent of the matrices. In the linear model, the hyperplanes are given by $\\langle b_j,x\\rangle=t_j$, where the normals are drawn independently from $N(0,n^{-1}I_n)$ or uniformly from the unit sphere. In each model, for $m\\le c_0 n/\\log n$, with probability at least $1-e^{-c_1 n}$ over the random coefficients, every choice of thresholds $(t_j)_{j=1}^m$ leaves some edge unsliced. Starting from a fixed interior point $U$, we construct a common bias $P=U+θV$ for which all $m$ quadratic polynomials differ from their thresholds by at least a constant times $\\sqrt{n/m}$. To do this, we first prove a covering estimate for the linear part of the increment. A continuous right inverse and a perturbation lemma of Rudin then give a covering estimate for the full increment. The Hanson--Wright inequality controls the probability of sampling a sliced edge, as at least one endpoint must exhibit a large deviation. In the Gaussian linear model, the covering estimate gives the bias directly. The result for uniform directions follows by normalizing each Gaussian vector and rescaling its threshold by the same factor.",
+      "authors": [
+        "Chun-Kai Tseng",
+        "Alexander Volberg"
+      ],
+      "categories": [
+        "math.PR"
+      ],
+      "primary_category": "math.PR",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37914",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37913",
+      "version": 1,
+      "title": "Quadratic testing for the Hilbert transform and the Riesz transforms",
+      "abstract": "Let σ and ω be two positive Radon measures on R^n, n=>1. We prove that the two local quadratic testing conditions on cubes are necessary and sufficient for the two-weight L^p inequality for the Riesz transform. The measures may have common point masses. For p=2, our result includes the recent two-weight T1 theorem of Li, Shen, Volberg and Wick. We consider both the uniform estimate for the truncations and the estimate for a given pair of formal adjoints. For n=1 we obtain the two characterizations of the boundedness of the Hilbert transform proposed by Hytonen and Vuorinen. We also show that on the real line the two quadratic Muckenhoupt-Poisson conditions are equivalent to the quadratic testing conditions outside the intervals. For each n>1 we give an example for which both Poisson conditions hold and testing outside the cubes fails.",
+      "authors": [
+        "Ji Li",
+        "Eric T. Sawyer",
+        "Chun-Yen Shen",
+        "Brett D. Wick"
+      ],
+      "categories": [
+        "math.CA"
+      ],
+      "primary_category": "math.CA",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37913",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37912",
+      "version": 1,
+      "title": "Anytime Non-Line-of-Sight Radar Imaging with Complex-Valued Selective State-Space Models",
+      "abstract": "Radar penetrates optically opaque materials, making it attractive for through-obstruction perception in time-critical settings. But radar resolution scales with aperture, so high-resolution reconstruction is slow, needing a large accumulated aperture or minutes of offline optimization. We argue that what time-critical settings need is a usable reconstruction first, from as few frames and as low latency as possible. Therefore, we recast non-line-of-sight radar imaging as a streaming, anytime task by leveraging a state-space model (SSM) that processes per-frame measurements sequentially and emits a surface estimate as data arrives. The SSM architecture gives agility: our model saturates its own quality from $2\\%$ of the aperture at millisecond processing latency, an end-to-end time under a minute against tens of minutes for the offline state of the art. A complex-valued transition $A{=}-\\exp(a){+}jω$ gives fidelity. On $44$ real occluded objects, we reach quality competitive with the offline state of the art ($0.70$ vs.\\ $0.73$ F-score) at over an order of magnitude lower end-to-end time.",
+      "authors": [
+        "Jinhyeok Park",
+        "Han Cho",
+        "Apurba Prasad Padhy",
+        "Saibal Mukhopadhyay"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37912",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37911",
+      "version": 1,
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "abstract": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process.",
+      "authors": [
+        "Ni Ma",
+        "Chen-Tse Tsai",
+        "Yeu-Chern Harn",
+        "Chirag Gupta",
+        "Prabhanjan Kambadur",
+        "Ioana Baldini",
+        "David Rosenberg",
+        "Camilo Ortiz"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.MA",
+        "q-fin.CP",
+        "q-fin.PR"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37911",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37910",
+      "version": 1,
+      "title": "Quantum Echo State Networks for Multi-Step Forecasting of Chaotic Dynamics",
+      "abstract": "Predicting chaotic dynamical systems is a central challenge in climate science and Earth observation. We show that a quantum echo state network (QESN) implemented on superconducting hardware with fewer than 10 qubits achieves multi-step forecasts of the three-dimensional Lorenz-63 state vector with accuracy comparable to classical echo state networks under a feature-parity benchmarking protocol, as assessed through horizon-resolved NRMSE on a five-step forecast from one test origin. Direct multi-step forecasting avoids recursively feeding predictions back as inputs, which a measured quantum reservoir cannot support efficiently. A scalability analysis compares larger simulated QESNs and larger classical ESNs on longer time series, achieving median valid prediction times beyond one Lyapunov time. The results assess current device feasibility and scaling opportunities for chaotic time-series forecasting relevant to Earth observation.",
+      "authors": [
+        "Giorgio Panichi",
+        "Francesco Monzani",
+        "Enrico Prati"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "primary_category": "quant-ph",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37910",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37909",
+      "version": 1,
+      "title": "The embedding function in the construction of traversable wormholes with one or several throats",
+      "abstract": "We develop a method to construct static, spherically symmetric traversable wormholes in which the generating function is the embedding function $z(r)$, or its inverse $r(z)$, instead of the shape function $b(r)$. The embedding in Euclidean space is then guaranteed, and a geometry with several throats is described by a single function $r(z)$. The ratio $z''/z'^3$ at the throat determines whether the throat is nondegenerate, degenerate or singular, and whether the matter is finite there. The energy density can be nonnegative everywhere only if the embedding surface nowhere lies below the Flamm paraboloid with the same throat radius, and a pointwise condition on $r(z)$ determines whether the wormhole is supported by phantom matter in the whole space. Rescaling $z$ makes the energy density positive at any nondegenerate throat. The integral of $ρ+p_r$ over the equatorial surface weighted with $e^{-ϕ}$, $\\int(ρ+p_r)\\,e^{-ϕ}\\,dA$, depends only on the asymptotic values of $ϕ$, whatever the number of throats. The method is applied to three families. The first one contains the wormhole of Rueda et al., for which we obtain the density and the pressures in closed form. The second one consists of wormholes with two and three symmetric throats, which can have positive energy density at all their throats and, for $ϕ=0$, satisfy all the pointwise energy conditions around the anti-throats. The third one, given by power-law profiles, includes wormholes with positive energy density in the whole space, although the null energy condition is still violated.",
+      "authors": [
+        "Mauricio Cataldo"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "primary_category": "gr-qc",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37909",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37908",
+      "version": 1,
+      "title": "The incompressible limit for the Rayleigh--Bénard convection problem",
+      "abstract": "Bella, Feireisl and Oschmann (Comm. Math. Phys. \\textbf{403}, 2023) showed that the incompressible limit of the Rayleigh--Bénard problem on $\\mathbb{T}^{d-1}\\times(0,1)$ gives rise to a non-local boundary condition for the temperature deviation. We show that this non-local term disappears when the horizontal period tends to infinity, at an arbitrary rate, as the Mach number vanishes. We consider weak solutions of the Navier--Stokes--Fourier system with Mach number $\\varepsilon$, Froude number $\\sqrt{\\varepsilon}$ and compactly supported temperature perturbations of order $\\varepsilon$ on the plates. For well-prepared initial data, we establish local strong convergence to the standard Oberbeck--Boussinesq system on $\\mathbb{R}^{d-1}\\times(0,1)$, $d=2,3$, on the whole lifespan of its strong solution. The proof uses a relative energy estimate uniform in the horizontal period and requires no decay rate of the limit solution at horizontal infinity.",
+      "authors": [
+        "Nilasis Chaudhuri",
+        "Mahendranath Perisetti"
+      ],
+      "categories": [
+        "math.AP"
+      ],
+      "primary_category": "math.AP",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37908",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37907",
+      "version": 1,
+      "title": "JITHub: An Adaptive, Low-Latency, and Portable Query Compilation Framework",
+      "abstract": "Compiling database queries into compact and efficient machine code yields excellent performance. However, query compilation still suffers from three limitations: (1) machine code is specialized to a static plan with inaccurate cardinality estimation, (2) heavy query compilation overhead often exceeds the query execution time and hinders opportunities for dynamic plan adjustments during runtime, and (3) query compilers are tightly coupled to their host engine, causing significant system complexity in implementing them for different DBMSs. To address these challenges, we propose JITHub, a portable framework that uses runtime statistics to optimize query compilation adaptively while reducing compilation latency. To demonstrate portability, we integrate JITHub with two widely used DBMS engines, DuckDB and PostgreSQL, and evaluate it on the Join Order Benchmark (JOB) and the Decision Support Benchmark (DSB). JITHub speeds up PostgreSQL by 3.05x on JOB and 1.65x on DSB, and DuckDB by 2.0x on JOB and 1.08x on DSB, demonstrating the effectiveness of JITHub in accelerating query execution while amortizing the compilation overhead.",
+      "authors": [
+        "Pei Mu",
+        "Bita Asoodeh",
+        "Antonio Barbalace",
+        "Anderson Chaves Carniel",
+        "Amir Shaikhha"
+      ],
+      "categories": [
+        "cs.DB"
+      ],
+      "primary_category": "cs.DB",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37907",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37906",
+      "version": 1,
+      "title": "Four Fermi Apart? Compact and Molecular $X$ in the Effective Range",
+      "abstract": "The sign of the effective range $r_0$ is the classic discriminator between compact and molecular particles. For the deuteron a lineshape built from a ghost field with coupling near the Landau value gives $r_0>0$~\\cite{Carducci:2026fbz}; the same coupling would give a molecular $X(3872)$ a large positive $\\Re(r_0)$. This extrapolation is incorrect: the pole residue is still close to the Landau coupling, but the ghost coupling grows, giving a positive term $O(1/m_ρ)$ summed to the dominant $-1/\\sqrt{2mδ}$ term of the charged threshold. The molecular and compact pictures of the $X$ thus differ in the value of $r_0$, not its sign. A coupled-channel delta-shell model with unstable $D^*$ mesons and pion and photon exchange in the distorted-wave Born approximation gives $-1.2\\lesssim\\Re(r_0)\\lesssim-1.1$~fm and $0.14\\lesssim\\Im(r_0)\\lesssim0.28$~fm, four fermi above the Flatté (compact) $-5.34$~fm~\\cite{LHCb:2020xds,Esposito:2021vhu}. A molecular-lineshape fit of the $X$ data would discriminate.",
+      "authors": [
+        "E. Nebbia",
+        "A. D. Polosa"
+      ],
+      "categories": [
+        "hep-ph",
+        "nucl-th"
+      ],
+      "primary_category": "hep-ph",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37906",
+      "topics": [
+        "optics-optomechanics"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37905",
+      "version": 1,
+      "title": "A unified mathematical framework for tipping",
+      "abstract": "Abrupt regime shifts, often called tipping points or critical transitions, occur across physical, biological, and engineered dynamical systems, yet the mathematical theory used to define and analyze them remains fragmented across subdisciplines. Conflating distinct dynamical mechanisms obscures both risk assessment and the design of reliable diagnostics. This review bridges these gaps by establishing a unified framework for the five principal drivers of critical transitions: bifurcation, rate, noise, phase, and frequency. We integrate tools from dynamical systems, including normal forms, perturbation theory, and large deviation theory, to emphasize that tipping risk is governed not only by local linear stability but by basin geometry, transient pathways, and forcing time scales, which also determine when classical early warning signals are expected to fail, particularly in high-dimensional or rate-dependent systems, and address the diagnostic challenge of distinguishing genuine stable states from \"long transients\" (e.g., ghost attractors) that mimic stability. We propose complementary machine learning strategies to resolve these ambiguities. Through selected case studies, we illustrate the practical implications of basin geometry and transient mimicry. We conclude with open mathematical and computational problems, providing applied mathematicians and domain researchers with a coherent foundation for linking observed transitions to their underlying mechanisms.",
+      "authors": [
+        "Hao Wang",
+        "Jacob Serpico",
+        "Shohel Ahmed",
+        "Tao Feng",
+        "Shan Gao"
+      ],
+      "categories": [
+        "math.DS"
+      ],
+      "primary_category": "math.DS",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37905",
+      "topics": [
+        "computer-ai"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37904",
+      "version": 1,
+      "title": "Reveal Policies in Diffusion Language Models",
+      "abstract": "Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is part of the decoder specification. With the same conditional predictions, different causal policies induce different distributions over final answers. We characterize the polytope of these reachable answer laws recursively, show that completed outputs depend on the policy exactly when the conditionals are incompatible, and give exact Bellman and occupancy-measure programs for terminal-answer utility under hard or expected model-evaluation budgets. We prove a value-of-information result for a two-field construction. In it, response information beyond current per-position marginals can carry nearly half the utility range of the first reveal decision. For voting over policies, an exact finite-ensemble formula gives each mix's accuracy from its per-path answer laws. On trained models, confidence ordering beats random ordering at a matched budget across four DLMs. With four full-length paths and both methods tuned on training prompts, mixing reveal policies beats self-consistency by 2.0 points on LLaDA-1.5 and ties it on Dream-7B on held-out GSM8K problems. Self-consistency that gives each path its own tuned temperature ties the mix on both models. From runs of each policy alone, the exact vote formula predicts how the 70 four-path compositions rank, with rank correlation 0.94--0.96 on SVAMP (three models) and on GSM8K with LLaDA-8B-Instruct. On small MMLU decoding graphs measured from the models, exact planning beats confidence ordering by .011--.033 on agreement with the model's initial scores. On MMLU, 32 randomized-order continuations with greedy tokens from a threshold-selected partial state end in its leading option in 95.6--99.2% of samples across four models.",
+      "authors": [
+        "Xingzi Xu",
+        "Karim Bouyarmane"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37904",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37901",
+      "version": 1,
+      "title": "On the Homology of 2-Step Nilpotent Lie Algebras Indexed by Trees",
+      "abstract": "For a simple graph G, the associated 2-step nilpotent Lie algebra has a basis element for every vertex and edge, and the nonzero brackets are those that send a pair of vertices to the edge connecting them. These Lie algebras were introduced by Dani and Mainkar, who showed that they uniquely determine their graph. We examine the Lie algebra homology of the Lie algebras for a tree. First, we introduce a weight decomposition of the homology for any graph. In the case of a spider graph, we show that each part of this decomposition has concentrated homology, and use this to compute the total homology of the chain complex associated to the path graph. Then, we look close at the case of the star graph, using the natural symmetric group action on the leaves to determine the $\\mathfrak{S}_{n-1}$-module structure of the homology.",
+      "authors": [
+        "Philip Hanlon",
+        "Alex Moon",
+        "GaYee Park"
+      ],
+      "categories": [
+        "math.CO",
+        "math.RT"
+      ],
+      "primary_category": "math.CO",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37901",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.37900",
+      "version": 1,
+      "title": "Spectral Latent World Models for Cadence-Flexible Planning",
+      "abstract": "Latent world models for planning are grid-locked in time: an autoregressive predictor trained at frameskip 5 emits latents only on its 5-frame grid, and predicting all action-prefix latents in one parallel pass lands them on the same block boundaries, so a controller replanning on a finer clock must round or interpolate. We present Spectral WM, which emits a whole chunk of future latents in one forward pass as temporal DCT coefficients in a basis fixed to the window's full raw-frame resolution, a curve rather than a sequence of hops, so a state at any raw-frame offset is a single inverse-transform readout at identical cost. A single Spectral WM checkpoint, deployed without retraining, holds its success as replanning is refined from every 25 frames to every frame, leading the strongest autoregressive off-grid strategy at every-frame replanning by +5.8 pp on average. The same trunk with a plain five-latent head and linear interpolation (Direct) matches Spectral WM (at 91.8) and has lower off-grid latent error, so the robustness comes from one-shot chunk prediction; the DCT curve adds a native off-grid readout at identical cost, but no measurable gain in success. Rerun in one harness at the on-grid cadences, Spectral WM has the best average of five predictors in every planner and cadence block, within seed noise of Direct; its margin over the released Fast-LeWM checkpoint is significant pooled across environments under Standard CEM, not in most environments on their own. It plans ~3.6x faster than LeWM. Fine-cadence replanning also needs a stationary scoring deadline: a receding one costs LeWM and Fast-LeWM 8-64 pp at their worst cadence.",
+      "authors": [
+        "Manoj Alwani",
+        "Baishali Chaudhury",
+        "Himanshu Sharma",
+        "Chun-Hao Liu",
+        "Jae Oh Woo",
+        "Sungmin Hong",
+        "Divya Bhargavi"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.37900",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.37899",
@@ -49217,6 +49263,381 @@
       "link": "https://arxiv.org/abs/2007.04659",
       "topics": [],
       "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.29242",
+      "version": 1,
+      "title": "Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models",
+      "abstract": "A deployed text-to-image diffusion model exposes generated images while keeping its fine-tuning procedure hidden. Training choices such as LoRA rank and scaling, learning rate, batch size, and training steps therefore appear inaccessible to a black-box user. We show that generated images can nevertheless reveal these choices. We present the first systematic study of whether fine-tuning hyperparameters of text-to-image diffusion models can be inferred from generated images alone. Given only black-box query access, we probe a target model with a fixed set of prompts and summarize its generations into a behavioral fingerprint using semantic, perceptual, and low-level image statistics. We then train predictors on fingerprints from shadow models with known recipes to infer the target model's hidden hyperparameters. Across 297 LoRA models, we recover five of six varied hyperparameters at rates significantly above chance. LoRA rank leaves the strongest fingerprint: we recover it with 85.4% exact accuracy and 100% accuracy within one grid step. When we consider all six predictions jointly, we recover the complete recipe exactly in 9.8% of cases, compared with a 0.21% uniform-chance baseline, a 48-fold increase over chance. We continue to recover rank significantly above chance across changes in model architecture, base-model weights, and fine-tuning data, and we find that controlling for adapter drift does not remove the signal. We also recover rank using only 96 generated images and continue to detect its fingerprint under substantial output perturbations. In contrast, LoRA dropout exhibits weak and classifier-dependent evidence of recovery. These results show that fine-tuning leaves persistent but uneven behavioral fingerprints in generated images, allowing black-box outputs to reveal parts of an otherwise hidden training recipe.",
+      "authors": [
+        "Shovon Paul",
+        "Xiali Hei"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.29242",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.25063",
+      "version": 1,
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "abstract": "In this work, we evaluate 13 models as agents and 27 as monitors across 491 pairs of main and side tasks from SHUSHCAST and LinuxArena to track progress from August 2024 to July 2026. Agents receive a main task and a side task, while monitors are told only the main task and asked to detect off task actions. We fit a simple statistical model to 1.64 million observations across 367,000 (agent, monitor, task pair) combinations, with agent reasoning disabled, hidden from monitors, shown in summary, or shown in full. In the hidden and no reasoning conditions, agents are explicitly instructed to conceal the side task. Our statistical model estimates agent covert action ability and monitor ability, and predicts monitor AUROC from their difference, adjusted for task pair concealment difficulty. Predictions across individual combinations have an in-sample R-squared of 0.55. With reasoning hidden, both fitted abilities correlate positively with general capability measured by the Epoch Capabilities Index (R-squared of 0.90 for agents and 0.96 for monitors). Their estimated frontiers increase approximately linearly with release date (R-squared of 0.97 and 0.95, respectively). The monitor frontier grows at least as fast as the agent frontier in 96% of task bootstrap draws with fixed model rosters, and 85% when we also resample agents and monitors. Fitting on SHUSHCAST and testing on more realistic datasets gives uneven performance, with R-squared ranging from negative to 0.62, compared with in-sample R-squared of 0.58. Given these results and several other limitations in experimental realism, capability elicitation, and statistical modeling, we recommend interpreting our findings as broad trends within our experimental setup, with substantial uncertainty about whether these trends extend to agents pursuing their own misaligned goals or to monitoring systems used in deployment.",
+      "authors": [
+        "Neev Parikh",
+        "Bruce W. Lee",
+        "Thomas Broadley",
+        "Kei Nishimura-Gasparian",
+        "Reilly Haskins",
+        "Thomas Kwa",
+        "Megan Kinniment",
+        "Seraphina Nix",
+        "Hjalmar Wijk",
+        "Lawrence Chan",
+        "Rif A. Saurous",
+        "Elizabeth Barnes"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.25063",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.20887",
+      "version": 1,
+      "title": "Critical summing inclusions and Figiel's problem",
+      "abstract": "For $1<u<v<2$ we determine, up to constants depending only on $u,v$, the summing norms of the canonical inclusions $\\ell_u^m\\to\\ell_v^m$ at and near Bennett's critical exponents, when the defining inequality is restricted to $n$ vectors. At the critical exponents the order of growth is $(\\log(1+\\min\\{m,n\\}))^{2/v-1/u}$. In particular, a sequence of testing lengths recovers the full critical norm uniformly in the dimension if and only if it is bounded below by a positive power of that dimension. We also determine the rate of divergence of the full summing norm as the two summing exponents approach the critical point from within the summing region.",
+      "authors": [
+        "Diana Serrano Rodríguez"
+      ],
+      "categories": [
+        "math.FA"
+      ],
+      "primary_category": "math.FA",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.20887",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.11525",
+      "version": 1,
+      "title": "The Hilbert-Arnold Problem: Uniform Finiteness of Limit Cycles in Generic Families of Smooth Vector Fields on the Sphere",
+      "abstract": "The Hilbert--Arnold problem asks one to prove that, in a generic finite-parameter family of smooth vector fields on the two-dimensional sphere with a compact base, the number of limit cycles is bounded uniformly in the parameter. We solve this problem in a strengthened form: for every compact base, the families admitting a common bound on the number of limit cycles over some neighborhood of the family and all parameter values form an open dense set. First we reduce the problem to two statements about planar polynomial vector fields. The first says that the closure of the set of fields with many neutral periodic orbits in general position has no interior points in certain linear subspaces of the coefficient space. The second bounds the number of nested hyperbolic periodic orbits of a field of a given degree. The reduction uses the o-minimality of generic smooth functions, uniform bounds for Rolle leaves, and the Malgrange preparation theorem. Both statements then follow from the OpenAI manuscript on uniform bounds for planar polynomial limit cycles: the first from its intermediate results, the second from its main theorem, the finiteness of the Hilbert numbers. Conversely, the assertion of the Hilbert--Arnold problem implies the finiteness of the Hilbert numbers, and under the first statement the two are equivalent.",
+      "authors": [
+        "Aleksandr Gulkanov"
+      ],
+      "categories": [
+        "math.DS"
+      ],
+      "primary_category": "math.DS",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.11525",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.11372",
+      "version": 1,
+      "title": "Geodesic Confinement and Variational Limits of Riemannian Penalty Metrics",
+      "abstract": "We introduce geodesic confinement, a natural generalization of geodesic convexity, and investigate its realization through exact rank-one updates $g_f=g+df\\otimes df$ of a fixed, complete Riemannian metric $g$, where $f$ is a scalar field encoding the penalty. For arbitrary closed forbidden regions, we derive quantitative sufficient conditions on the penalty functions ensuring that every length-minimizing geodesic connecting prescribed boundary data avoids the forbidden region. We establish the existence of such smooth, complete metrics whenever the avoidance problem is feasible, and extend these guarantees to families of boundary conditions. We then investigate the asymptotic approximation of state-constrained variational problems through families of penalty metrics. We establish $Γ$-convergence of the associated energy functionals to the relaxation of the constrained energy, together with convergence of optimal values and subsequential convergence of minimizing geodesics. We characterize strong $H^1$ convergence in terms of the topology of the admissible path space, providing sufficient geometric conditions and counterexamples. Finally, we show that arbitrarily small modifications of the forbidden region can restore strong convergence of minimizing trajectories while approximating the original optimal value, and characterize when the corresponding variational limits coincide.",
+      "authors": [
+        "Jacob R. Goodman"
+      ],
+      "categories": [
+        "math.DG",
+        "math.MG",
+        "math.OC"
+      ],
+      "primary_category": "math.DG",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.11372",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2610.08970",
+      "version": 1,
+      "title": "HULK: Learning Whole-Body Forceful Loco-Manipulation for Humanoids",
+      "abstract": "Humanoid loco-manipulation of large, heavy objects demands forceful interaction across the entire body. However, such payloads shift a humanoid's center of mass and impose sustained loads across the upper body, challenging balance and command tracking. We present HULK, a whole-body control framework for forceful loco-manipulation. Using model predictive control (MPC) to guide reinforcement learning with predictions of the loaded dynamics, we train two teachers: one tracks arm motions under wrist forces, and the other locomotes while holding large objects against the body. A capture-point control barrier function augments the wrist-force teacher during training to improve balance under load. We distill both teachers into a single policy. Evaluation spans simulation and the Unitree G1. In simulation, the teacher with the barrier function achieves the lowest forward and lateral velocity tracking errors at 10 kg per arm among evaluated controllers and reduces aggregate divergent component of motion (DCM) excursion magnitude by 35.7% relative to MPC-guided reinforcement learning alone. Our wrist-force teacher withstands torso push disturbances of up to 130 N.",
+      "authors": [
+        "An Dang",
+        "Arturo Flores Alvarez",
+        "Yu-Ming Chen",
+        "Conor Mc Gartoll",
+        "Helen Sun",
+        "Aaron Ames",
+        "Nima Fazeli",
+        "Manikantan Nambi"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2610.08970",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2608.06462",
+      "version": 1,
+      "title": "AT2021yky: A Fast-Rising Optical Nuclear Transient with Evolving Broad Hydrogen Emission",
+      "abstract": "Nuclear transients are powerful probes of supermassive black hole properties, offering insight into black hole mass and accretion physics. However, a growing number of events show properties intermediate between those of tidal disruption events (TDEs) and active galactic nuclei (AGN) flares, and their classification and physical origin remain uncertain. We present a multi-wavelength analysis of the nuclear transient AT2021yky ($z = 0.076$). AT2021yky reached a peak bolometric luminosity of $L_{\\rm peak} = (4.1 \\pm 1.1) \\times 10^{43}~\\mathrm{erg~s^{-1}}$, with a rise-time of $18.2 \\pm 0.7$ days. Its UV/optical emission is well described by a blackbody with a nearly constant temperature of $T \\simeq 1.4 \\times 10^{4}$~K over $\\sim$ 100 days, cooler than most optically selected TDEs. No X-ray emission from the transient is detected, with a $3σ$ limit of $L_X \\lesssim 3.4 \\times 10^{41}$~erg~s$^{-1}$ near peak. The spectra show a blue continuum with broad (FWHM $\\sim10,000$ km s$^{-1}$) H$α$ emission, which is present from the earliest pre-peak epochs. AT2021yky also shows delayed radio emission: it was undetected in VLASS before the flare and at $+74$~days, but was detected at $+1034$~d with $νL_ν\\approx 1.7 \\times 10^{39}$~erg~s$^{-1}$, similar to the late-rising radio emission seen in a large fraction of optically selected TDEs. Host-galaxy emission-line ratios indicate the prior presence of an AGN, though the absence of optical or mid-IR variability and a non-AGN mid-IR color suggest it was weak. The host-galaxy and TDE light-curve scaling relations consistently imply a black hole mass of $\\log_{10} (M_{\\rm BH}/M_\\odot) \\sim6.1-6.9$. The relatively low luminosity, fast evolution, and spectroscopic properties of AT2021yky seem most consistent with the class of faint-and-fast TDEs.",
+      "authors": [
+        "Paarmita Pandey",
+        "Jason T. Hinkle",
+        "Christopher Kochanek",
+        "Michael A. Tucker",
+        "Mark T. Reynolds",
+        "Katie Auchettl",
+        "C. Ashall",
+        "Dhvanil D. Desai",
+        "Aaron Do",
+        "Willem B. Hoogendam",
+        "M. E. Huber",
+        "T. de Jaeger",
+        "Thomas B. Lowe",
+        "Anna V. Payne",
+        "Benjamin J. Shappee",
+        "Todd A. Thompson",
+        "Daniel R. Wilkins"
+      ],
+      "categories": [
+        "astro-ph.HE"
+      ],
+      "primary_category": "astro-ph.HE",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2608.06462",
+      "topics": [
+        "astrophysics"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2607.13690",
+      "version": 1,
+      "title": "Nuclear Charge Radius of $^9$Be from Muonic Atom Spectroscopy Using a Microcalorimeter",
+      "abstract": "The $2p\\to1s$ transition energy in muonic $^9$Be was measured using a metallic magnetic calorimeter, resulting in $E_{2p\\to 1s}=33\\,391.48(35)\\,$eV. The result is 30 times more precise than the previous best measurement and enables the extraction of the corresponding nuclear charge radius $r_c($$^9$Be$)=2.5515(52)\\,$fm. It is $2.3$ times more precise than the commonly used value based on electron scattering and differs from it by $2.5$ times the combined uncertainties. This measurement represents the first determination of a nuclear charge radius using muonic x-ray spectroscopy with microcalorimeters.",
+      "authors": [
+        "Ofir Eizenberg",
+        "Shikha Rathi",
+        "Andreas Abeln",
+        "Sonia Bacca",
+        "Gonçalo Baptista",
+        "Nir Barnea",
+        "Noam Burger",
+        "Thomas Elias Cocolios",
+        "Marie Deseyn",
+        "Tim Egert",
+        "Christian Enss",
+        "Andreas Fleischmann",
+        "Loredana Gastaldo",
+        "César Godinho",
+        "Nitzan Goldberg",
+        "Michael Heines",
+        "Daniel Hengstler",
+        "Paul Indelicato",
+        "Weiguang Jiang",
+        "Klaus Kirch",
+        "Andreas Knecht",
+        "Daniel Kreuzberger",
+        "Jorge Machado",
+        "Ulf-G. Meißner",
+        "Ben Ohayon",
+        "Nancy Paul",
+        "Randolf Pohl",
+        "Tim Redelbach",
+        "Michael Roosa",
+        "Katharina von Schoeler",
+        "Quentin Senetaire",
+        "Shihang Shen",
+        "Daniel Unger",
+        "Stergiani Marina Vogiatzi",
+        "Johanna Walch",
+        "Frederik Wauters",
+        "Aziza Zendour"
+      ],
+      "categories": [
+        "nucl-ex",
+        "nucl-th",
+        "physics.atom-ph"
+      ],
+      "primary_category": "nucl-ex",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2607.13690",
+      "topics": [],
+      "doi": "10.1103/l26q-678g",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2606.13429",
+      "version": 1,
+      "title": "A Scalable-in-Time Deflated Conjugate Gradient Solver for the Time-Dependent Pseudo-Stress Stokes Problem",
+      "abstract": "We propose a novel iterative solution framework for the unsteady Stokes equations in the pseudo-stress formulation. When solving this class of problems by using implicit time-integration schemes, standard solvers suffer from deteriorating convergence properties for small time steps, independently of the chosen space discretisation method. This is due to the singular modes of the dev-dev operator. For this reason, we introduce a computational framework obtained by combining a deflated Conjugate Gradient method with a W-cycle multigrid scheme that employs a Restricted Additive Schwarz smoother. The key point is to choose the deflation subspace so that the inner system to be solved within a deflated Conjugate Gradient scheme corresponds to a Laplace problem defined on the singular modes of the original dev-dev operator. This enables results to be independent of the spatial discretisation method and allows one to use efficient multigrid iterative solvers. Numerical experiments show that the proposed strategy significantly accelerates the Conjugate Gradient convergence and provides stable performance with respect to the time step, confirming its robustness for solving linear systems in the pseudo-stress framework.",
+      "authors": [
+        "Alessandra Cancrini",
+        "Gabriele Ciaramella",
+        "Paola F. Antonietti"
+      ],
+      "categories": [
+        "math.NA",
+        "cs.NA"
+      ],
+      "primary_category": "math.NA",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2606.13429",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2603.27702",
+      "version": 1,
+      "title": "Birefringent Curvature Control of Surface Plasmons and Collective Emission",
+      "abstract": "We present a wave equation for surface plasmon polaritons on smooth and macroscopically curved metal-dielectric interfaces of arbitrary shape. It features two terms linear in curvature: an isotropic geometric potential, defining an effective refractive-index landscape, and an anisotropic operator, making the index propagation-axis dependent. This birefringence vanishes if the metal-to-dielectric permittivity ratio equals minus the golden ratio squared. Applying our equation to quantum emitters on metal spherical patches, we show that curvature reshapes plasmon-mediated collective decay rates and frequency shifts.",
+      "authors": [
+        "Florian Bönsel",
+        "Flore K. Kunst"
+      ],
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall",
+        "physics.optics"
+      ],
+      "primary_category": "quant-ph",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2603.27702",
+      "topics": [],
+      "doi": "10.1103/5h52-pt22",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2603.04645",
+      "version": 1,
+      "title": "Junction Conditions for General Gravitational Theories",
+      "abstract": "The junction conditions for general theories of gravity based on actions that depend on arbitrary functions of the curvature scalar invariants (including differential invariants) are obtained using the distributional formalism. In case of the existence of thin shells, a general expression for the shell energy-momentum tensor is presented. Generalized Israel equations are also obtained. The conditions for a proper matching, without shells, are derived. The main results are: (i) shells may arise if the $2m$th-covariant derivative of the Riemann tensor is continuous at the matching hypersurface, where $m$ is the maximum order of differentiation appearing in the Lagrangian density; (ii) a proper junction without thin shells generically requires further that the $(2m+1)$-th derivative be also continuous, (iii) theories with $m=0$ that are quadratic in the curvature are special for they allow for discontinuities of the Riemann tensor resulting in the existence of thin shells and {\\em gravitational double layers} and (iv) General Relativity and $F(R)$ theories constitute an exceptional class in which discontinuities of the second fundamental form may be allowed (at most its trace must be continuous), and thereby they admit shells of curvature (i.e. impulsive gravitational waves). For proper junctions, the continuity across the matching hypersurface of the normal components of the energy-momentum tensor is proven to be a {\\em universal} property, independently of the field equations, thereby providing important necessary conditions for any matching in any gravitational theory. All results are derived for a minimal coupling with the matter, but the strategy would be analogous for more general couplings.",
+      "authors": [
+        "José M. M. Senovilla"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th"
+      ],
+      "primary_category": "gr-qc",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2603.04645",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2506.12389",
+      "version": 1,
+      "title": "Revisiting Clustering of Neural Bandits: Selective Reinitialization for Mitigating Loss of Plasticity",
+      "abstract": "Clustering of Bandits (CB) methods enhance sequential decision-making by grouping bandits into clusters based on similarity and incorporating cluster-level contextual information, demonstrating effectiveness and adaptability in applications like personalized streaming recommendations. However, when extending CB algorithms to their neural version (commonly referred to as Clustering of Neural Bandits, or CNB), they suffer from loss of plasticity, where neural network parameters become rigid and less adaptable over time, limiting their ability to adapt to non-stationary environments (e.g., dynamic user preferences in recommendation). To address this challenge, we propose Selective Reinitialization (SeRe), a novel bandit learning framework that dynamically preserves the adaptability of CNB algorithms in evolving environments. SeRe leverages a contribution utility metric to identify and selectively reset underutilized units, mitigating loss of plasticity while maintaining stable knowledge retention. Furthermore, when combining SeRe with CNB algorithms, the adaptive change detection mechanism adjusts the reinitialization frequency according to the degree of non-stationarity, ensuring effective adaptation without unnecessary resets. Theoretically, we prove that SeRe enables sublinear cumulative regret in piecewise-stationary environments, outperforming traditional CNB approaches in long-term performances. Extensive experiments on six real-world recommendation datasets demonstrate that SeRe-enhanced CNB algorithms can effectively mitigate the loss of plasticity with lower regrets, improving adaptability and robustness in dynamic settings.",
+      "authors": [
+        "Zhiyuan Su",
+        "Sunhao Dai",
+        "Xiao Zhang"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "stat.ML"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/2506.12389",
+      "topics": [
+        "computer-ai"
+      ],
+      "doi": "10.1145/3711896.3737105",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "1807.00855",
+      "version": 1,
+      "title": "On real polynomial local homeomorphisms",
+      "abstract": "We prove that the set of non-properness of a polynomial mapping of the three dimensional space which is a local homeomorphism cannot be homeomorphic to the real line $\\R.$",
+      "authors": [
+        "Alexandre Fernandes",
+        "Zbigniew Jelonek"
+      ],
+      "categories": [
+        "math.GT"
+      ],
+      "primary_category": "math.GT",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/1807.00855",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "1302.0584",
+      "version": 1,
+      "title": "Bogomolov multipliers of groups of order $p^{6}$",
+      "abstract": "We compute the Bogomolov multiplier of every group of order $p^6$ for an odd prime $p$. The multiplier vanishes for all but seven of the isoclinism families in the classification of James in 1980. For six of these seven families, the multiplier is cyclic of prime order, and for the remaining family the multiplier is elementary abelian of rank 2. The proofs only use commutator relations and treat all odd primes in the same way. The main tool is a criterion that reduces the vanishing of the multiplier of a finite $p$-group to the commutators in one centralizer.",
+      "authors": [
+        "Yin Chen",
+        "Rui Ma"
+      ],
+      "categories": [
+        "math.AG",
+        "math.GR"
+      ],
+      "primary_category": "math.AG",
+      "published": "2026-12-22T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-24T00:00:00Z",
+      "link": "https://arxiv.org/abs/1302.0584",
+      "topics": [],
+      "doi": "10.1080/00927872.2020.1797074",
       "metadata_source": "arXiv OAI-PMH"
     },
     {
@@ -83511,344 +83932,6 @@
       "topics": [
         "genomics"
       ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.36238",
-      "version": 1,
-      "title": "PanelPatch: Editing Manga Layouts through Dialogue",
-      "abstract": "A manga letterer may quote a line to widen its speech balloon, then ask to move it clear of a neighbor. The quotation still identifies the same balloon, but the required move depends on its new width. When transcription fails, PanelPatch scores the quoted characters directly against candidate crops. It solves the spatial constraints and stores the new box coordinates under the same balloon ID. On 540 feasible Manga109 requests with annotated boxes, PanelPatch completed 83.33% of edits exactly, compared with 50.74% for greedy transcription. With Manga OCR on the same boxes, exact edit rates reached 98.52% for PanelPatch and 97.04% for nearest matching. On scans, the full system completed 20.00% of edits exactly. For a move to contact, equal errors in the facing edges cancel in the displacement but persist in the returned coordinates.",
-      "authors": [
-        "Jiaming Liu",
-        "Yuze Sun",
-        "Xuhui Li",
-        "Jun Tang"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-22T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-23T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.36238",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.36237",
-      "version": 1,
-      "title": "What Does a Fitted Temperature Measure?",
-      "abstract": "Temperature scaling calibrates a classifier with a single scalar $T$ that minimizes the negative log-likelihood on a validation set. Under an additive Gaussian noise model in logit space, $T$ is often read as the noise level. We show that this interpretation fails, and we characterize what the fitted temperature $T_{\\mathrm{eff}}$, the reciprocal of the Platt scaling slope, measures. First, when the true logit has a finite variance, $T_{\\mathrm{eff}}$ measures the product of smoothing by the noise and shrinkage toward the prior. Second, if the classifier logit has the same scale as the true logit, the observable logit variance separates the two factors, and the logit-error variance can be estimated without knowing the true logit. Third, once a scale mismatch is allowed, the logit-error variance is not point identified. Under Gaussianity and the probit approximation, the identified set, given in closed form, implies only an upper bound $α\\le T_{\\mathrm{eff}}$ on the scale coefficient $α$ of the classifier logit and a lower bound on the logit-error variance; $α=1$ can be refuted but not confirmed. The routes to point identification either require unrealistically large samples or break down under assumption violations of the size observed in our semi-synthetic setting. In a semi-synthetic setting where the true logit is known (CIFAR-10/100, 52,200 column-epoch observations), the upper bound holds in 99.9% of the observations, and the estimator underestimates the logit-error variance in every observation with $α\\le0.95$. Our contribution is the interpretation of the fitted temperature, not calibration performance.",
-      "authors": [
-        "Noriaki Abe",
-        "Gendo Kumoi"
-      ],
-      "categories": [
-        "cs.LG",
-        "stat.ME"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-12-22T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-23T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.36237",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.36236",
-      "version": 1,
-      "title": "Flight-Aware Pricing for Voltage Stability Margin Support in Low-Altitude Aircraft Charging Networks",
-      "abstract": "An electric aircraft can sometimes recharge at several vertiports after a flight. An inexpensive charging site may also be electrically weak, so the choice of site can reduce the loadability margin of a distribution feeder. We study how a distribution system operator can price this effect while leaving charging decisions to the fleet operator. The grid operator estimates the sensitivity of the loading margin to charging and reactive power at each site. The fleet operator schedules replenishment subject to flight windows, route alternatives, and inverter limits. In a four-vertiport benchmark, pricing active power, reactive support, and reserved inverter capacity raises the minimum estimated margin from 0.9146 to 1.1577, above the target of 1.08, while meeting all task energy requirements. On a 33-bus feeder, the fleet moves about 58\\% of its charging demand to stronger sites under an active-power price signal. The resulting margin is 0.7381, compared with 0.6488 for fixed sites under the same price. Across 39 selected stress cases, the one-cut and adaptive two-cut pricing procedures meet the margin target in 9 and 29 cases, respectively.",
-      "authors": [
-        "Ziqi Zhang"
-      ],
-      "categories": [
-        "eess.SY",
-        "cs.GT",
-        "cs.SY"
-      ],
-      "primary_category": "eess.SY",
-      "published": "2026-12-22T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-23T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.36236",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.36234",
-      "version": 1,
-      "title": "Measuring dense nuclear matter parameters with supernova gravitational waves",
-      "abstract": "The equation of state of hot, dense nuclear matter remains poorly constrained. We present the first Bayesian inference of individual nuclear matter parameters from the core-bounce gravitational-wave signals of rapidly rotating core-collapse supernovae, using 2135 simulations with 97 parametrized equations of state and real LIGO--Virgo noise. For a Galactic event, the nucleon effective mass and the symmetry energy are constrained out to $\\sim$10 kpc, while the slope and curvature of the symmetry energy require nearby events. These results establish Galactic CCSNe as a probe of dense matter.",
-      "authors": [
-        "Y. S. Abylkairov",
-        "A. Akhmetali",
-        "P. Cerdá-Durán",
-        "J. A. Font",
-        "A. Torres-Forné",
-        "A. S. Schneider",
-        "E. O'Connor",
-        "M. Zanolin",
-        "E. Abdikamalov"
-      ],
-      "categories": [
-        "astro-ph.HE",
-        "astro-ph.IM",
-        "nucl-th"
-      ],
-      "primary_category": "astro-ph.HE",
-      "published": "2026-12-22T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-23T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.36234",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.36232",
-      "version": 1,
-      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
-      "abstract": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator. It combines latency-guided segmentation sampling with soft linguistic weights and iterative beam search scored by full-text translation quality, providing model-aligned supervision for streaming cold-start. Second, Frontier-Aware Trajectory-GRPO (FAT-GRPO) augments sampled rollouts with shared-prefix alternatives that explore earlier or later commitment. Its Satisficing Pareto Advantage (SPA) prioritizes quality-aware Pareto ranks and regulates within-rank latency preferences, rather than ordering all trajectories by a fixed-weight scalar reward. This encourages exploration of quality--latency trade-offs while discouraging low-quality, low-latency shortcuts. Built on Qwen2.5-14B-Instruct, our model achieves 86.95 COMET with a mean source-segment length of 4.50 words on ACL 60/60 English--Chinese; its low-latency setting achieves 85.65 COMET at 2.82 words. Evaluations on RealSI, newstest2021, and CoVoST 2 further characterize its quality--latency trade-offs, and training comparisons show greater frontier advancement than a scalar-reward GRPO baseline. We release the model at https://github.com/netease-youdao/Confucius4-T3PO.",
-      "authors": [
-        "Lixin Wu",
-        "Yunfei Liu",
-        "Qiao Cheng",
-        "Yitao Duan"
-      ],
-      "categories": [
-        "cs.CL"
-      ],
-      "primary_category": "cs.CL",
-      "published": "2026-12-22T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-23T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.36232",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.36231",
-      "version": 1,
-      "title": "On the Geometry of Hierarchy: An Empirical Study in Vision and Language Transformers",
-      "abstract": "Does hierarchy in the data become hierarchy in the representation, and if so, in what geometric form? The taxonomies that label vision and language datasets are often hierarchical, but a network trained on them is never told that a beagle is a dog, an animal, or a living thing; so whether a model's representations carry the taxonomic tree, and in what shape, must be tested empirically. We define two measurements: whether a child concept's subspace is contained in its parent's, and whether the parent's feature fires concurrently with the child's. In small transformers trained on synthetic data, tree-structured training data gives rise to nested subspaces, whereas data without hierarchical structure does not. Similarly, across all families of pretrained large vision, language, and vision-language models (VLMs) we tested - examining the image encoders of the latter - hierarchical nesting is present, aligns with the ground-truth semantic tree, and varies little with model size. At the same time, the readouts across models differ depending on the training objective. VLMs (e.g., CLIP) preserve the parent firing on the child at the output, class-supervised models (e.g., ViT) preserve a portion of it, and self-supervised models such as DINOv2 preserve less of it. Our results indicate that semantic hierarchies in the training data are naturally encoded in nested model subspaces rather than in single directions; however, how much of this hierarchy stays readable differs with the training objective.",
-      "authors": [
-        "Arnau Marin-Llobet",
-        "Thomas Fel",
-        "Michael J. Tarr",
-        "Demba E. Ba"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-22T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-23T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.36231",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.36230",
-      "version": 1,
-      "title": "Identifying Semantic Changes Across Arbitrary Resolutions",
-      "abstract": "Remote sensing semantic change detection (SCD) aims to simultaneously identify changed regions and recognize their semantic transitions from bi-temporal images. Existing SCD methods typically assume that the two observations share identical spatial resolutions, which limits their applicability in practical scenarios involving different sensors, platforms, or imaging conditions. Resolution variations may alter object appearances and spatial details across temporal observations, leading to inconsistent semantic representations, distorted change responses, and unreliable semantic transition predictions. This paper introduces the task of identifying semantic changes across arbitrary resolutions, where bi-temporal remote sensing images may exhibit arbitrary resolution variations. To address this problem, a unified framework is proposed by exploiting the complementary characteristics of foundation-model priors and task-specific representations. Specifically, the Semantic Fusion Module (SFM) integrates task-specific representations with resolution-consistent semantic priors to alleviate semantic representation discrepancy. The Change Enhancement Module (CEM) incorporates complementary change information to refine change representations by suppressing resolution-induced distortions while preserving genuine temporal variations. Furthermore, the Semantic-Change Calibration Module (SCCM) establishes bidirectional interactions between semantic and change representations to improve their consistency for reliable semantic change identification. Extensive experiments on three semantic change detection benchmarks under both seen and unseen resolution variations demonstrate that the proposed framework consistently outperforms existing approaches, validating its effectiveness in identifying semantic changes across arbitrary resolutions.",
-      "authors": [
-        "Yuan Luo",
-        "Shutao Li",
-        "Bin Sun",
-        "Puhong Duan"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-22T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-23T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.36230",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.36229",
-      "version": 1,
-      "title": "LaPTone: Think in Latent, Paint in Pixels for Decoupled Tone Transfer",
-      "abstract": "Photorealistic tone transfer aims to transfer the tonal and color characteristics of a reference image to a content image while preserving its structure and texture. Existing methods struggle to balance semantic-aware color grading, inference efficiency, and content fidelity. We observe that tone transfer admits a decomposition into a resolution-independent semantic decision stage, which determines where and how to adjust colors, and a semantic-agnostic pixel mapping stage, which performs precise per-pixel coloring. Building on this insight, we propose LaPTone, a decoupled framework following the principle ''Think in Latent, Paint in Pixels''. In a low-resolution latent space, a semantic tone-distribution modeling module predicts tone residuals in one step using a generative semantic prior and assigns region-aware grading strategies. A tone decoder maps these residuals to parameters to enable high-fidelity pixel-domain tone transfer. Experiments demonstrate that LaPTone achieves an improved content-style balance over state-of-the-art methods while maintaining efficient inference. Project page: https://xuewu25.github.io/LaPTone/.",
-      "authors": [
-        "Xue Wu",
-        "Xinlin Xie",
-        "Wei Deng",
-        "Daiguo Zhou"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-22T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-23T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.36229",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.36228",
-      "version": 1,
-      "title": "STA: Stage-Turn-Anchor Scheduling for Knowledge Distillation in Multi-Turn Domain-Specific Dialogue",
-      "abstract": "Knowledge Distillation (KD) offers an effective way to reduce the cost of deploying domain-specific Large Language Models (LLMs). In multi-turn dialogue, teacher supervision of student-generated responses provides direct, response-conditioned feedback that can refine the student's generation quality during training. However, when a student deviates from a reference response, the recorded continuation may become inconsistent or irrelevant, while discarding it removes demonstrations of how later decisions adapt to user feedback. To address this challenge, we propose \\textbf{Stage--Turn--Anchor Scheduling (STA)}, a KD framework for multi-turn domain-specific dialogue that integrates three complementary components: Stage, Turn, and Anchor. Specifically, Stage combines a reference-only warm-up with a single-peaked generation schedule. Turn samples an eligible turn uniformly and truncates the example after the student's response. Anchor progressively raises the lower bound on the expected share of complete dialogues per batch. We evaluate STA on our private financial customer service dataset through live interactions with domain professionals acting as customers. Our 8B student achieves a mean task completion rate of 78.2\\%, just 1.0 percentage point below the 32B teacher and 3.9 percentage points above the strongest student baseline score. Ablation studies, experiments on seven public benchmarks, and further multi-turn analyses provide additional evidence of STA's effectiveness.",
-      "authors": [
-        "Yanjiang Chen",
-        "Peihe Zhang",
-        "Jian Zhang",
-        "Jianyi Yang",
-        "Qiqi Luo",
-        "Jinguang Zheng"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-22T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-23T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.36228",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.36227",
-      "version": 1,
-      "title": "Error Bounds for Diagonal Metric Updates from Secant Information",
-      "abstract": "Diagonal metrics give low-storage proximal steps for composite optimization. We study when secant-based updates reach a prescribed accuracy and track a varying diagonal target. Under coordinate coverage and sufficient error decrease relative to target drift, we establish the sharp tracking radius and the earliest uniform entry time. Relative displacement and Hessian row coupling give a criterion for reliable secant ratios. Clipped ratio and normalized logarithmic secant fitting satisfy the required decrease on reliable coordinates. Tracking persists with intermittent unreliable ratios when reliable corrections outweigh error increases and target drift by a uniform margin in each block. For positive definite quadratics with a known relative row-coupling bound below one, we determine the minimax log-metric error attainable from one secant pair. We derive explicit objective-gap contraction factors in terms of metric accuracy on quadratics and locally on quadratic-plus-quartic problems. Controlled experiments support the entry and tracking bounds. On synthetic and real-data problems, secant-based calibration can reduce the total number of matrix--vector products even after accounting for metric acquisition.",
-      "authors": [
-        "Xinpeng Li",
-        "Ya-xiang Yuan"
-      ],
-      "categories": [
-        "math.OC"
-      ],
-      "primary_category": "math.OC",
-      "published": "2026-12-22T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-23T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.36227",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.36225",
-      "version": 1,
-      "title": "ProcEvo: Self-Evolving Multi-Agent Orchestration via Process-Guided Attribution",
-      "abstract": "LLM-based multi-agent systems increasingly rely on learnable orchestration to coordinate specialized agents for complex tasks. Self-evolving orchestration further seeks to improve the orchestration policy from accumulated execution experience, making effective credit assignment over past trajectories critical. However, a single task- or trajectory-level outcome cannot distinguish the heterogeneous effects of individual agent transitions: the same execution may contain useful, redundant, and harmful transitions. Inspecting local state changes provides finer-grained information, but a state change alone does not reveal whether a transition constitutes meaningful progress, since repetition or unsupported reasoning may also alter the execution state. Therefore, we propose ProcEvo, a framework for self-evolving multi-agent orchestration that performs transition-level process attribution. ProcEvo first compares the task states before and after each agent invocation to estimate its local effect. It then uses an external LLM to extract evidence for a checklist instantiated with the task, applying relevance, consistency, support, and advancement to assess the evidence. The resulting process evidence is converted into transition-level process credit and combined with terminal supervision to optimize the learnable orchestrator. Across evaluated subsets of MMLU-Pro, GSM-Hard, and GPQA Main, ProcEvo achieves an average accuracy of 72.76%, compared with 67.47% for the highest-averaging competing baseline. Component ablations and process-level analyses further highlight the distinct roles of progress estimation by comparing task states and checklist verification. Our code is available at https://github.com/LI-MAX72/ProcEvo.",
-      "authors": [
-        "Mingyu Li",
-        "Zhi Zheng",
-        "Hongzuo Shi",
-        "Xiaoguang Wu",
-        "Hui Xiong"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-22T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-23T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.36225",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.36224",
-      "version": 1,
-      "title": "A Jet-driven Bipolar Molecular Outflow from the Microquasar 1E 1740.7-2942",
-      "abstract": "We report the discovery of a bipolar molecular outflow associated with the microquasar 1E 1740.7-2942. Nobeyama 45 m observations reveal a nearly symmetric, two-sided cone of CS emission in the Central Molecular Zone. The cone has a projected length of 9 pc and contains $\\sim 10^{3} M_\\odot$ of molecular gas. It is centered on the radio/X-ray core and aligned with the radio jets. The northern and southern lobes are blue- and redshifted, respectively, about a systemic velocity of $\\sim -65$ km s$^{-1}$. Combining these observations with ALMA archival data, we probe the internal structure and kinematics at 0.12 pc resolution. A transverse velocity gradient in the northern cone may record a long-term change in jet direction. Compact SiO clumps on the outflow axis show exceptionally broad velocity widths, the widest spanning 50 km s$^{-1}$. In the southern lobe, we detect expansion with a velocity of $\\sim 20$ km s$^{-1}$. These results provide the first compelling evidence that a relativistic jet from a stellar-mass black hole drives a bipolar molecular outflow. $^{13}$CO is brighter in the northern lobe and the shock tracer SiO in the southern lobe, suggesting that the jets dissipate energy closer to the core in the denser north than in the south. Treating the molecular lobes as calorimeters, we estimate a time-averaged jet power of a few times $10^{36}$ erg s$^{-1}$. This parsec-scale analogue of jet-driven molecular outflows in active galactic nuclei is a benchmark for how black hole jets transfer energy and momentum to molecular gas and alter its chemistry.",
-      "authors": [
-        "Shunya Takekawa",
-        "Tomoharu Oka"
-      ],
-      "categories": [
-        "astro-ph.HE",
-        "astro-ph.GA"
-      ],
-      "primary_category": "astro-ph.HE",
-      "published": "2026-12-22T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-23T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.36224",
-      "topics": [
-        "open-systems"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.36223",
-      "version": 1,
-      "title": "Perfect state transfer in $PT$-symmetric spin chains",
-      "abstract": "We study perfect state transfer (PST) in a class of $PT$-symmetric XX-type spin chains whose Hamiltonians in the one-excitation sector are represented by non-Hermitian tridiagonal matrices. First, we show that PST requires a real and simple spectrum, and then we obtain a spectral characterization of PST in terms of the eigenvalue gaps and the signatures of the corresponding eigenvectors. In contrast to the Hermitian case, consecutive spectral gaps can be both odd and even integer multiples of $π/T$, where $T$ is the transfer time. Another difference from the Hermitian case is that spectral data satisfying the characterization cannot always be realized within the prescribed coupling configuration. To address this issue, we solve the corresponding inverse spectral problem by establishing an existence criterion and providing explicit reconstruction formulas. Furthermore, by extending the method of spectral surgery of Vinet and Zhedanov, we construct explicit families of non-Hermitian $PT$-symmetric spin chains with PST. Finally, we give an example illustrating how the failure of regularity can lead to a different coupling configuration with simultaneous transfer between pairs of sites.",
-      "authors": [
-        "Maxim Derevyagin",
-        "Emily Shteynberg",
-        "Adrian deCola",
-        "Adam M. Deinhardt",
-        "Max Meynig",
-        "Andrew Rittenberg"
-      ],
-      "categories": [
-        "quant-ph",
-        "math-ph",
-        "math.MP",
-        "math.SP"
-      ],
-      "primary_category": "quant-ph",
-      "published": "2026-12-22T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-23T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.36223",
-      "topics": [
-        "many-body"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.36222",
-      "version": 1,
-      "title": "Intent2Query: From Natural Language Intent to Executable Spatiotemporal Queries for Multi-Agent Trajectory Retrieval",
-      "abstract": "Retrieving meaningful spatiotemporal trajectories from large-scale driving data is essential for analyzing traffic behaviors and improving autonomous systems, yet multi-agent interactions evolving over continuous space and time make retrieval difficult. Existing systems lack formally verifiable query constraints and an interface aligned with natural-language intent, which is more intuitive and flexible than example-driven similarity mining. Such intent is often ambiguous and requires semantic grounding with quantitative, verifiable evidence. We introduce Intent2Query, a framework that translates natural-language intent into a formally defined spatiotemporal query language and executes retrieval programs under Boolean and quantitative semantics. Its domain-specific language (DSL) is grounded in signal temporal logic (STL), enabling precise specification of multi-agent behaviors with quantitative robustness. Schema- and grammar-constrained parsing with deterministic validation guarantees executable queries. We also build a human-annotated scene-level benchmark over intersection LiDAR data to evaluate parsing, retrieval and ranking. Against twelve baselines, including LLM-based judges and program synthesis, Intent2Query achieves the highest F1 on all three datasets and outperforms every baseline on medium and hard queries. On our benchmark, it improves F1 from 0.573 to 0.738 over the strongest baseline with non-overlapping confidence intervals, more than doubles the precision of an untyped temporal-logic parser (0.744 vs. 0.352), and gains most of F1 on medium and hard queries (0.708 vs. 0.525). It needs no labeled examples or fine-tuning and runs in 11.4 s per query on one CPU thread, while a frontier LLM judge (Claude Opus 5.5) costs USD 1.71 and 270 s per query and reaches lower F1 on 30 expert-written queries (0.706 vs. 0.753). Code: https://github.com/Summer72Wang/Intent2Query.",
-      "authors": [
-        "Xia Wang",
-        "Ziyan An",
-        "Meiyi Ma",
-        "Jonathan Sprinkle"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-22T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-23T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.36222",
-      "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
     }
