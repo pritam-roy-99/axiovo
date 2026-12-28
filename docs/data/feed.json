@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:35:53.868219+00:00",
+  "generated_at": "2026-12-28T00:57:19.220896+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -52751,6 +52751,124 @@
       "metadata_source": "arXiv OAI-PMH"
     },
     {
+      "id": "2612.35213",
+      "version": 1,
+      "title": "UniRL: A Unified Framework for Generative Reinforcement Learning",
+      "abstract": "We present UniRL, a unified programming model and distributed runtime for reinforcement learning across single-stage and composed multimodal generative workflows. UniRL organizes trajectories into stage layers that record decoded outputs, conditioning inputs, rewards, and modality-specific replay states, while tracking parent--child lineage across stages for reward propagation and group-relative credit assignment; explicit stage contracts decouple model adapters from RL algorithms and training stacks for reuse across compatible architectures. Evaluating UniRL across language reasoning, image generation and editing, audio--video diffusion, and composed autoregressive-to-diffusion pipelines demonstrates three unified capabilities. First, under shared execution roles and stage contracts, UniRL improves autoregressive math reasoning via divergence-regularized RL, raises held-out text-to-image preference and compositional alignment, and reuses a single FlowGRPO stack across high-resolution image and joint audio--video models. Second, in composed prompt-rewrite-to-image RL behind a frozen rewriter, lineage-based root and rewrite credit groupings both substantially improve original-prompt preference over the base model and reproduce the group advantages of an explicit ID join without manual table joins. Finally, in distributed execution, reference transport eliminates coordinator payload serialization and colocated memory duplication with millisecond-scale overhead, while microbatched scoring accelerates image-editing rollouts with remote vision--language judges. On native colocated diffusion benchmarks, UniRL further achieves $1.71\\times$ the throughput of VeRL-Omni.",
+      "authors": [
+        "UniRL Team",
+        "Haonan Wang",
+        "Linyu Wu",
+        "Jianghai Chen",
+        "Lewei Jin",
+        "Zhuoxin Zhou",
+        "Bowen Ping",
+        "Keming Wu",
+        "Yiheng Du",
+        "Zuhao Ding",
+        "Shengzhi Chen",
+        "Guangxin He",
+        "Rizhen Hu",
+        "Zhanchao Zhou",
+        "Xiangxin Zhou",
+        "Ruilin Gao",
+        "Xuefei Ning",
+        "Yongguang Lin",
+        "Jianwei Wen",
+        "Haitao Wu",
+        "Jiarui Yao",
+        "Tianyu Pang"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-24T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-25T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.35213",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.34630",
+      "version": 1,
+      "title": "$C_1$-cofinite modules for principal $W$-algebras at irrational levels",
+      "abstract": "For a complex simple Lie algebra and $k \\in \\mathbb{C} \\setminus \\mathbb{Q}$, we prove that the $C_1$-cofinite simple highest weight modules of the principal $W$-algebra are precisely the Arakawa-Frenkel modules $T_{λ,\\checkμ}$. This settles Conjecture 2.32 of Arakawa and Li. We normalize each highest weight character by placing the lowest conformal weight in degree zero. The ratio to the vacuum character is bounded near $q = 1$ exactly for the $C_1$-cofinite simple highest weight modules. In that case it is the Hilbert series of the $C_1$-quotient. The key estimate comes from a Verma module for the Levi subalgebra of roots of degree zero. A limit formula recovers the quotient dimension for every lower-bounded generalized module.",
+      "authors": [
+        "Yang Shen"
+      ],
+      "categories": [
+        "math.RT",
+        "math.QA"
+      ],
+      "primary_category": "math.RT",
+      "published": "2026-12-24T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-25T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.34630",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.34300",
+      "version": 1,
+      "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
+      "abstract": "Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with the subsequent feature interactions, which hinders the co-scaling of sequential behaviors and non-sequential features. In this work, using the advantages of UniMixer's unified theoretical framework, we propose UniMixer-V2, which includes a normalized UniMixer (nUniMixer) framework to relax the constraints on the global and local mixing matrices, an nUniMixer-Seq architecture to achieve the co-scaling of feature interaction and sequence modeling within a single module, and a UI-nUniMixer-Seq architecture to share the user-side computation. UniMixer-V2 achieves substantial improvements in both scaling efficiency and performance, where a Dual-Axis Heterogeneous Mixer (DAHM) module is developed to achieve global element-wise feature mixing. Compared with nUniMixer-Seq, UI-nUniMixer-Seq achieves 45% higher queries per second (QPS) per machine during online inference serving. Extensive offline and online experiments across diverse tasks and application scenarios demonstrate the superior scalability of UniMixer-V2. In the advertising delivery scenario on Kuaishou, nUniMixer achieves cumulative active days +4.775% without requiring additional GPUs for inference, and in the push notification scenario, nUniMixer-Seq achieves daily active users (DAU) +0.063% with inference resource consumption increasing by only 9%, respectively.",
+      "authors": [
+        "Mingming Ha",
+        "Jianxi Feng",
+        "Linxun Chen",
+        "Lei Liang",
+        "Guanchen Wang",
+        "Zhaojie Liu",
+        "Baolin Ye",
+        "Xiao Liang",
+        "Yanan Niu",
+        "Han Li",
+        "Wenwu Ou"
+      ],
+      "categories": [
+        "cs.IR"
+      ],
+      "primary_category": "cs.IR",
+      "published": "2026-12-24T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-25T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.34300",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.33893",
+      "version": 1,
+      "title": "Nonlinear stability of planar viscous shocks for the compressible Navier--Stokes equations in the whole space",
+      "abstract": "We establish the nonlinear stability of weak planar viscous shocks for the three-dimensional barotropic compressible Navier--Stokes equations in $\\mathbb{R}^3$, extending the result of Teng Wang and Yi Wang (J. Eur. Math. Soc. 28 (2026), 505--557) from $\\mathbb{R}\\times\\mathbb{T}^2$ to the whole space. For small $H^2$ perturbations, we prove global existence and uniqueness of strong solutions and their uniform convergence to the prescribed shock profile, without any zero-mass condition or additional $L^1$ or $\\dot H^{-1}$ assumption. Building on the low-frequency parabolic-dispersive semigroup estimates and momentum formulation developed by Zihua Guo, Zihao Song and the fourth author of the paper (arXiv:2509.17005, 2025), we establish corresponding resolvent estimates for the shock problem and exploit the conservative momentum structure to control nonlinear interactions. This overcomes the lack of a transverse Poincaré inequality in the whole space. We also construct examples showing that the gradient dissipation estimates generally fail relative to the unshifted shock profile.",
+      "authors": [
+        "Chenxiang Li",
+        "Min Li",
+        "Yatao Li",
+        "Minghua Yang"
+      ],
+      "categories": [
+        "math.AP",
+        "math.CA"
+      ],
+      "primary_category": "math.AP",
+      "published": "2026-12-24T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-25T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.33893",
+      "topics": [
+        "open-systems"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
       "id": "2612.39754",
       "version": 2,
       "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
@@ -86010,99 +86128,6 @@
       "topics": [
         "astrophysics"
       ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.39325",
-      "version": 1,
-      "title": "Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems",
-      "abstract": "AI-HPC systems increasingly integrate diverse accelerators, including GPUs, SRAM-based dataflow processors, wafer-scale engines, and RISC-V accelerators, connected through vendor-specific scale-up links and competing scale-out networks. However, when does such heterogeneity improve performance under an equal-power budget, and how sensitive are conclusions to modeling fidelity? We develop a constraint-aware analytical evaluator that captures vendor-specific connectivity restrictions, inter-partition transfer costs, resource sharing across serving phases, latency targets, and wafer-scale decoding performance calibrated against published measurements. Our results show modeling fidelity can fundamentally change architectural conclusions. The estimated same-generation advantage of the best heterogeneous configuration drops from 34% under a simplified evaluator to just 1.3% under the full model. Similarly, a previously reported 1.93x result decreases to 1.70x, below the 1.72x achieved by a homogeneous B200 platform. Benefits of heterogeneity are workload-dependent. Pairing an FP64 GPU solver with a wafer-scale surrogate accelerates coupled AI+HPC workloads by 1.5-2.8x, while combining GPU prefill with wafer-scale decoding improves LLM serving by 1-4%. In contrast, training and FP64-intensive kernels perform best on homogeneous systems using their most suitable accelerator. Sensitivity analysis identifies per-layer wafer-scale decoding latency as critical: large wafer-scale partitions can deliver 19% gain or incur 10% loss. Across 118 LLM agent runs and three stochastic baselines, strong planners identify configurations within 1% of the homogeneous optimum in fewer than 50 evaluations, matching Bayesian optimization, while weaker planners terminate prematurely. These findings highlight the importance of workload-aware, constraint-aware modeling for evaluating heterogeneous AI-HPC architectures.",
-      "authors": [
-        "Kashyap Manjusha",
-        "Murali Emani"
-      ],
-      "categories": [
-        "cs.AR",
-        "cs.AI",
-        "cs.DC"
-      ],
-      "primary_category": "cs.AR",
-      "published": "2026-12-23T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-24T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.39325",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.39324",
-      "version": 1,
-      "title": "Optimal nonequilibrium state preparation for bipartite Gaussian entanglement",
-      "abstract": "Parametric driving and feedback control provide powerful means of preparing nonclassical states in continuously monitored quantum systems. However, even when the quantum state conditioned on the measurement record exhibits strong entanglement, averaging over measurement outcomes can render the resulting unconditional state separable. Preserving entanglement through feedback remains particularly challenging when experimental constraints limit the available actuation. Here, we develop a general framework for jointly optimizing parametric driving and measurement-based feedback in continuously monitored Gaussian quantum systems. By exploiting a variational char- acterization of symplectic eigenvalues, we formulate entanglement maximization as a deterministic optimal control problem. We demonstrate the approach on two examples. For two Coulomb-coupled levitated nanoparticles, we show that maximizing conditional entanglement can be detrimental to unconditional state preparation. Jointly optimized protocols overcome this limitation by sacrificing conditional entanglement to accommodate constraints on feedback actuation. This enables uncon- ditional entanglement under experimentally accessible conditions at a detection efficiency of 35%, using a single feedback field acting on both particles. We further demonstrate the applicability of our framework to larger systems by optimizing bipartite entanglement in multimode star networks.",
-      "authors": [
-        "Kaspar Schmerling",
-        "Klemens Winkler",
-        "Uros Delic",
-        "Andreas Kugi",
-        "Andreas Deutschmann-Olek"
-      ],
-      "categories": [
-        "quant-ph"
-      ],
-      "primary_category": "quant-ph",
-      "published": "2026-12-23T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-24T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.39324",
-      "topics": [
-        "entanglement-steering"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.39323",
-      "version": 1,
-      "title": "Universal Two-Photon Dark Point in the Ising Field Theory",
-      "abstract": "Resonant two-photon excitation of the lightest particle of the Ising field theory, driven by modulating the thermal coupling, vanishes at a universal value of the scaling variable. Matrix-product-state and exact-diagonalization calculations extrapolated to the continuum place this dark point at $η^*=0.2738(1)$, and a pre-registered truncated free-fermion calculation confirms it. The zero is an exact cancellation between the drive-induced modulation of the particle's mass and virtual excitation of the higher states, and an expansion about the mass minimum reproduces it systematically. It is the resonant endpoint of a zero line of the second-order response whose existence is enforced by Kramers-Wannier duality. Because the amplitude is real, the dark point survives every perturbation that preserves this reality, and we give its shifts. Exact pulse dynamics show a selective suppression of the resonant excitation and of its post-pulse signal.",
-      "authors": [
-        "G. F. Mkrtchian"
-      ],
-      "categories": [
-        "cond-mat.str-el",
-        "cond-mat.stat-mech",
-        "hep-th"
-      ],
-      "primary_category": "cond-mat.str-el",
-      "published": "2026-12-23T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-24T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.39323",
-      "topics": [
-        "optics-optomechanics"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.39322",
-      "version": 1,
-      "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT",
-      "abstract": "Transformers such as the Physics-Informed Token Transformer (PITT) are increasingly applied to time-dependent PDEs, yet what their attention actually does, or whether it is even used, is rarely tested. Attention maps offer only correlational evidence: a model can achieve comparable accuracy while ignoring attention. We therefore intervene directly on the attention mechanism of a lightweight grid-token variant of PITT on inviscid Burgers and variable-coefficient linear advection, testing whether it performs characteristic backtracking, that is, attending upstream along the characteristic line. On multi-jump Burgers, blocking attention to the characteristic key set raises the $L_1$ error $57$--$263\\times$ more than blocking a mass-matched control, and the attended offset correlates with the backtracking displacement (Spearman $ρ=+0.608\\pm0.091$ over three seeds). Tracking is however bounded: on single Riemann problems it is partial, with causal dependence but contracted offset magnitude. On single Riemann problems we rule out a diagnostic artifact, but the residual contraction remains unattributed. On variable-coefficient advection it is strong at large gaps but reverses sign at short gaps; under the pre-registered criterion the overall verdict is negative. Moreover, attention does not reduce error relative to a parameter-matched convolution: the learned model nearly matches the convolution control in $L_1$ on Burgers. The contribution is given as a causal, scenario- and gap-bounded account of characteristic-line backtracking rather than an accuracy gain.",
-      "authors": [
-        "Shuyang Xiang"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-12-23T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-24T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.39322",
-      "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
     }
