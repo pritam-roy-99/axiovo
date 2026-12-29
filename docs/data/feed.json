@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:59:27.446854+00:00",
+  "generated_at": "2026-12-29T17:55:22.006139+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -133,543 +133,6 @@
     }
   ],
   "papers": [
-    {
-      "id": "2612.41451",
-      "version": 1,
-      "title": "Higher rank polar MSW indices on compact Calabi--Yau threefolds through worldsheet construction",
-      "abstract": "We compute protected D4--D2--D0 indices on compact Calabi--Yau hypersurfaces by following the flux and point excitations of a wrapped M5-brane to large volume. On the decantic threefold, a compact $(0,4)$ trace reproduces the primitive elliptic genus. For several branes, the relative currents on a split configuration predict the energy at which a matrix of linear open-string fields can contribute. We determine the multiplicities by counting D4 configurations at fixed stability. At rank three an antisymmetric matrix passes the gauge stability test but leaves one D6 mode and one anti-D6 mode unpaired in the bulk. Excluding this orbit cancels a unit contribution from the common base point of the hyperplanes on the decantic $X_{10}$. On this threefold we derive a closed formula for the first $r-2$ neutral coefficients at every D4 charge $r\\ge3$. At flux $d>0$ and $r\\ge3d+11$, each state below excitation $r-d-2$ has a unique description by a curve and point defects. A second curve occurs at the endpoint. We derive these results at fixed stability, independently of Gopakumar--Vafa inputs and wall crossing, and give a separate DT--PT comparison using a corrected stability bound. We obtain selected polar coefficients through rank ten on all four hypersurfaces. Of $24\\,261$ non-zero entries in the decantic extension to ranks 11--50, $2\\,300$ follow from direct formulae. The comparison detects discrepancies among the conditional entries. A separate conditional reconstruction fills the decantic polar sectors through rank four. The repository contains the data and partial Lean formalizations.",
-      "authors": [
-        "Zhi-Zhen Wang"
-      ],
-      "categories": [
-        "hep-th",
-        "math-ph",
-        "math.MP"
-      ],
-      "primary_category": "hep-th",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41451",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41443",
-      "version": 1,
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-      "abstract": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps, while a user-set adherence strength decides how closely each reference is followed, even after distillation to four steps. For the output, a Feature-Coupled Streaming Decoder maps the internal features of the frozen backbone straight to pixels with 2D convolutions and fuses them over time to keep motion smooth. At the same overall quality as an otherwise identical model with the 3D VAE, PixRenderer runs twice as fast on a single GPU, needs nearly half the peak memory, and responds 2.3x sooner. On two workstation GPUs, it reaches real time at 25.65 FPS. It also outperforms streaming renderers of similar size in general rendering, long-horizon rollouts, and geometry-conflict control, showing that speed need not come at the expense of quality or control.",
-      "authors": [
-        "Guian Fang",
-        "Dongyue Lu",
-        "Shengju Qian",
-        "Hanlin Chen",
-        "Dixuan Lin",
-        "Junchao Huang",
-        "Lutao Jiang",
-        "Yuchao Gu",
-        "Xin Wang",
-        "Mike Zheng Shou"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41443",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41437",
-      "version": 1,
-      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-      "abstract": "Online reinforcement learning (RL) enables robot-use agents (RUAs) to learn manipulation without teacher demonstrations. Efforts to scale such learning mostly expand tasks within a single simulator, yet thousands of tasks can still share one simulator's model of the physical world. Training across heterogeneous simulators varies appearance, dynamics, and embodiment, complicating exploration and training, but strengthening generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five simulation stacks, and ten robot embodiments. RUA-Harness enables cross-embodiment exploration via 3D geometric perception, action chunking, and a shared coordinate frame; DAGPO (Decoupled Asynchronous Group Policy Optimization) stabilizes multi-turn asynchronous RL while balancing cross-simulator and frontier sampling; and RUA-Infra provides a scalable RL infrastructure sustaining high-throughput training under a $20\\times$ episode-duration skew. We find that simulator diversity changes how physical generalization scales with experience: diversifying simulators improves target-domain sample efficiency, cuts single-domain OOD drops, and strengthens closed-loop error recovery, while progressive domain and frontier expansion overcomes fixed-pool saturation. Across nine simulation benchmarks, RUA-R1 achieves a 57.3% average (+37.6 percentage points over Qwen3.8-27B and +13.8 over Lento 1.0), reaching 89.0% on LIBERO and 83.8% on zero-shot LIBERO-PRO while preserving general multimodal, math, and coding capabilities. RUA-R1 deploys zero-shot across four single- and dual-arm physical robot platforms, matching GPT-6 Astra in task success (82.0% vs. 80.0%) with a $3.0\\times$--$5.6\\times$ end-to-end speedup.",
-      "authors": [
-        "Zhexuan Xu",
-        "Yuchen Yan",
-        "Zuojun Li",
-        "Ke Cheng",
-        "Changwei Peng",
-        "Hao Lin",
-        "Chunyang Zhu",
-        "Zhen Guo",
-        "Zhanpeng Huang",
-        "Ranwen Jia",
-        "Caizimu Shen",
-        "Jialin Zhang",
-        "Xu Fu",
-        "Lei Ke",
-        "Zhijun Chen",
-        "Yanghao Li",
-        "Wenhao Tang",
-        "Wenbo Li",
-        "Yinuo Chen",
-        "Qi Yao",
-        "Ke Yang",
-        "Weiyang Wang",
-        "Shengbang Liu",
-        "Yufan Chen",
-        "Haoyang Yu",
-        "Tianlin Li",
-        "Quanlu Zhang",
-        "Boxun Li",
-        "Feng Gao",
-        "Chao Yu",
-        "Yu Wang"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41437",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41418",
-      "version": 1,
-      "title": "Worldsheet constructions and multiplet splitting in MSW theory",
-      "abstract": "An M5-brane wrapped on a four-dimensional hyperplane section of a Calabi--Yau threefold gives a string whose modified elliptic genus counts D4--D2--D0 bound states with signs. We construct compact $(0,4)$ worldsheet models whose protected traces reproduce this genus for one unit of D4 charge on the quintic, sextic, octic and decantic. Locally the harmonic fields split into a universal multiplet, one hypermultiplet per complex deformation of the hyperplane, and left-moving chiral bosons. An auxiliary level-one current algebra keeps track of the integral fluxes that couple these sectors. By branching this current and restoring the translational oscillators, we recover the components of the genus in each D2 charge sector. The compact index of the MSW string on the decantic is obtained from that of the F-theory string on $X_{18}$ at base degree one by a $\\mathbb{Z}_{2}$ gauging in the compact model. Retaining the abelian charge before the bisection transition reproduces the full index-four Jacobi numerator of the split fibration. The sextic and octic indices arise from different finite quotients of one parent theory, while the quintic trace contains a junction of Wilson lines. We select the finite actions and insertions by comparison with the polar terms and then prove the character identities by modularity. As a check of the conversion to curve counts we use wall-crossing to recover Gopakumar--Vafa invariants through genus 111. Geometric transitions relate the field contents of the four strings. We also discuss the constraints from topological modular forms on a spectator $E_8$ factor.",
-      "authors": [
-        "Zhi-Zhen Wang"
-      ],
-      "categories": [
-        "hep-th"
-      ],
-      "primary_category": "hep-th",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41418",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41370",
-      "version": 1,
-      "title": "Complete photonic band gap in silica glass",
-      "abstract": "A complete photonic band gap forbids light propagation in every direction for both polarizations. The lowest refractive index previously found to support such a gap was about 1.55. In a crystal of silica glass (index 1.444) and air, we calculate a complete gap of relative width 0.375% between bands 208 and 209. Reoptimization with 208 bands below the gap yields a verified complete gap at an index as low as 1.3835. A large unit cell takes the place of a high refractive index by allowing many weak Bragg gratings to block propagation in all directions at once.",
-      "authors": [
-        "Hyoseok Park",
-        "Yeonsang Park"
-      ],
-      "categories": [
-        "physics.optics"
-      ],
-      "primary_category": "physics.optics",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41370",
-      "topics": [
-        "optics-optomechanics"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41365",
-      "version": 1,
-      "title": "1d bootstrap is all you need",
-      "abstract": "We use 1d Virasoro bootstrap to isolate seventeen new candidate compact unitary 2d CFTs at ten central charges between $1$ and $1.21$. None of the theories appear to have any Virasoro primary conserved currents. The smallest achieved central charge, $c\\approx 1.1175253$, lies below the smallest known RCFT value above $1$. The discovery algorithm is based on the conjecture that every solution of full Virasoro crossing on a line is the algebra of operators on a conformal boundary condition. Aided heavily by AI models, we perform a systematic search for solutions of truncated mixed-correlator 1d Virasoro crossing. The search isolates individual central charges and determines boundary scaling dimensions and structure constants. We then use disk and annulus sewing to construct the bulk CFT data from the boundary data. The bulk is automatically crossing symmetric and modular invariant to high precision. Although we impose no internal symmetry in the initial bootstrap search, the numerical data allow us to infer the symmetry of each theory, as well as how the theories map to each other under gauging. At the lowest $c$, we find strong evidence for self-duality with Ising fusion rules. We propose two renormalization group flows to this theory from the five-state parafermion and its orbifold at $c=8/7$. We identify candidate lattice realizations for some of the theories. Tensor network renormalization closely reproduces the light operator spectra. We bootstrap hundreds of boundary conditions of the new theories, and use the data to conjecture that the number of elementary boundary conditions with \\(g\\)-function below \\(G\\) in any compact unitary pure Virasoro CFT with $c>1$ satisfies $N(G)\\sim 12π^2 (c-1) G^2$ as $G\\rightarrow\\infty$.",
-      "authors": [
-        "Dalimil Mazáč",
-        "Zechuan Zheng"
-      ],
-      "categories": [
-        "hep-th",
-        "cond-mat.stat-mech"
-      ],
-      "primary_category": "hep-th",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41365",
-      "topics": [
-        "many-body",
-        "stat-mech"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41318",
-      "version": 1,
-      "title": "PCLI: A Progressively Compensated Linear Indexer for Sparse Attention",
-      "abstract": "A linear approximation to a multihead sparse attention indexer reduces the cost of screening a long prefix, but any key discarded during screening is lost to the final scorer. We propose a Progressively Compensated Linear Indexer (PCLI) that estimates head activation rates on earlier candidates. Its progressive variant (PCLI$^\\dagger$) restores nonlinear terms in order of their estimated contribution to pairwise score differences. Delaying some terms until the candidate pool shrinks allows more keys to receive full scores. In fixed-trajectory prefill replay on GLM-5.3, dividing the same heads into two rounds at equal index work reduces relative attention output error on all 156 inputs. Mean error falls by 8.57% on prompts and 7.49% on agent histories. On DeepSeek-V3.2, the initial scan accounts for most missed keys on LongBench v2. Widening the first pool from 24,576 to 32,768 keys gives lower error with fewer index products than forcing eight heads in each round at the smaller width.",
-      "authors": [
-        "Gramsci Li",
-        "Heng Xu",
-        "Lele Yang",
-        "Zhu Meng",
-        "Fei Su",
-        "Zhicheng Zhao"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41318",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41293",
-      "version": 1,
-      "title": "WorldGPT: Geometry-Grounded Video Synthesis with Revisit Consistency and Input Fidelity",
-      "abstract": "Executable 3D worlds provide a controllable interface for video synthesis, with scene programs specifying geometry, motion, and camera trajectories. Translating these specifications into realistic videos requires preserving fine input structures and maintaining previously generated appearance across scene revisits. We present WorldGPT, a geometry-grounded video synthesis framework, together with a dataset suite for learning and evaluating both capabilities. The suite contains over 24K examples spanning text preservation, hand preservation, and appearance consistency. It combines rendered scenes with real hand videos, providing paired guidance and target videos, region annotations, aligned text-editing pairs, and paired trajectories through static and dynamic worlds. WorldGPT strengthens text and hand preservation through region-aware flow-matching supervision, emphasizing small but structurally important regions. For revisit consistency, geometry-addressed appearance memory uses known geometry and persistent surface correspondences to align historical appearance with target views. Validity filtering ensures reliable appearance reuse, without requiring geometry re-estimation from generated images. WorldGPT also supports local text and object editing through scene controls and appearance memory. Compared with the original Wan control model, WorldGPT improves hand keypoint PCK and text exact-match accuracy by 21.27 and 10.35 percentage points, respectively, and reduces cross-segment RGB mean absolute error by 64.9\\% on static scenes and 62.0\\% on dynamic scenes.",
-      "authors": [
-        "Man Jiang",
-        "Zhenshan Tan",
-        "Jialin Guan",
-        "Deyi Ji",
-        "Qi Zhu",
-        "Tianrun Chen",
-        "Lanyun Zhu",
-        "Xingyu Zhu",
-        "Xianyi Chen",
-        "Qi Cui",
-        "Cheng Chen",
-        "Yi Tan",
-        "Yanbin Hao"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41293",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41252",
-      "version": 1,
-      "title": "Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models",
-      "abstract": "Geospatial foundation models (GFMs) capture different aspects of Earth observation data, yet fusing them is fragile: a poorly chosen strategy can perform worse than a single model. We treat every layer of every frozen GFM as one pool of candidate members and propose Mixture of Earths (MoEarths), a framework in which the downstream task decides which members to fuse and how many, by ranking members with the task's labels and choosing their number on validation. We compare its task-driven instances with fixed fusion and with selection by predefined rules or representation similarity, on Tessera, CopernicusFM and DINOv3-SAT, five GEO-Bench-2 tasks and a linear probe. The only family whose methods is not outperformed beyond seed noise by any single-model or concatenation baseline is the task-driven selection. Its best instance, a top-k router with learned gates, improves on it by up to 7.6 mIoU over the best single layer chosen on validation, matches or exceeds every single-model and concatenation baseline on all five tasks, and keeps only the dominant model when one suffices.",
-      "authors": [
-        "Georgios Athanasiou",
-        "Carmen Oliver Huidobro",
-        "Christian Lange",
-        "Choukouriyah Arinloye",
-        "Ioannis Papoutsis",
-        "Oscar J Pellicier",
-        "Gustau Camps Valls",
-        "Shruti Nath",
-        "Nikolaos Ioannis Bountos",
-        "Kai Hendrik Cohrs"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41252",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41251",
-      "version": 1,
-      "title": "Depth Separation and Sharp Approximation Bounds under Product Distributions",
-      "abstract": "We determine the minimum support radius for exponential depth separation between depth-two and depth-three ReLU networks under product distributions, with no restrictions on the weights of the shallow network. For globally $1$-Lipschitz targets taking values in $[0,1]$ and fixed small approximation error, the optimal radius is $Θ(\\sqrt d)$ over product distributions and $Θ(d)$ over uniform cubes. We construct a depth-three ReLU network of width $O(d^2)$ on $[-18,18]^d$ for which polynomial shallow width suffices under uniform sampling, whereas exponential width is necessary under a different product distribution on the same cube. On a uniform cube of radius $O(d)$, we obtain an exponential separation with a linear-width target against sums of arbitrary square-integrable ridge functions. For all sufficiently small root mean squared errors $\\varepsilon>0$, we characterize the worst-case shallow width needed to approximate bounded Lipschitz functions under product distributions across all dimensions and support radii. The resulting upper bound establishes the optimality of the $Θ(\\sqrt d)$ separation radius. We obtain matching complexity exponents for minimax regression, even when the independent coordinate system is unknown.",
-      "authors": [
-        "Zetong Zhu",
-        "Jiankang Ren"
-      ],
-      "categories": [
-        "cs.CC"
-      ],
-      "primary_category": "cs.CC",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41251",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41226",
-      "version": 1,
-      "title": "Perfect matchings in vertex-deleted graphs: finite bases and extremal growth",
-      "abstract": "Lovász asked whether graphs in which each of $t$ prescribed vertex deletions leaves a perfect matching have a finite basis, and whether the same property can be preserved in a conformal subgraph of bounded cyclomatic number. We prove both conjectures. Both are equivalent to bounding the number of vertices of degree at least three in a minimal support. A nine-vertex graph disproves the specific bound proposed by Lovász and Plummer. We determine the exact relations between the three extremal functions for three deletion sets of size $s$. Let $h$ be the optimal cyclomatic-number bound. The maximum number of vertices of degree at least three in a minimal support is $2h+3s-2$. When the fixed vertices are precisely the union of the deletion sets, the maximum order of a basis graph is $2h+9s-2$. One graph attains all three extrema. The same relations hold for bipartite graphs. For each fixed $t\\ge3$, all six functions grow as $s^{α+o(1)}$. We characterize $α$ using three uniquely restricted matchings in a bipartite graph and prove $\\log_2 5\\leα\\le3$. We give explicit bounds for minimal supports and basis graphs and apply them to matching-mimicking networks.",
-      "authors": [
-        "Xiaoling He",
-        "Fuliang Lu",
-        "Heping Zhang",
-        "Yaxian Zhang"
-      ],
-      "categories": [
-        "math.CO"
-      ],
-      "primary_category": "math.CO",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41226",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41211",
-      "version": 1,
-      "title": "Who Promised What? Role Binding in Three-Bit Messages",
-      "abstract": "Binding roles and attributes to entities is central to language understanding. A natural way to test whether a representation preserves these relations is to ask who did what. But does success on such questions imply that the representation also tracks changes in the underlying role structure? We study this question in a controlled communication task where a sender compresses three replies into a three-bit message. Readers reliably answer questions about roles with a single holder, yet the message reveals nothing about whether another role has disappeared. The sender can detect when two participants share a role, but it spontaneously learns a one-to-one assignment that conceals this change under uniform random ordering. We derive tight bounds on the trade-off between preserving existing answers and signaling such changes, and show how the text helps the sender decide which answers to protect. Readers can thus recover individual role bindings from a message that gives no indication that the role structure has changed.",
-      "authors": [
-        "Zhiyang Niu",
-        "Shirong Cai",
-        "Weinan Zhang",
-        "Shuhan Qi",
-        "Jiajia Zhang"
-      ],
-      "categories": [
-        "cs.CL"
-      ],
-      "primary_category": "cs.CL",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41211",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41206",
-      "version": 1,
-      "title": "Right Rows, Wrong Rule? Testing Text-to-SQL Filters by Recombining Observed Values",
-      "abstract": "Program execution is widely used to evaluate how well models translate natural language into code. In text-to-SQL, however, two queries can return the same answer and select exactly the same rows on a given table while applying different rules. How much additional evidence would establish that the rules agree? For conjunctions of column intervals, we derive the minimum number of extra rows needed to certify agreement on all recombinations of observed column values and construct a test set of that size. A test row can expose an omitted condition only if it violates that condition alone. For WikiSQL questions with at least one qualifying recombination, adding at most ten rows per question reveals 348 filter errors invisible on the original tables. When we change how a parser links numbers to columns, answer accuracy understates the improvement, rising only half as much as filter agreement across recombinations. A benchmark tests a linguistic distinction only to the extent that its data make that distinction matter to the result.",
-      "authors": [
-        "Zhiyang Niu",
-        "Shirong Cai",
-        "Weinan Zhang",
-        "Shuhan Qi",
-        "Jiajia Zhang"
-      ],
-      "categories": [
-        "cs.CL"
-      ],
-      "primary_category": "cs.CL",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41206",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41088",
-      "version": 1,
-      "title": "FlowStencil: Accelerating Stencil Computation on Arm SME via Lifetime-Aware Accumulation",
-      "abstract": "Stencil computation is a common iterative regular-grid pattern in scientific simulation and general-purpose parallel computing, with applications ranging from bioinformatics and climate modeling to image processing. Modern processors use vector and matrix units to expose parallelism in stencil kernels. However, existing matrix-based mappings generally do not support matrix execution for one-dimensional stencils, while matrix-register utilization depends strongly on the stencil shape. For every fixed output block, these mappings pay startup and retirement costs on top of boundary handling, which together can limit overall performance. This paper proposes FlowStencil, a novel matrix-unit execution method for stencils on Arm Scalable Matrix Extension (SME). FlowStencil organizes stencil execution around output lifetimes through a rolling-accumulation scheme. Within this scheme, it reconstructs the spatial layout to match SME outer-product computation, thereby reducing data reorganization overhead. Also, algebraic temporal fusion is integrated into rolling execution to reduce intermediate-grid loads and stores. Furthermore, FlowStencil extends the utilization of matrix units to one-dimensional stencils, which few approaches have explored. On the evaluated Arm SME platform, FlowStencil achieves speedups of up to $12.98\\times$ over an auto-vectorized implementation and $2.29\\times$ on average over state-of-the-art stencil methods.",
-      "authors": [
-        "Hualun Zhu",
-        "Hang Cao",
-        "Chenyang Huang",
-        "Qinghua Yu",
-        "Yi He"
-      ],
-      "categories": [
-        "cs.DC"
-      ],
-      "primary_category": "cs.DC",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41088",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40984",
-      "version": 1,
-      "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
-      "abstract": "Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion generators shift defect modes, while downstream applications change evaluation rules. Prompt-driven workflows stay bounded by frozen multimodal LLM (MLLM) perception and bloat into scaffolds. Per-criterion reward models incur steep labeling costs and turn obsolete as label systems change. We present OneCritic, a self-evolving evaluation system built around a bidirectional harness-RL flywheel. On the harness side, OneCritic replaces monolithic judging with agentic context extraction, partition routing, global temporal recall, tool-augmented verification, and policy-decoupled adjudication over one auditable evidence format. Separating runtime-enforced orchestration from editable knowledge enables dual-sandbox controlled recursive self-improvement (RSI) to evolve topology, tools, and boundaries via first-failing-step attribution. On the RL side, unified verifiable RL via evidence-set matching counters reward hacking and long-horizon gradient noise: joint semantic and spatio-temporal verification rejects right verdicts backed by drifted evidence, and group-relative optimization from frozen shared-anchor prefixes focuses gradients on recall and verification. Co-evolution is asymmetric: Cycle 1 RSI adds defensive clauses, tools, and few-shot scaffolds under frozen backbones, whereas once RL internalizes defect perception and decision boundaries, Cycle 2 reverses RSI to streamline prompts, prune calls, and cut token usage. Across 21 production visual and audio criteria, OneCritic narrows cross-backbone gaps without training, lifts our foundation model past closed frontier backbones on seven RL-trained visual criteria, and runs at scale in KlingAI's data and evaluation pipelines.",
-      "authors": [
-        "Kai Cheng",
-        "Hongyi Fu",
-        "Bin Wen",
-        "Haonan Fan",
-        "Changyi Liu",
-        "Zeyu Wang",
-        "Xuanyu Zheng",
-        "Tingting Gao"
-      ],
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40984",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40950",
-      "version": 1,
-      "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
-      "abstract": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring this real-world knowledge without causing imbalanced learning or capability degradation remains a critical challenge. We introduce SIFT-4D, a reinforcement learning framework for selective knowledge transfer from real-world videos. SIFT-4D combines motion-aware filtering and supervision with a lightweight policy that dynamically adjusts the contribution of real-world data during training. Guided by a validation-based reward, this policy closes the loop between model performance and data utilization, enabling the transfer process to adapt to the model's evolving learning needs. Compared to state-of-the-art methods, our approach reduces the end-point error (EPE) in world-coordinate tracking by 47.6% on real-world Stereo4D videos and 12.1% on WorldTrack, while also achieving competitive performance in camera pose estimation for dynamic scenes and 3D reconstruction of static scenes. The project page is available at https://zhengxunzhi.github.io/sift4d/.",
-      "authors": [
-        "Xunzhi Zheng",
-        "Dan Xu"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40950",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40937",
-      "version": 1,
-      "title": "Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design",
-      "abstract": "Aircraft conceptual design requires deriving a consistent set of design variables from partly qualitative stakeholder requirements. Existing sizing and multidisciplinary design frameworks generally assume that this derivation is complete, leaving the process insufficiently structured and difficult to trace. This study presents a large language model (LLM) multi-agent framework employing the house of quality (HoQ) to explicitly assess requirement-to-design relationships and prioritize design decisions. The framework integrates an aircraft reference library and engineering knowledge retrieved from a knowledge graph (KG) to sequentially determine quantitative design variables. An anonymized leave-one-out cross-validation protocol with aircraft-family exclusion is adopted to mitigate information leakage without requiring control over LLM pretraining. Evaluations cover in-distribution (ID) business jets, commercial and military transports, and out-of-distribution (OOD) unmanned aircraft. Under ID conditions, the framework achieves a median prediction error of 9.6%, outperforming Raymer based methods and remaining competitive with the data driven method. Under OOD conditions, the framework achieves a median prediction error of 43%, compared with 102% for the data driven method. Its relative advantages become more apparent when suitable reference aircraft are scarce or underlying design relationships differ. Ablation studies highlight the complementary roles of individual components, with the HoQ supporting prediction completeness and KG retrieval enhancing engineering design reasoning. Evaluations using commercial LLMs demonstrate applicability across different models. The framework establishes a systematic, traceable, and repeatable design procedure for translating stakeholder requirements into aircraft design specifications with reduced reliance on manual engineering effort.",
-      "authors": [
-        "Jinsu Ra",
-        "Sunwoong Yang",
-        "Namwoo Kang"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40937",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40919",
-      "version": 1,
-      "title": "The James constant and a Liouville theorem for the Navier-Stokes equations",
-      "abstract": "We use the James constant to quantify angular cancellation in the Navier-Stokes nonlinearity and establish two classes of Liouville criteria without assuming axisymmetry. Following Gao and Lau [2], the James constant of a Banach space $X$ is defined by $$ J(X)=\\sup _{\\|x\\|=\\|y\\|=1} \\min \\{\\|x+y\\|,\\|x-y\\|\\} . $$ Motivated by the duality results in [7,8], we associate normed planes with angular fluctuations and the full velocity field. Let $u$ be a bounded weak solution of the three-dimensional Navier-Stokes equations on $\\mathbb{R}^3 \\times(-\\infty, 0)$ with viscosity $v>0$ satisfying $|u| \\leq C / r$, where $r$ denotes the distance to a fixed axis. We prove that $u \\equiv$ 0 if, for some integer $N \\geq \\max \\{66,2+2 C / v\\}$, almost every circle with nonzero fluctuation satisfies $$ J\\left(X_{u, π/ N}\\right)=J\\left(X_{u, π/ N}^*\\right)>2 \\cos \\fracπ{2 N} . $$ In particular, equivariance under a single rotation through $π/ N$ suffices. In the axisymmetric case, this criterion reduces to the Liouville theorem of Koch, Nadirashvili, Seregin and Šverák [1, Theorem 5.3]. The threshold is sharp for the angular Fourier estimate. Without any decay assumption, we also prove vanishing if almost every nonzero circular profile $U$ of the full velocity admits a real $N \\geq \\max \\left\\{66,2+7 r\\|U\\|_{\\infty} /(5 v)\\right\\}$ with $J\\left(\\widetilde{X}_{u, π/ N}\\right) \\geq \\sqrt{3}$. This proof is independent of the axisymmetric theorem. Combining Gowers norms with the James constant, we control the projected quadratic stress for arbitrarily many consecutive harmonics. If the energy-normalized mixed box norm is maximal on almost every nonzero circle, then $J\\left(\\widetilde{X}_{u, h}\\right)=\\sqrt{3-\\cos h}$ there for every $h$.",
-      "authors": [
-        "Qi Liu"
-      ],
-      "categories": [
-        "math.FA"
-      ],
-      "primary_category": "math.FA",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40919",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40904",
-      "version": 1,
-      "title": "On simultaneous inhomogeneous Diophantine approximation with moving targets",
-      "abstract": "Let $Γ\\subset\\Qbar^\\times$ be a finitely generated group, let $α_1,\\dots,α_r,β_1,\\dots,β_r$ be algebraic numbers and let $\\varepsilon>0$. We study the system \\[ 0<|α_j qu+β_j-p_j|<H(u)^{-\\varepsilon}\\,|q|^{-d/r-\\varepsilon}\\qquad(1\\le j\\le r) \\] in $(u,q,p_1,\\dots,p_r)\\inΓ\\times\\Z^{r+1}$, where $d=[\\Q(u):\\Q]$ and $H$ is the absolute Weil height. For $r=1$, finiteness was proved by Kumar under additional assumptions. We show by explicit examples that for every $r\\ge 2$ the system may have infinitely many solutions, even when $1,α_1,\\dots,α_r$ and $1,β_1,\\dots,β_r$ are both linearly independent over $\\Q$. We prove finiteness when $1,β_1,\\dots,β_r$ are linearly independent over an explicit number field, and, for $r=1$, as soon as $β_1\\notin\\Q$, which removes the condition $|α_1qu|>1$ from Kumar's theorem; for $Γ\\subset\\Q^\\times$ we determine the obstructions exactly. In the theorem of Corvaja and Zannier on approximation with moving targets, we replace the condition $|δqu|>1$ by the sharp condition $p\\neq0$, and we show that the pseudo-Pisot condition can be dropped at the price of a factor $\\min\\{1,|δu|^{-(d-1)}\\}$, which is optimal for $d=2$. As applications, $\\prod_{n\\ge1}\\lfloorα^{a_n}\\rfloor/α^{a_n}$ is transcendental for every real algebraic $α>1$, Pisot numbers included, whenever $α^{a_n}\\notin\\Z$ for infinitely many $n$ and $\\limsup_n a_{n+1}/(a_1+\\dots+a_n)>[\\Q(α):\\Q]$; this is sharp for quadratic units, and the threshold drops to $1$ under natural further conditions. We also obtain a transcendence criterion for products with rational factors, with an application to products with integer multipliers for every real algebraic base, and a transcendence criterion for several Cantor series at once.",
-      "authors": [
-        "Oais Ahmad Bhat"
-      ],
-      "categories": [
-        "math.NT"
-      ],
-      "primary_category": "math.NT",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40904",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40864",
-      "version": 1,
-      "title": "Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery",
-      "abstract": "Near real-time semantic TDOM (True Digital Orthophoto Map) generation from UAV imagery is crucial for disaster response, demanding active, low-latency processing during image acquisition. We present Semantic-ATDOM, a novel framework that actively generates semantic 2D panoramic maps via integrating online SfM, incremental 3D Gaussian Splatting (3DGS) optimization, and 2D open-vocabulary segmentation. Specifically, we enhance incremental 3D Gaussian optimization with a hierarchical structure, propagating pixel-wise semantic labels from foundation models to 3D Gaussians via reliability-weighted mapping. To address inconsistent cross-view semantic labels, we introduce a multi-view fusion mechanism that incrementally updates semantic states of Gaussians using historical and incoming image contexts. For robust orthographic output, a heuristic strategy eliminates Gaussians with excessive scale and insufficient viewing-direction support. Experiments show that our framework achieves competitive performance compared to state-of-the-art methods on indoor scenes, and consistently outperforms existing approaches in semantic accuracy and per-image latency on large-scale UAV scenes. Project page: https://semantic-atdom.pages.dev/",
-      "authors": [
-        "Wanyun Li",
-        "Zipeng Xu",
-        "Yiwei Xu",
-        "Shiquan Liu",
-        "Yifei Yu",
-        "Tengfei Wang",
-        "Zongqian Zhan",
-        "Xin Wang"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40864",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40760",
-      "version": 1,
-      "title": "From Relativistic Symmetries to Observables at the Planck Scale: An Introduction to LIV and DSR",
-      "abstract": "These lecture notes review the main ideas behind the deformation of relativistic symmetries (the DSR approach), in comparison with Lorentz invariance violation (LIV) scenarios. We develop the formalism from the foundations of special relativity, introduce Planck-scale modifications of the dispersion relation, and discuss two of their most studied phenomenological consequences: threshold anomalies and time delays for astrophysical particles. We also extend the discussion to in-vacuo dispersion in expanding spacetimes. Worked examples and derivations are included throughout.",
-      "authors": [
-        "Giacomo Rosati",
-        "Lehel Csillag",
-        "Lorens F. Niehof",
-        "Pietro Pellecchia",
-        "Alessandro Santoni"
-      ],
-      "categories": [
-        "gr-qc",
-        "hep-th"
-      ],
-      "primary_category": "gr-qc",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40760",
-      "topics": [
-        "astrophysics"
-      ],
-      "doi": "10.22323/1.494.0003",
-      "metadata_source": "arXiv OAI-PMH"
-    },
     {
       "id": "2612.45394",
       "version": 1,
@@ -32568,287 +32031,6 @@
       "metadata_source": "arXiv OAI-PMH"
     },
     {
-      "id": "2612.41372",
-      "version": 1,
-      "title": "Disease Foundation",
-      "abstract": "Vision-language models (VLMs) for medical imaging are predominantly trained to match images with radiology reports using contrastive learning. However, this objective encourages coarse image-text alignment, while diseases may occupy only a few voxels in a 3D CT scan and a few words in a report. As a result, VLMs often miss diseases. We argue that medical foundation models should instead learn fine-grained disease detection and localization, two core tasks of clinical imaging. We introduce Disease Foundation, a foundation model trained with a new pretraining method that learns disease detection and segmentation directly from radiology reports, without requiring scarce disease segmentation masks. Our new loss functions turn disease descriptions in reports into constraints on disease presence, location, and extent, providing scalable supervision for learning voxel-level alignment between 3D image features and disease language embeddings. Trained on up to 186k 3D CT scans and reports, Disease Foundation surpassed alternative foundation models in disease detection (direct inference) and downstream disease segmentation, classification, and report generation. Disease Foundation surpassed the best alternative foundation model, RADAR (trained on a dataset an order of magnitude bigger than ours), by +6% average AUC in detecting 113 diseases. These results establish Disease Foundation as a state-of-the-art foundation model for abdominal CT and support report-supervised disease segmentation as an effective alternative to standard contrastive pretraining. Open code and model weights: https://github.com/MrGiovanni/DiseaseFoundation",
-      "authors": [
-        "Pedro R. A. S. Bassi",
-        "Szymon Płotka",
-        "Wenxuan Li",
-        "Fabian Ozga",
-        "Ignacy Kolton",
-        "Timing Yang",
-        "Feng Wang",
-        "Arkadiusz Sitek",
-        "Ulas Bagci",
-        "Jiancheng Yang",
-        "Kang Wang",
-        "Yang Yang",
-        "Alan L. Yuille",
-        "Zongwei Zhou"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-27T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41372",
-      "topics": [
-        "medicine"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41291",
-      "version": 1,
-      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-      "abstract": "Coding agents now build playable 3D games over many turns of dialogue, where users add new requirements and revise or withdraw earlier ones. When a feature disappears, the agent may have followed a request to remove it or broken it while adding something else. Testing only the latest request can miss the loss. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. We track when each requirement takes effect, changes or expires. The rules still in force at each saved build determine what to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. We traced the failures in 18 of these 25 builds back through earlier versions: in 17, the defect persisted from the first checkpoint we tested through delivery. None of these replays confirmed a regression. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery.",
-      "authors": [
-        "Yuanhang Xiao",
-        "Weijia Zhang",
-        "Qiyi Wang",
-        "Dongming Zhang",
-        "Zetao Lian",
-        "Ruiqi Chen",
-        "Yuhang Tian",
-        "Haozhe Wang",
-        "Haotian Ren",
-        "Honglin Lin",
-        "Huanxuan Liao",
-        "Zichen Xu",
-        "Xiatao Sun",
-        "Shuo Lu",
-        "Yunyi Yang",
-        "Juanxi Tian",
-        "Runkun Chen",
-        "Liyang Li",
-        "Jianyong Xia",
-        "Guangyue Peng",
-        "Cheng Yang",
-        "Fanjunduo Wei",
-        "Shijie Guo",
-        "Ellis Xu",
-        "Qiuhe Hong",
-        "Yanjie Liang",
-        "Chenxin Li",
-        "Ming Xu",
-        "Shubo Li",
-        "Zequn Xie",
-        "Haoyang Zhang",
-        "Guanyu Jiang",
-        "Qiliang Liang",
-        "Shuwen Xu",
-        "Haodong Li",
-        "Zhenheng Tang",
-        "Yanjun Zhao",
-        "Hao Wang",
-        "Bo Yue",
-        "Xianpan Zhou",
-        "Dubing Chen",
-        "Zihan Wang",
-        "Weijie Wang",
-        "Pyuyi Chufeng Huang",
-        "Yifan Zhou",
-        "Hongbo Wang",
-        "Tianfu Wang",
-        "Hongshan Lin",
-        "Junwei He",
-        "Jianye Pang",
-        "Junyi Zhu",
-        "Yunhao Zhuang",
-        "Zenghao Guan",
-        "Wei Feng",
-        "Chunji Lv",
-        "Songhan Zuo",
-        "Xinyi Huang",
-        "Yuchen Li",
-        "Xiuyuan Zhu",
-        "Zihao Ji",
-        "Muzhen Cai",
-        "Siyuan Liang",
-        "Yuan Liu",
-        "Hao Wang",
-        "Haoning Xu",
-        "Xuanyi Liu",
-        "Junlong Li",
-        "Wenkui Yang",
-        "Yuzhe Zhang",
-        "Liyang Gao",
-        "Quan He",
-        "Siyuan Qiu",
-        "Juntao Li",
-        "Yupu Wang",
-        "Meng Liu",
-        "Ziyi Guo",
-        "Dehan Li",
-        "Jun Feng",
-        "Xiao Cui",
-        "Chenyue Wang",
-        "Junhao Shi",
-        "Bizhe Bai",
-        "Dongyang Chen",
-        "Jialin Zhang",
-        "Yuzheng Xu",
-        "Yifan Jiang",
-        "Jiehang Zhong",
-        "Diandian Zhang",
-        "Donghao Zhou",
-        "Yanzhe Liang",
-        "Chen Huang",
-        "Yucong Sun",
-        "Haojie Hu",
-        "Youxin Jiang"
-      ],
-      "categories": [
-        "cs.SE",
-        "cs.AI"
-      ],
-      "primary_category": "cs.SE",
-      "published": "2026-12-27T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41291",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41210",
-      "version": 1,
-      "title": "The Candidate Neutron-Star Companion to the sdB Star PG 0812+482: Gaia DR4 Constraints and Evolutionary Origin",
-      "abstract": "PG 0812+482 is a pulsating hot subdwarf B (sdB) star in a wide, near-circular Gaia DR4 astrometric orbit ($P = 1003.89 \\pm 5.27\\,\\mathrm{d}$, $e < 0.107$). Combining the DR4 orbit and bias-corrected parallax with broadband optical--mid-infrared photometry yields a high astrometric mass function ($f_{\\mathrm{ast}} = 0.826^{+0.107}_{-0.091}\\,M_\\odot$) and an sdB radius of $R_1 = 0.1994^{+0.0084}_{-0.0078}\\,R_\\odot$ from the spectral energy distribution (SED). The SED shows no infrared excess, ruling out single or multiple main-sequence stars massive enough to account for the dynamical mass and pointing to a compact companion. Across published surface gravities ($\\log g = 5.13$--$5.50$), the median companion mass spans $M_2 = 1.14$--$1.44\\,M_\\odot$. Core helium burning disfavors the lowest gravities, and the stable Roche-lobe overflow (RLOF) core-mass--period relation at $1004\\,\\mathrm{d}$ points to the highest scale ($\\log g = 5.50$), giving $M_1 = 0.459^{+0.067}_{-0.058}\\,M_\\odot$ and $M_2 = 1.439^{+0.171}_{-0.148}\\,M_\\odot$ at the canonical neutron-star mass. MESA models reproduce the observed sdB parameters, surface helium, and orbit through stable RLOF from a ${\\sim}1.9$--$2.0\\,M_\\odot$ donor followed by a post-detachment helium flash, making PG 0812+482 a promising wide sdB+neutron-star candidate. An ultramassive (${\\sim}1.35\\,M_\\odot$) white dwarf remains allowed within $1σ$, although omitting the tentative DR4 parallax-bias correction would raise $M_2$ further. High-S/N blue-optical spectroscopy and targeted radial-velocity monitoring can resolve both the gravity scale and the parallax zero point.",
-      "authors": [
-        "You Wu",
-        "Jiao Li",
-        "Hai-Liang Chen",
-        "Changqing Luo",
-        "Chao Liu"
-      ],
-      "categories": [
-        "astro-ph.SR",
-        "astro-ph.GA"
-      ],
-      "primary_category": "astro-ph.SR",
-      "published": "2026-12-27T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41210",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41031",
-      "version": 1,
-      "title": "Bringing Back State to State-Space Models",
-      "abstract": "The state of linear diagonal state-space models (SSMs) is called an illusion because, with parallel training and a fixed depth, they cannot track the state of a non-solvable group. The Parallelized Hierarchical Connectome (PHC) framework gives any diagonal SSM a connectome in a Multi-Transmission Loop. With a synaptic delay, finitely many iterations make parallel training exactly equivalent to serial deployment of the same weights. In seven of eight architectures, PHC models with one layer learn the word problem of A5 and extrapolate to 2-32 times the training length, which multilayer base models and transformers do not. On local A5, the same models reach 64 times, where base models need several layers and transformers still fail. On real data every PHC model has a lower rotation error on quadrotor flight and a higher Matthews correlation coefficient in gene finding than its base model. Overall, the PHC framework brings state back to diagonal SSMs while keeping the parallel scan.",
-      "authors": [
-        "Po-Han Chiang"
-      ],
-      "categories": [
-        "q-bio.NC"
-      ],
-      "primary_category": "q-bio.NC",
-      "published": "2026-12-27T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41031",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40929",
-      "version": 1,
-      "title": "Classification of Fano Manifolds with Nef Tangent Bundle",
-      "abstract": "We prove the Campana-Peternell conjecture that every smooth complex Fano manifold with nef tangent bundle is rational homogeneous. When the Picard number is one, we study the variety of minimal rational curves through a general point. We obtain a dimension bound by estimating the same jet of an iterated bracket along the fibres of the two projections of the universal family. The quantum product on the evaluation fibre restricts the classes obtained by integration along minimal curves. For the two smallest index differences, we use the last nonzero power of a nilpotent lift to prove a nonvanishing result for a four-point tensor. When the Picard number is at least two, we apply induction on dimension to the bases and fibres of contractions.",
-      "authors": [
-        "Tianshu Jiang",
-        "Jiayu Li"
-      ],
-      "categories": [
-        "math.AG"
-      ],
-      "primary_category": "math.AG",
-      "published": "2026-12-27T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40929",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40872",
-      "version": 1,
-      "title": "On geometric realization of Lusztig's symmetries",
-      "abstract": "With the categorical $\\mathfrak{g}$-action on localized mixed Hodge modules on quivers, one can define the derived equivalences via Rickard complexes. On the other hand, Lusztig's symmetries can be realized by geometric BGP reflections. We establish the relation between these two constructions.",
-      "authors": [
-        "Yixin Lan"
-      ],
-      "categories": [
-        "math.RT"
-      ],
-      "primary_category": "math.RT",
-      "published": "2026-12-27T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40872",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40775",
-      "version": 1,
-      "title": "The Coefficient Ring of the Universal Buchstaber Formal Group Law: Module Structure and Landweber Exactness",
-      "abstract": "Let $Λ_B$ be the classifying ring of the universal Buchstaber formal group law $F_B$, and let $\\overlineΛ_B := Λ_B / Λ_B^{\\mathrm{tors}}$ be its torsion-free quotient modulo the $2$-torsion ideal. Using the formulas of Buchstaber--Bunkova and Buchstaber--Ustinov, we show that $F_B$ is strictly isomorphic over $\\overlineΛ_B$ itself (without inverting $2$) to the formal group law of an integral Weierstrass elliptic curve $E_W$ with discriminant $Δ_W \\in \\overlineΛ_B^{-24}$. Our main structural result establishes freeness of $\\overlineΛ_B$ over polynomial subrings at every prime: $\\overlineΛ_B \\otimes \\mathbb{Z}_{(2)}$ is a free $\\mathbb{Z}_{(2)}[α_1, β_2, α_3]$-module, while for every odd prime $p \\ge 3$, $\\overlineΛ_B \\otimes \\mathbb{Z}_{(p)}$ is a free $\\mathbb{Z}_{(p)}[a, d, b]$-module, implying globally that $\\overlineΛ_B[1/2]$ is a free $\\mathbb{Z}[1/2][a, d, b]$-module. As a consequence, $F_B$ is Landweber exact integrally over $\\overlineΛ_B[Δ_W^{-1}]$ at all primes $p \\ge 2$. After inverting $2$, this yields a natural isomorphism of multiplicative cohomology theories $MU^*(-) \\otimes_{MU^*} Λ_B[1/2, Δ^{-1}] \\xrightarrow{\\sim} MU^*_Σ(-)[1/2, Δ^{-1}]$ on finite CW complexes, together with an explicit additive splitting into shifted copies of the elliptic theory over $\\mathbb{Z}[1/2][a, d, b, Δ^{-1}]$.",
-      "authors": [
-        "Malkhaz Bakuradze"
-      ],
-      "categories": [
-        "math.AT"
-      ],
-      "primary_category": "math.AT",
-      "published": "2026-12-27T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40775",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40728",
-      "version": 1,
-      "title": "Group Advantage-Invariance Policy Optimization",
-      "abstract": "Reinforcement learning with verifiable rewards (RLVR) has driven strong gains on tasks with deterministic verifiers or rule-based rubrics, yet optimizing verifiable rewards alone often degrades overall user experience (UX) and conversational naturalness. Since qualities like UX cannot be measured by discrete rubrics, they are typically modeled with continuous scores from a preference reward model (PRM). Combining discrete and continuous rewards is therefore essential in post-training, but symmetric reward aggregation often allows preference signals to interfere with verifier learning. We show that beyond variance imbalance under direct reward summation, even independently normalized rewards suffer from rollout-level sign inversions---an effect that intensifies as rising pass rates shrink positive verifier advantages during training. We propose Group Advantage-Invariance Policy Optimization(GAIPO), a hierarchical credit-assignment algorithm where the primary discrete verifier determines the update sign while the continuous preference reward scales advantage magnitude without reversing that sign. Instantiated across coupled additive, decoupled, and soft bounded settings on GLM-4.5-Air and Qwen3-32B, GAIPO prevents rollout-level sign inversions, substantially mitigates verifier suppression, and consistently improves both verifiable accuracy and pairwise UX win rates across five controlled instruction-following benchmarks.",
-      "authors": [
-        "Hao Li",
-        "Tianliang Lv",
-        "Xinran He",
-        "Zhengkun Zhang",
-        "Gangqiang Hu",
-        "Dai Dai",
-        "Ju Huo"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-12-27T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40728",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
       "id": "math/0404366",
       "version": 1,
       "title": "Darboux Polynomials and First Integrals of Natural Polynomial Hamiltonian Systems",
@@ -52077,239 +51259,6 @@
       "metadata_source": "arXiv OAI-PMH"
     },
     {
-      "id": "2612.41445",
-      "version": 1,
-      "title": "Theory and applications of Hardy-space resultants",
-      "abstract": "The classical resultant detects whether two polynomials have a common root. We extend this test to functions in the Hardy space of the unit disk by replacing the Sylvester matrix with a block Toeplitz operator. On each smaller closed disk, the corresponding operator is surjective exactly when the two functions have no common zero. We determine which classical properties carry over and show how to recover common zeros and their multiplicities from matrices of Taylor coefficients. Applications range from detecting repeated eigenvalues to estimating the cost of observing heat flow with a single sensor. Applying the test to the square of a modified zeta function and its derivative gives a criterion equivalent to the Riemann hypothesis.",
-      "authors": [
-        "Henning Wunderlich"
-      ],
-      "categories": [
-        "math.FA",
-        "math.NT",
-        "math.SP"
-      ],
-      "primary_category": "math.FA",
-      "published": "2026-12-26T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41445",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41200",
-      "version": 1,
-      "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
-      "abstract": "Unstructured text is increasingly available in randomized trials but is rarely used in standard analyses, largely because it cannot be directly incorporated into conventional regression models. Motivated by the Brighten Study, which collected baseline text on study motivations, we develop a conformal causal inference framework that leverages text covariates to construct prediction intervals for individual treatment effects in randomized trials with missing outcomes. Text information is incorporated through embeddings or large-language-model-based predictions and is used to improve outcome and outcome missingness modeling. We propose two algorithms: one for individuals with observed treatment and outcome information, and one for individuals with baseline covariates only. Under missingness at random, we derive finite-sample marginal coverage bounds that account for estimation of inverse probability weights and, for the second algorithm, calibration using pseudo-outcomes. In addition, we extend our algorithms and their bounds to nonignorable missingness under conditional location shifts between observed and unobserved outcomes. Simulation studies demonstrate that incorporating text can improve coverage when it helps predict outcome missingness and shorten prediction sets when it provides additional prognostic information, particularly in larger trials. Applications to three randomized trials further illustrate our methods and the distinct roles of outcome and missingness prediction.",
-      "authors": [
-        "Liangbo Lyu",
-        "Tom Hongyi Liu",
-        "Fan Li",
-        "Bingkai Wang"
-      ],
-      "categories": [
-        "stat.ME",
-        "cs.LG",
-        "stat.ML"
-      ],
-      "primary_category": "stat.ME",
-      "published": "2026-12-26T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41200",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41021",
-      "version": 1,
-      "title": "Jantzen filtrations and local Lefschetz theory for quantum loop algebras",
-      "abstract": "We give a geometric realization of the Jantzen filtration on standard modules over quantum loop algebras of arbitrary finite type. The quantum parameter $q$ may be any complex number of infinite multiplicative order. For pairwise distinct deformation slopes, we identify the integral shuffle lattice with the equivariant costalk cohomology of vanishing cycles on quiver moduli spaces. Under this identification the residue form, viewed as a map to the dual lattice, becomes the natural map from the costalk to the stalk. For generic slopes, the correspondence action and local hard Lefschetz theorem give semisimple Jantzen layers and determine the graded multiplicities of their simple constituents. We compute the maximal order of a representative of each prescribed class in a quotient of a layer. This proves Negut's composition-series and purity conjectures and identifies the intrinsic shuffle characters with the canonical refined characters. For distinct slopes we characterize purity by a finite set of local Lefschetz conditions.In type $A_1$ we exhibit irreducible hypersurfaces of arbitrarily large degree on which both purity and semisimplicity fail.",
-      "authors": [
-        "Haibo Chen",
-        "Yucai Su",
-        "Ying Xu"
-      ],
-      "categories": [
-        "math.QA",
-        "math.AG",
-        "math.RT"
-      ],
-      "primary_category": "math.QA",
-      "published": "2026-12-26T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41021",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40951",
-      "version": 1,
-      "title": "Bi-$p$-Harmonic Submanifolds of Space Forms",
-      "abstract": "We study bi-$p$-harmonic submanifolds of space forms. Starting from the invariant equations satisfied by the canonical inclusion, we show that a pseudo-umbilical bi-$p$-harmonic submanifold with $m\\neq 2p$ has constant mean curvature and is minimal when the ambient curvature $c$ is nonpositive. We also give a necessary condition on the mean curvature of CMC proper bi-$p$-harmonic submanifolds of spheres. For $c\\leq 0$, we prove that a compact submanifold is bi-$p$-harmonic if and only if it is minimal, and that the same equivalence holds for complete non-compact submanifolds under an integrability condition on the mean curvature. This provides a partial answer to a generalized global version of Chen's biharmonic conjecture. Finally, we show that every bi-$p$-harmonic surface in $\\mathbb{R}^3$ is minimal. Motivated by these results, we formulate two conjectures: first, every bi-$p$-harmonic submanifold of a space form $N(c)$ with $c\\leq 0$ is minimal; second, every bi-$p$-harmonic submanifold of the sphere $\\mathbb{S}^n$ has constant mean curvature.",
-      "authors": [
-        "Khadidja Mouffoki",
-        "Ahmed Mohammed Cherif"
-      ],
-      "categories": [
-        "math.DG"
-      ],
-      "primary_category": "math.DG",
-      "published": "2026-12-26T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40951",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40946",
-      "version": 1,
-      "title": "Sea quark content of nucleons: Flavour distribution asymmetry or isospin symmetry breaking?",
-      "abstract": "It is shown that the violation of the Gottfried sum rule could be due to the flavour distribution asymmetry in the sea of nucleons while preserving the isospin symmetry between the proton and the neutron, or alternatively, due to the isospin symmetry breaking between the proton and the neutron while preserving the flavour distribution symmetry in the sea of nucleons. A new sum is suggested to distinguish between the two possible explanations.",
-      "authors": [
-        "Bo-Qiang Ma"
-      ],
-      "categories": [
-        "hep-ph"
-      ],
-      "primary_category": "hep-ph",
-      "published": "2026-12-26T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40946",
-      "topics": [],
-      "doi": "10.1016/0370-2693(92)90311-Q",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40869",
-      "version": 1,
-      "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
-      "abstract": "Full-duplex speech models enable natural voice interaction by listening, speaking, and handling interruptions simultaneously, yet they cannot call external tools or control a live desktop GUI. Conversely, tool and GUI agents expect turn-based prompts, while cascade and foreground--background pipelines struggle with pause timing and cannot reliably halt or redirect actions mid-execution. We introduce DuplexOne, a 9.5B full-duplex multimodal model that unifies continuous speech, live screen observations, tool invocation, and GUI control on a shared real-time timeline... We train the model in three phases: reasoning-augmented agentic SFT for core tool-calling and computer-use capabilities, full-duplex SFT for direct real-time turn-taking and interruption handling, and closed-loop online reinforcement learning on live Ubuntu desktops to directly optimize multi-step execution and real-time decision making from environment feedback. On Full-Duplex-Bench v3 for spoken tool calling, DuplexOne RL surpasses all released open-weight baselines with 55% Pass@1 and 94.8% Tool F1 (within 1pt of DuplexOne SFT at 56% Pass@1 and 96.0% Tool F1), while ranking first among released open-weight models on Full-Duplex-Bench v1.5 overlap discrimination (82.00% overall, exceeding GPT-Live-1 and Gemini 4 Live) and preserving strong turn-taking on Full-Duplex-Bench v1. To evaluate real-time full-duplex computer use, we further construct DuplexCUA-Ubuntu, a bilingual live-Ubuntu desktop benchmark of 834 episodes assessing collaborative agency across hesitations, mid-task interruptions, and background speech. On DuplexCUA-Ubuntu, DuplexOne achieves 56.1% overall success and 55.7% across full-duplex interactions (96.7% retention), surpassing 12B--19B cascade and foreground--background baselines at 2.3--3.9x lower completion latency.",
-      "authors": [
-        "Y. Cheng",
-        "X. Song",
-        "Z. Yang",
-        "K. Yang",
-        "S. Zhang",
-        "J. Pan",
-        "Y. Shi",
-        "Y. Jueluo"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-26T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40869",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40857",
-      "version": 1,
-      "title": "Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction",
-      "abstract": "3D Gaussian Splatting (3DGS) enables real-time novel view synthesis with high fidelity, but existing methods commit to a single primitive type uniformly across the scene, paying its representational cost everywhere regardless of whether local content warrants it. We introduce Adaptive Multi-Primitive Splatting (AMPS), a framework to adaptively reassign splatting primitives across heterogeneous types during training within a unified system. AMPS assigns primitives based on local geometry and appearance, guided by scene-specific signals including specular, depth, visibility, and edge information. Our unified rasterizer renders all primitive types in a single pass, along with heterogeneous densification and an adaptive budget for capacity allocation. We evaluate AMPS using Gaussian, Beta, and Triangle primitives across diverse indoor and outdoor scenes, matching or exceeding state-of-the-art baselines in reconstruction quality with fewer primitives. These results suggest that adaptive heterogeneous composition is primarily a capacity-efficiency mechanism: routing primitives to where they are cost-effective outperforms committing to any single type globally. The project page: https://humansensinglab.github.io/amps/",
-      "authors": [
-        "Stanley Edward",
-        "Alejandro Amat",
-        "Albert Mosella-Montoro",
-        "Francisco Vicente Carrasco",
-        "Fernando De la Torre"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.GR"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-26T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40857",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40840",
-      "version": 1,
-      "title": "Small deviation probabilities and functional limit theorems for reduced critical Galton-Watson processes with possibly infinite variance",
-      "abstract": "We consider a critical Galton-Watson process in which the number of offspring of a particle may have infinite variance. We obtain an asymptotic formula for small deviation probabilities. We prove two functional limit theorems for reduced processes under two-sided restrictions on the population size at the final time. We determine the transition probabilities of the limiting Markov processes. Convergence is established in Skorokhod space with the $J_1$ topology. The results also cover the case of infinite variance when the index of regular variation is $α=1$.",
-      "authors": [
-        "Ya. M. Khusanbaev"
-      ],
-      "categories": [
-        "math.PR"
-      ],
-      "primary_category": "math.PR",
-      "published": "2026-12-26T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40840",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40733",
-      "version": 1,
-      "title": "A Four Martian Years Climatology of the Vertical Properties of Martian Water Ice Clouds with TGO/ACS MIR",
-      "abstract": "We use solar occultation data from the Mid-InfraRed (MIR) channel of the Atmospheric Chemistry Suite (ACS) instrument onboard the ExoMars Trace Gas Orbiter (TGO) to monitor the properties of Martian water ice clouds as a function of altitude over more than four Martian years (MYs), from $L_s$=163° in MY 34 to $L_s$=285° in MY 38. Using a methodology previously developed on a smaller dataset at the beginning of the mission, we retrieve the effective radii of the water ice crystals of the clouds, as well as their extinction, with a vertical resolution of a few kilometers. We showed that the different MYs exhibit the same seasonal and latitudinal variations of the clouds' properties, with the maximum altitude for water ice varying sinusoidally between ~50 km at aphelion ($L_s$~90°) and ~80 km at perihelion ($L_s$~270°). The repeatability of the seasonal pattern highlights the unique impact of the Global Dust Storm (GDS) that occurred in MY 34, and which is the only time when ACS has detected clouds up to 100 km and above, i.e., 20 km higher than the maximum altitude during a regular year. Plus, we observed a variation in the altitude of the clouds over the day during the first half of the year, which depends on the hemisphere. Finally, we compare our results with the predictions of the latest version (6) of the Mars Planetary Climate Model (PCM), which shows a good agreement overall for the altitude of the clouds over MY 35 to MY 37.",
-      "authors": [
-        "Stcherbinine Aurélien",
-        "Petzold Guillaume",
-        "Montmessin Franck",
-        "Vincendon Mathieu",
-        "Wolff Michael",
-        "Baggio Lucio",
-        "Korablev Oleg",
-        "Fedorova Anna",
-        "Trokhimovskiy Alexander",
-        "Lacombe Gaetan"
-      ],
-      "categories": [
-        "astro-ph.EP"
-      ],
-      "primary_category": "astro-ph.EP",
-      "published": "2026-12-26T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40733",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40722",
-      "version": 1,
-      "title": "Symmetry oracles for integer factoring",
-      "abstract": "We study two questions about representing arithmetic symmetries. Which symmetry decisions suffice for integer factoring, and how many vertices does an ordinary graph need to retain a prescribed action? We give deterministic quasipolynomial-time Turing reductions from complete factoring to deciding whether explicit unmarked commutative finite free algebras over $\\mathbb{Z}/N$ admit an automorphism of determinant $-1$, and from splitting a product of two distinct odd primes to determinant-one comparisons of promised-isomorphic finite étale algebras. The time bounds assume unit-cost oracle access. An order-five symmetry test decides whether at least one hidden prime splits in both cubic fields. Converting the arithmetic oracle queries to ordinary graph isomorphism within a quasipolynomial total time budget remains open. For $q\\in\\{3,5\\}$ and $d\\ge2$, the minimum is $2(q^d-1)$ vertices among simple undirected graphs containing the nonzero vectors of $\\mathbb{F}_q^d$ as an invariant set with induced action exactly $\\mathrm{GL}(d,q)$. The restriction map may have an arbitrary kernel. A connected evaluation graph attains the minimum. For every odd prime power $q$ and $d\\ge2$, the same construction realizes the semilinear action $ΓL(d,q)$ on $2(q^d-1)$ vertices. A signed adjacency rank argument yields the lower bound and a weighing matrix at equality. We also prove sharp split-pattern and nonabelian representation bounds and rank bounds for orientation oracles. We used Lean to check the geometric results and the finite oracle models, including explicit bounds on searches and query sizes.",
-      "authors": [
-        "Avah Banerjee"
-      ],
-      "categories": [
-        "math.CO"
-      ],
-      "primary_category": "math.CO",
-      "published": "2026-12-26T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40722",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
       "id": "2612.43082",
       "version": 1,
       "title": "Cost or Coverage: Agent Orchestration under Access Scopes",
@@ -67477,152 +66426,6 @@
       "published_date_precision": "day",
       "updated": "2026-12-29T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.42439",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.41222",
-      "version": 1,
-      "title": "A Counterexample to a Strong Form of the KRW Conjecture",
-      "abstract": "Karchmer, Raz and Wigderson (KRW) asked how close the depth of the composition of two Boolean functions must be to the sum of their depths. We consider the case in which the two functions are the same. Let $D(f)$ denote the minimum depth of a De Morgan formula computing $f$. We exhibit a family of Boolean functions $F$ on $n$ variables for which $D(F) = 2\\log n + O(\\log\\log n)$ and $D(F \\circ F) = 3\\log n + O(\\log\\log n)$. Thus the depth of the composition is asymptotically three quarters of the sum of the two depths. The corresponding minimum numbers of leaves are $n^{2+o(1)}$ for $F$ and $n^{3+o(1)}$ for $F \\circ F$. One of the strongest forms of the KRW conjecture asserts the near-additivity of formula depth under composition. More precisely, it asserts that $D(f \\circ g) \\ge D(f) + D(g) - o(D(f) + D(g))$. Our example disproves this form of the conjecture even for self-composition. After completing this work, we became aware of an independent result by Anthropic (Claude), which establishes a similar counterexample to near-additivity under self-composition. Both constructions use error-correcting codes and expansion.",
-      "authors": [
-        "Ari Karchmer",
-        "Mauricio Karchmer"
-      ],
-      "categories": [
-        "cs.CC"
-      ],
-      "primary_category": "cs.CC",
-      "published": "2026-12-25T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.41222",
-      "topics": [
-        "error-correction"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.39814",
-      "version": 1,
-      "title": "Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP",
-      "abstract": "Population studies of LIGO/Virgo/KAGRA binary black hole (BBH) mergers often use strongly parametrized models that may obscure unexpected features, but the expanded gravitational wave transient catalog (GWTC) now enables flexible, agnostic approaches. Combining Uniform Manifold Approximation and Projection (UMAP) with a clustering algorithm and optimizing the hyperparameters, we find a stable low-dimensional representation of 259 BBH mergers in GWTC-5.0. Two major groups peak at chirp mass $\\mathcal{M}_\\mathrm{chirp}\\simeq 8\\ \\mathrm{M}_\\odot$ and $\\simeq 30 \\ \\mathrm{M}_\\odot$. In addition, we find an intermediate-mass group at $\\mathcal{M}_\\mathrm{chirp} \\simeq 15 \\ \\mathrm{M}_\\odot$ with a broad mass ration distribution (consistent with predictions from stable mass transfer and chemically homogeneous evolution) and a very low-mass group at $\\mathcal{M}_\\mathrm{chirp}\\simeq 6 \\ \\mathrm{M}_\\odot$ (compatible with partial-fallback isolated binaries). We identify three outliers, GW231123_135430, GW241011_233834 and GW241110_124123, separated by their masses or effective inspiral spins. Posterior samples from the low-mass group show a stronger anti-correlation between mass ratio and effective spin $χ_\\mathrm{eff}$ than higher-mass groups. Hierarchical Bayesian inference instead prefers a positive correlation at low masses and an anti-correlation at high masses, which largely cancel in a global fit. The change from the GWTC-3 anti-correlation reflects both the new data and the more flexible mass model. The $χ_\\mathrm{eff}$ distribution broadens toward unequal masses at low and high chirp masses, but narrows at intermediate chirp masses. The UMAP-groups may track a shift from isolated field binary evolution to dynamical formation channels. We demonstrate that UMAP, combined with clustering and hyperparameter optimization, can robustly identify features in the BBH population.",
-      "authors": [
-        "Julius Gassert",
-        "A. J. Amsellem",
-        "I. Magaña Hernandez",
-        "A. Palmese",
-        "B. Poczos"
-      ],
-      "categories": [
-        "astro-ph.HE",
-        "astro-ph.GA"
-      ],
-      "primary_category": "astro-ph.HE",
-      "published": "2026-12-25T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.39814",
-      "topics": [
-        "astrophysics"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40927",
-      "version": 1,
-      "title": "Higher-Order Confidence Intervals for Large Language Model Evaluation",
-      "abstract": "Large language models (LLMs) are routinely evaluated on fixed benchmarks to understand their capabilities. Since LLM outputs are stochastic, standard errors across repeated runs of the full benchmark are often reported to quantify this variation, but they are costly and their coverage error is not quantified. In this paper, we propose Higher-Order Confidence Intervals (HOCI), a principled framework that quantifies how much the mean performance difference between LLMs varies across evaluation runs, at a small fraction of this cost. Concretely, HOCI repeats the evaluation only on a small random subset of benchmark problems and estimates the within-problem variance and skewness to refine the normal approximation with higher-order corrections, yielding simultaneous confidence intervals for these differences. We show that only \\(O(\\sqrt{N})\\) additional evaluations per model suffice to achieve an \\(O(N^{-1})\\) simultaneous coverage deficiency for a fixed confidence level and comparison set, provided that the within-problem variances are bounded away from zero. Extensive experiments on synthetic data and three real-world applications demonstrate that HOCI attains coverage close to the nominal level with narrower confidence intervals than baselines at a matched evaluation budget.",
-      "authors": [
-        "Hongfu Gao",
-        "Yiming Liu",
-        "Wang Zhou"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-12-25T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40927",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40779",
-      "version": 1,
-      "title": "Distribution-Aware Feature Response Explanations",
-      "abstract": "Understanding the predictions of a machine learning model can be critical in areas where accountability and transparency are required. Many techniques aim to explain the predictions of black-box models. One family is that of model-agnostic, post-hoc feature response profiles, which describe how the model output changes with the input features, with well-known techniques such as the partial dependence plot (PDP) or the individual conditional expectation (ICE). However, when features are correlated, PDP evaluates the model on out-of-distribution points, which can make the explanations misleading. This work proposes the local partial dependence plot (l-PDP), a novel technique that uses kernel density estimation to generate a distribution-aware locality. Combined with existing feature response profile techniques, this approach provides more realistic and reliable feature explanations. It avoids some previous limitations such as feature dependence, and enables studying the feature response as a statistical distribution rather than a single summary value. Extensions are also proposed to handle classification tasks and to visualize categorical features for PDP and l-PDP. This paper discusses the theoretical strengths and limitations of PDP and l-PDP. Experiments on simulated and real-world datasets illustrate how the proposed approach improves clarity and reliability over previous methods.",
-      "authors": [
-        "Javier Paris-Uhryn",
-        "Gonzalo Martínez-Muñoz",
-        "Carlos M. Alaíz"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-12-25T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40779",
-      "topics": [
-        "computer-ai"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40441",
-      "version": 1,
-      "title": "Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis",
-      "abstract": "On-policy distillation (OPD) provides feedback on every student-generated token, yet recent work shows that a small fraction can suffice. Why does sparse supervision work? Using distinct teacher-student pairs for mathematical reasoning, code generation, and function calling, we find that dense supervision yields a surprisingly concentrated learning signal. On average, the top 5% of tokens by gradient norm account for over 90% of the net projection, which holds across tasks and training stages. To efficiently identify these tokens, we introduce NormProxy, a lightweight scoring method that requires no per-token backpropagation. With just 1% of tokens per batch, NormProxy rivals full OPD's final performance across all three tasks. Although existing methods score tokens differently, effective selection strategies also tend to favor high-norm tokens and better preserve the full OPD gradient direction, suggesting a shared underlying mechanism. To understand what drives these gains, we decompose each method's AdamW update into components parallel and orthogonal to the full OPD update. Across six selection rules and three tasks, training with the parallel component alone preserves most or all gains, whereas the orthogonal component alone is ineffective or even harmful. Finally, our analysis reveals that high-norm tokens often mark decisions that steer and structure a response.",
-      "authors": [
-        "Yifan He",
-        "Rui Su",
-        "Feng Lv",
-        "Yang Yang",
-        "Guanjun Jiang"
-      ],
-      "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-12-25T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40441",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.40352",
-      "version": 1,
-      "title": "Directed Kernel Regression of Gradient Boosted Decision Tree Margins for Spatiotemporal Forecasting",
-      "abstract": "Gradient Boosted Decision Trees (GBDTs) perform strongly on tabular data but typically assume that observations are independent and any latent structure in the data will be captured by the features. However, this is often inadequate in spatiotemporal contexts since it overlooks predictive information contained in nearby observations in space and time. We propose KERnel Margin Informed Trees (KERMIT-Boost), a spatiotemporal adaptation of Extreme Gradient Boosting (XGBoost). KERMIT-Boost applies kernel weighted local linear regression to the margins of earlier neighbouring observations to produce spatiotemporally informed margin estimates. A symmetric spatial kernel is combined with an asymmetric temporal kernel so that only past observations contribute to each prediction. In practice, the kernels can be interchanged depending on the context. The contribution of the past neighbourhood is adjusted by a credibility ratio based on effective kernel weights. KERMIT-Boost is first applied post-hoc to an ensemble and then incorporated into the boosting objective to influence tree construction directly. A smoothing operator can be constructed from the observation coordinates and kernel weights independent of the margins, so it can be constructed once and reused across boosting rounds. Predictive performance was evaluated across three real-world spatiotemporal case studies with a focus on pest and disease applications, including forecasting COVID-19 deaths in Europe, fruit fly count in Australia, and spur-throated locust (Austracris guttulosa) presence in Australia. The proposed method improved predictive performance relative to XGBoost for all datasets.",
-      "authors": [
-        "Ethan K. Waters",
-        "Kerrie Mengersen",
-        "Mahdi Abolghasemi",
-        "Ky L. Mathews",
-        "Kate Helmstedt"
-      ],
-      "categories": [
-        "cs.LG",
-        "stat.ML"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-12-25T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.40352",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
@@ -83296,6 +82099,1103 @@
       "updated": "2026-12-29T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.38705",
       "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42150",
+      "version": 1,
+      "title": "Assessing Implicit Gender and Racial Biases Towards Professions in Large Language Models: An Empirical Investigation",
+      "abstract": "This study introduces a novel evaluation framework, distinct from prior methods that mostly use prompts in structured scenarios, to uncover implicit gender stereotypes and name-based racial associations exhibited by large language models (LLMs) when portraying professions. Our approach leverages free-form storytelling: we prompt LLMs to generate characters across various occupations, then infer gender from protagonist names and estimate name-based racial associations using established demographic-inference procedures. Because race cannot be reliably inferred from names at the individual level, the racial categories we report are probabilistic name-demographic associations in the U.S. context. Across 11 prominent LLMs, we find a consistent overrepresentation of female protagonists in most occupations. Complementary within-family ablations on OLMo 3 and Llama 3.2 pretraining/post-training checkpoints indicate that post-training alignment is a plausible contributor to this shift, although pretraining data, prompt framing, and broader societal feedback loops may also play a role. Despite this, when ranking occupations from most female-associated to most male-associated based on the models' output, the resulting order still closely aligns with human stereotypes. In addition, we find that generated protagonist names are predominantly associated with white, non-Hispanic demographic cues across most professions, and the per-occupation ordering implied by these name-based cues correlates only weakly with U.S. labor statistics. These findings highlight the importance of mitigation measures that go beyond surface-level demographic rebalancing for both gender representation and name-based racial cues.",
+      "authors": [
+        "Evan Chen",
+        "Run-Jun Zhan",
+        "Yan-Bai Lin",
+        "Hung-Han Wu",
+        "Hung-Hsuan Chen"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42150",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42151",
+      "version": 1,
+      "title": "The CARMENES search for exoplanets around M dwarfs. Two planets orbiting the M dwarf TOI-2285 that probe the radius valley",
+      "abstract": "Building a sample of planets with measured masses and radii is key to understanding the planetary population at the boundary between super-Earths and mini-Neptunes. Our goal is to constrain the masses of the two exoplanet candidates orbiting the M dwarf TOI-2285, which were previously validated using data from the TESS space mission. We obtained high-resolution spectroscopy with the CARMENES spectrograph, complemented by contemporaneous photometry from the Telescopi Joan Oró, for a total span of about 600 days of observations. Precise radial velocities and activity indicators were extracted, analysed, and combined with archival data using a correlated noise model in the Gaussian Processes framework. The radial velocity signals of TOI-2285 b and c, with orbital periods of 13.64 and 9.67 days and radii of 1.7 and 1.5 Re, are not significantly detected. However, the new measurements allow us to determine more precise system parameters and result in upper limits to the masses (<3.3 and <3.8 Me with 99.7 \\% confidence) and densities (<3.8 and <9.3 g/cm3 with 99.7 \\% confidence) of the planets. TOI-2285 b is located in the middle of the radius valley, has a density below Earth's, with a water content >45 \\%, and with a likely inflated radius due to water steam in its volatile layers. TOI-2285 c lies near the peak of the planet radius distribution for super-Earths.",
+      "authors": [
+        "M. Perger",
+        "A. Psaridi",
+        "S. Dreizler",
+        "G. Anglada-Escudé",
+        "J. C. Morales",
+        "I. Ribas",
+        "J. A. Caballero",
+        "C. Cifuentes",
+        "E. Herrero",
+        "E. Marfil",
+        "E. Nagel",
+        "E. Pallé",
+        "H. M. Tabernero",
+        "P. J. Amado",
+        "P. Chaturvedi",
+        "A. Guijarro Román",
+        "A. P. Hatzes",
+        "Th. Henning",
+        "R. Luque",
+        "U. Merino",
+        "D. Montes",
+        "F. Murgas",
+        "G. Nowak",
+        "A. Quirrenbach",
+        "A. Reiners",
+        "A. Schweitzer"
+      ],
+      "categories": [
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "primary_category": "astro-ph.EP",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42151",
+      "topics": [],
+      "doi": "10.1051/0004-6361/202557550",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42152",
+      "version": 1,
+      "title": "An Order-Optimal Second-Order Algorithm for Nonconvex--Concave Minimax Optimization",
+      "abstract": "In this paper, we propose an accelerated proximal cubic regularization (APCR) algorithm for nonconvex--concave minimax problems. The dual feasible set is compact and convex, and the joint gradient and Hessian are Lipschitz continuous. Without assuming strong concavity in the dual variable, we prove that APCR finds a point at which the gradient norm of the Moreau envelope is at most $\\eps$ in $O(\\eps^{-18/7})$ full-Hessian oracle calls for fixed positive problem parameters. We further establish a matching $Ω(\\eps^{-18/7})$ lower bound for randomized algorithms with adaptive queries and arbitrary outputs. To the best of our knowledge, APCR is the first second-order algorithm attaining the optimal oracle complexity in $\\eps$ for this problem class and stationarity criterion. The key to the upper bound is a dual objective gap estimate for primal recovery, together with a bound on the cost of successive primal minimizations. We also show that the optimal complexity for Hessian--vector products remains $Θ(\\eps^{-3})$, the same as for first-order queries.",
+      "authors": [
+        "Yan Guo",
+        "Zi Xu"
+      ],
+      "categories": [
+        "math.OC",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "primary_category": "math.OC",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42152",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42153",
+      "version": 1,
+      "title": "The Bernoulli Property of Sinai-Ruelle-Bowen Measures in Banach Spaces",
+      "abstract": "We prove that every weakly mixing hyperbolic SRB measure of a $C^2$ injective map on a separable Banach space is Bernoulli, provided that it is supported on a compact invariant set on which the Kuratowski measure of noncompactness of the derivative cocycle has negative exponential growth rate.",
+      "authors": [
+        "Wenhui Ma",
+        "Chiyi Luo",
+        "Yun Zhao"
+      ],
+      "categories": [
+        "math.DS"
+      ],
+      "primary_category": "math.DS",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42153",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42154",
+      "version": 1,
+      "title": "Normal Families and Omitted Values for Slice Regular Functions of a Quaternionic Variable",
+      "abstract": "We study normal families of slice regular functions of a quaternionic variable and the role played by omitted values. Using the Ghiloni--Perotti stem-function formalism we first record, with short proofs, a quaternionic Montel theorem, the Montel property of the space of slice regular functions, and Vitali, Osgood-type and Hurwitz theorems. For functions preserving one slice we prove a Montel criterion, a Picard-type theorem and a transfer principle for arbitrary one-variable normality criteria. For general slice regular functions we show that a Montel-type criterion with finitely many omitted points fails for at most three points and for four affinely dependent points, and that such a criterion for four affinely independent points would imply the four-point Picard theorem of Ren and Zhao. Our main new result is a Schottky-type bound and a Montel criterion for families omitting an open ball, or more generally a closed set separating $\\mathbb{H}$; in particular, an entire slice regular function omitting an open ball is constant. We then show what fails without axial symmetry and prove a Montel and a Vitali theorem on ``fans'' in the slice topology, in which boundedness on two slices suffices. A short final section treats the dynamics of slice preserving maps (Fatou and Julia sets as circular hulls, the quaternionic Mandelbrot set).",
+      "authors": [
+        "Fethi Neji"
+      ],
+      "categories": [
+        "math.CV"
+      ],
+      "primary_category": "math.CV",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42154",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42155",
+      "version": 1,
+      "title": "X-ray Spectropolarimetry of Black Hole Accretion Discs with Returning Radiation: Tests of the Kerr Hypothesis",
+      "abstract": "We extend the relativistic X-ray spectral model ziji to calculate the polarization of direct and returning thermal radiation from black hole accretion discs. We validate the extended model against independent calculations in the Kerr spacetime and apply it to the Johannsen metric. We investigate the effects of spacetime deformations on the observed spectra and polarization signatures for different black hole spins and disc inclinations, fixing the luminosity at 10% of the Eddington limit. For the configurations considered, the differences between Kerr and Johannsen predictions grow with spin. At $a_*=0.99$ the normalized intensity spectra and the polarization both change substantially with $α_{13}$, while at lower spins the differences appear mainly in the polarization. We then fit the soft-state IXPE Stokes spectra of GRS~1739$-$278 with a spectropolarimetric table model. In the Kerr limit we recover the high spin and moderate inclination found with kynbbrr for the same observations. Allowing the Johannsen deformation $α_{13}$ to vary broadens the range of allowed spins towards lower values, while the fits continue to favour rapid rotation and remain consistent with Kerr.",
+      "authors": [
+        "Odil Yunusov",
+        "Honghui Liu",
+        "Cosimo Bambi",
+        "Temurbek Mirzayev",
+        "Askar Abdikamalov",
+        "Qing-Chang Zhao"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "gr-qc"
+      ],
+      "primary_category": "astro-ph.HE",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42155",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42156",
+      "version": 1,
+      "title": "Universal properties of dense Feshbach resonance spectra",
+      "abstract": "Interatomic interactions are essential for exploring fundamental physics and developing next-generation quantum technologies. Magnetic Feshbach resonances allow these interactions to be tuned via modification of the scattering length, but resonances, especially in the case of lanthanides, are quite difficult to predict theoretically. This motivates a statistical approach to analysis of the resonance properties. We show that scattering lengths sampled across a dense Feshbach spectrum follow a Cauchy law. We develop an analytical random-phase multichannel quantum defect theory (MQDT) model that describes how the parameters of this distribution vary from one interaction potential to another. Average estimates of Cauchy median and half-width are both equal to the mean van der Waals scattering length, \\[\\bar{a}\\], and depend only on the long-range van der Waals interaction ${{C}_{6}}/{{r}^{6}}$, but not on the usually unknown short-range potential. Estimation for average width of the resonances is 1/4 of the resonance spacing, same for all species. The precision of these estimations increases with the effective number of collision channels. We test these predictions in coupled-channel calculations for 168Er and 169Tm and measured 168Er resonance data. Our results explain why for lanthanides the scattering length between the resonances is on the order of 100 a.u. and why most of resonances are narrow with characteristic mean width of about 0.1 G across all lanthanides.",
+      "authors": [
+        "I. A. Pyrkh",
+        "G. V. Subbotin",
+        "D. A. Kumpilov",
+        "A. E. Rudnev",
+        "I. S. Cojocaru",
+        "V. A. Khlebnikov",
+        "P. A. Aksentsev",
+        "A. M. Ibrahimov",
+        "A. D. Raskatov",
+        "A. K. Zykova",
+        "D. A. Pershin",
+        "V. V. Tsyganok",
+        "A. V. Akimov"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "primary_category": "quant-ph",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42156",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42157",
+      "version": 1,
+      "title": "Who Gets Seen? Creator Visibility from Ranking to Generation",
+      "abstract": "Generative search increasingly shapes online visibility by deciding not only which sources are retrieved and ranked, but also which of them are ultimately selected and presented in generated responses. We study this problem in creator search, where prior attention is accumulated at the creator level while relevance varies across queries. This creates a visibility challenge: highly prominent creators may also be highly relevant, so exposure cannot be controlled by treating prominence itself as undesirable. We introduce Exposure-Aware Ranking (EAR), a pairwise learning framework that incorporates prior attention relative to query-specific ranking prominence while preserving relevance as the primary ranking signal. We then study how the resulting visibility patterns propagate through downstream generation. Our findings show that ranking-stage exposure can be controlled without necessarily sacrificing relevance, but generation remains an independent visibility-allocation stage that can reshape upstream effects. Creator visibility in generative search should therefore be evaluated across the full ranking--generation pipeline rather than from ranking alone.",
+      "authors": [
+        "Niloufar Naeeni",
+        "Shayan Alipour",
+        "Mehdi Kargar",
+        "Morteza Zihayat"
+      ],
+      "categories": [
+        "cs.IR",
+        "cs.CY"
+      ],
+      "primary_category": "cs.IR",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42157",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42158",
+      "version": 1,
+      "title": "Accelerating Self-Consistent-Field Convergence with a Minimal-Auxiliary Response Hessian",
+      "abstract": "Direct inversion in the iterative subspace (DIIS) is the default accelerator of self-consistent-field (SCF) iterations, but each iteration costs a full Fock build, which dominates hybrid-functional calculations in triple-zeta and larger basis sets, and difficult open-shell cases may not converge. We replace the tail of the DIIS iteration by a second-order method whose Newton equation is solved with an inexpensive model of the electronic Hessian from the TDDFT-ris approximation: the two-electron response is resolved in a minimal auxiliary basis with one or a few Gaussians per atom, the exchange term is restricted to orbitals close to the gap, and the exchange-correlation kernel is omitted. Energies and orbital gradients remain those of the target functional. The model inverse initializes a limited-memory quasi-Newton update, DIIS supplies the initial orbitals, and steps are accepted directly, so every Newton iteration consumes one Fock build. Auxiliary work per Newton iteration grows more slowly with basis than a Fock build, so relative cost falls from a median of 0.34 Fock builds in def2-SVP to 0.07 in def2-TZVP. In a def2-TZVP comparison of 56 states with 10-234 atoms on A100 GPUs, the median wall-time speedup of the 47 calculations reaching the same state is 1.21, with ris faster in 43 and speedup growing with basis on comparable compositions; on 3 large open-shell states of 102-126 atoms in def2-QZVP the median speedup reaches 1.64, whereas on 10-36-atom molecules fixed auxiliary work weighs most. Nonconverged or different-state calculations are reported individually and excluded from ratios; on 2 only the second-order method converged and on none only DIIS. On 30 states whose def2 basis assigns effective core potentials to 4d/5d transition-metal or iodine centres, ris is faster in all 29 same-state calculations, with a median wall-time speedup of 1.32.",
+      "authors": [
+        "Zehao Zhou",
+        "Fusong Ju",
+        "Xinran Wei",
+        "Huanhuan Xia"
+      ],
+      "categories": [
+        "physics.chem-ph"
+      ],
+      "primary_category": "physics.chem-ph",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42158",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42159",
+      "version": 1,
+      "title": "Lattice points on strictly convex $C^4$ graphs",
+      "abstract": "We show that the $N$-fold dilation of a normalized strictly convex $C^4$ graph on $[0,1]$ contains $O_\\varepsilon(N^{\\frac{1}{2}+\\varepsilon})$ lattice points. The same bound holds for strictly convex $C^3$ graphs whose third derivative has bounded variation. This matches the exponent in Bombieri and Pila's theorem for fixed strictly convex $C^\\infty$ graphs, with a uniform constant and no positive lower bound on the curvature. The proof combines the determinant method with a coefficient-packing argument. Under a $C^3$ bound alone, we obtain the exponent $\\frac{4}{7}$, improving the classical bound of Swinnerton-Dyer. As an application, we also obtain essentially sharp $L^p$ bounds for eigenfunctions on $\\mathbb T^2$ associated with strictly convex $C^4$ level curves.",
+      "authors": [
+        "Mingfeng Chen",
+        "Yakun Xi",
+        "Xuerui Yang"
+      ],
+      "categories": [
+        "math.NT",
+        "math.CA",
+        "math.CO"
+      ],
+      "primary_category": "math.NT",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42159",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42160",
+      "version": 1,
+      "title": "Rainbow matchings and the rainbow Hilton-Milner theorem for uniform hypergraphs",
+      "abstract": "A rainbow matching in $s+1$ families $\\mathcal F_1,\\ldots,\\mathcal F_{s+1}\\subseteq\\binom{[n]}k$ consists of $s+1$ pairwise disjoint edges, one from each family. A common $s$-cover is an $s$-set meeting every edge of every family. Fix an integer $k\\ge3$ and let $s$ be sufficiently large in terms of $k$. For $n\\ge k(s+1)$, we prove that if the families have no rainbow matching and satisfy \\[ |\\mathcal F_i|\\ge\\binom{k(s+1)-1}k \\text{ and } |\\mathcal F_i|>\\binom nk-\\binom{n-s}k-\\binom{n-s-k}{k-1}+1 \\] for every $i\\in[s+1]$, then either the families have a unique common $s$-cover or $\\mathcal F_1=\\cdots=\\mathcal F_{s+1}=\\binom Qk$ for some $(k(s+1)-1)$-set $Q\\subseteq[n]$. Moreover, both bounds are sharp as $n$ varies. As a first corollary, we settle the rainbow Erdős matching conjecture of Aharoni and Howard and of Huang, Loh and Sudakov in this range and characterize all extremal systems. As a second corollary, we resolve the rainbow Hilton--Milner conjecture of Lu, Wang and Yu in the same range.",
+      "authors": [
+        "Cheng Chi",
+        "Hongliang Lu",
+        "Shuang Sun",
+        "Yan Wang"
+      ],
+      "categories": [
+        "math.CO"
+      ],
+      "primary_category": "math.CO",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42160",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42161",
+      "version": 1,
+      "title": "A Cramér-Type Moderate Deviation Theorem for Self-Normalized Sums of Locally Dependent Random Variables",
+      "abstract": "We establish a Cramér-type moderate deviation theorem for self-normalized sums of $n$ locally dependent random variables under finite fourth-moment conditions. The self-normalizer is constructed by truncating local covariance corrections at a data-driven cutoff determined by a trimmed sum of squared observations. Under a two-layer local dependence structure in which each outer dependence neighborhood intersects a uniformly bounded number of outer neighborhoods, if the normalized fourth-moment sum is of order $n^{-1}$, then the relative error of the normal tail approximation is $O((1+x^3)/\\sqrt{n})$ uniformly for $0 < x \\le c n^{1/6}$ for a sufficiently small constant $c>0$ and sufficiently large $n$. The proof combines exponential-moment estimates for quadratic transforms with Stein's method and a recursive argument. Applications include $m$-dependent sequences, simultaneous inference for high-dimensional means, sums of random variables admitting a bounded-degree dependency graph, and incomplete $U$-statistics whose observation pairs are selected by a graph of bounded maximum degree.",
+      "authors": [
+        "Jin-Dong Zhang",
+        "Song-Hao Liu",
+        "Zhuo-Song Zhang"
+      ],
+      "categories": [
+        "math.PR",
+        "math.ST",
+        "stat.TH"
+      ],
+      "primary_category": "math.PR",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42161",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42162",
+      "version": 1,
+      "title": "Understanding Unfaithful CoT through the Think-Say Gap",
+      "abstract": "Chain-of-thought (CoT) provides a natural-language channel for monitoring large reasoning models. However, unfaithful CoTs can omit the real reasoning, leaving text-based monitors without evidence to identify problematic behavior. In this work, we investigate what happens inside a model when it produces an unfaithful CoT. Through counterfactual analysis, we identify a recurring think-say gap in unfaithful CoTs: a discrepancy between the model's internal answer preferences and the support provided by its stated reasoning. We leverage this gap to train a detector, achieving a mean F1 of 0.836 across three models versus 0.780 for the strongest LLM-as-judge baseline. We further encourage think-say agreement through reinforcement learning, reducing undisclosed hint-following from 24.8% to 13.4% on Qwen3-14B. Our findings show that influences omitted from verbalized reasoning can remain observable internally, supporting both unfaithfulness detection and training for more faithful CoT.",
+      "authors": [
+        "Chenxiang Sun",
+        "Xiaoce Wang",
+        "Junxiao Yang",
+        "Shiyao Cui",
+        "Hao Zhou",
+        "Fandong Meng",
+        "Minlie Huang"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42162",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42163",
+      "version": 1,
+      "title": "Divide and Conquer: Factored-Cognition Control Protocols with Untrusted Decomposition",
+      "abstract": "Factored cognition is an alignment concept where a task is split into subtasks, each worked on by separate instance of the model with specific roles and limited communication, making it harder to coordinate and implement different parts of an attack. We investigate whether a control protocol with planner-implementers and implementer-implementer separation can improve safety and to what degree does it cost usefulness. We implement two factored cognition-based protocols, Divide&Conquer (D&C) and Divide&Conquer+rewrite, where a planner U receives a task and must commit to a task decomposition and individual subtask plans, which are then given to separate compartmentalized U instances, forcing the planner to trade off between keeping the plan looking innocent and providing the necessary attack guidance and collusion support the implementer agents need. We red team and evaluate our protocols in LinuxArena on 400 tasks and find that using factored cognition successfully improves safety, reaching 96.3% safety at a 1% audit budget compared to the baseline's 88.4%, at the cost of 18.2% relative usefulness. We analyze the model's behavior against our protocol and perform ablations to determine where the protocol's strength comes from and probe its weakpoints.",
+      "authors": [
+        "Yonatan Vernik",
+        "John Fleming",
+        "Shan Pandya",
+        "Daniel Phillips"
+      ],
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42163",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42164",
+      "version": 1,
+      "title": "Convex Geometry of Automorphism Orbit Codes",
+      "abstract": "For a partition $λ$ and a prime $p$, the automorphism orbit codes of Mesnager and Raja \\cite {b18} are binary non-linear codes attached to the $\\Aut(\\Apl)$-orbits of $\\Apl=\\Z/p^{λ_1}\\Z\\oplus\\cdots\\oplus\\Z/p^{λ_r}\\Z$. We show that, with coordinates indexed by the orbit cover relation, their codewords are exactly the characteristic vectors of the order ideals of a planar poset $\\Pl$, so the code polytope is Stanley's order polytope of $\\Pl$. This gives us formulae for the number of codewords, dimension, facets and width, a characterisation of edges, graph diameter at most two, volumes and Ehrhart polynomials in terms of flags of orbits, and an exact criterion for unimodular equivalence with the chain polytope of canonical representatives. For general binary codes we prove that support covers are edges of the code polytope, reprove Kashyap's dimension formula \\cite{b15}, and determine which automorphisms of $\\Z/p^k\\Z$ act linearly on $p$-adic digits. As applications, maximum-likelihood decoding of orbit codes over any memoryless binary-input channel is a unimodular linear program which can be solved by one minimum cut; we also give closed-form decoders for the Z-channel and the erasure channel, relate orbit codes to PSK set partitioning, and show that their rate is $O(\\log n/\\sqrt n)$.",
+      "authors": [
+        "Arsheya Bazaz",
+        "Rameez Raja"
+      ],
+      "categories": [
+        "math.CO"
+      ],
+      "primary_category": "math.CO",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42164",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42165",
+      "version": 1,
+      "title": "Exposure-Aware Generative Creator Ranking",
+      "abstract": "LLM-based generative rankers can produce ordered creator identifiers from project descriptions, but standard next-token prediction provides little control over how exposure is allocated across creators with different levels of prior visibility. We propose \\textsc{REDS}, an exposure-aware distribution shaping framework for generative creator ranking. \\textsc{REDS} regularizes the project-local creator distribution using KL-based objectives over visibility-aware group and creator-level exposure targets. Experiments on two creator leaderboards show that \\textsc{REDS} improves ranking relevance, shifts exposure toward less visible but relevant creators, and reduces visibility concentration across creator groups and individual creators.",
+      "authors": [
+        "Niloufar Naeeni",
+        "Shayan Alipour",
+        "Mehdi Kargar",
+        "Morteza Zihayat"
+      ],
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "primary_category": "cs.IR",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42165",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42166",
+      "version": 1,
+      "title": "Nonlocal measurement in snapshots diagnosing gapped/gapless topology in a 2D Rydberg array",
+      "abstract": "Programmable Rydberg atom arrays provide a promising platform for realizing various topological phases. In this work, we study symmetry-protected topological signatures of a two-dimensional Su-Schrieffer-Heeger spin model in Rydberg arrays using the $U(1)$ disorder operator---a symmetry rotation applied to a spatial subregion. Using quantum Monte Carlo simulations, we contrast its scaling for two subregion cuts---one crossing strong bonds and one crossing weak bonds---across the dimerized phase, the Néel phase, and the $(2+1)$D $O(3)$ quantum critical point. In the gapped dimerized phase, the twist-angle dependence of the perimeter-law coefficient $a_1(θ)$ exhibits a cusp at $θ=π$ for subregion boundaries crossing strong bonds, while remaining smooth across weak bonds, signaling a gapped SPT phase. In the Néel phase, the disorder operator obeys a logarithmically enhanced perimeter law, with a smooth subleading linear-perimeter coefficient for both cuts. At the $(2+1)$-dimensional $O(3)$ critical point, we find evidence for a gapless symmetry-protected topological state, in which the bulk is gapless while nontrivial boundary features persist. The suppressed logarithmic scaling along strong-bond cuts is consistent with an effective boundary Luttinger-liquid contribution coupled to the bulk critical modes. A sign-free seam quantum Monte Carlo scheme overcomes the exponential signal-to-noise barrier near $θ=π$. These scaling signatures can be extracted through classical post-processing of spin-resolved snapshots, naturally matching the measurement capabilities of programmable Rydberg arrays. Our results provide an experimentally accessible route to probing strongly correlated topological phases and quantum criticality without full quantum state tomography.",
+      "authors": [
+        "Fu-Qiang Guo",
+        "Zenan Liu",
+        "Hao Zhang",
+        "Chunhao Guo",
+        "Yanliang Guo",
+        "Yan-Cheng Wang",
+        "Xiao-Qiang Shao",
+        "Zheng Yan"
+      ],
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.quant-gas",
+        "quant-ph"
+      ],
+      "primary_category": "cond-mat.str-el",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42166",
+      "topics": [
+        "cond-mat",
+        "hardware",
+        "many-body"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42167",
+      "version": 1,
+      "title": "The maximum Wiener index of 4-connected triangulations",
+      "abstract": "The Wiener index of a connected graph is the sum of the distances between all unordered pairs of vertices. We prove that the maximum Wiener index of a 4-connected triangulation of order $n\\ge6$ is $\\frac{n(n+2)(n+4)}{24}-2$ for even $n$ and $\\floor{\\frac{n(n+1)(n+5)}{24}}-1$ for odd $n$. This confirms a conjecture of Czabarka, Dankelmann, Olsen and Székely. For $6\\le n\\le9$, every such triangulation attains the bound. For each $n\\ge10$, the extremal graph is unique up to isomorphism.",
+      "authors": [
+        "Hanlin Chen",
+        "Yuwan Zhang"
+      ],
+      "categories": [
+        "math.CO"
+      ],
+      "primary_category": "math.CO",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42167",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42168",
+      "version": 1,
+      "title": "Bead-based Matsubara instanton theory for efficient tunneling-rate calculations",
+      "abstract": "Ring-polymer instanton theory provides a practical framework for calculating nuclear tunneling rates. However, convergence can require many discretization points, or beads, along the tunneling path, making the cumulative cost of gradient and Hessian evaluations a major computational bottleneck. We introduce a bead-based Matsubara instanton theory that replaces conventional Trotter factorization with a spectral description of imaginary-time tunneling paths and an analytical treatment of high-frequency fluctuations. To further reduce the bead requirement at low temperatures, we combine it with an adaptive imaginary-time grid method. Across a two-dimensional model and two molecular reactions spanning shallow to deep tunneling, the resulting adaptive Matsubara instanton formulation reproduces the infinite-bead semiclassical rates to within 1\\% using only 6--48 beads, a reduction by factors of 2--21 relative to conventional Trotter discretization, with gains increasing in the deep tunneling regime. This performance reflects two complementary features: rapid convergence of the tunneling action and accurate recovery of high-frequency Matsubara contributions to the rate prefactor through a local harmonic approximation, without requiring additional beads. Evaluating the Matsubara instanton rate on an existing Trotter path also improves convergence in most cases without reoptimization or additional energy or derivative evaluations. The theory enables efficient instanton calculations within the standard optimization workflow, offering a route to larger molecular systems using high-accuracy electronic structure methods.",
+      "authors": [
+        "Ziyan Ye",
+        "Ming-Zheng Du",
+        "Eric R. Heller",
+        "Dong H. Zhang",
+        "Jeremy O. Richardson",
+        "Wei Fang"
+      ],
+      "categories": [
+        "physics.chem-ph"
+      ],
+      "primary_category": "physics.chem-ph",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42168",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42169",
+      "version": 1,
+      "title": "Hybrid Formal Verification of Floating Point Designs, Revisited",
+      "abstract": "Proving the absolute correctness of a floating- point hardware arithmetic design requires proving compliance with the IEEE-754 floating-point standard. Bit-level model checking cannot handle the real-number mathematics involved, but interactive theorem provers (ITPs), such as Lean 4, are highly effective at verifying mathematical proofs of the type required. But proving the correctness of a complex hardware design from the RTL up typically demands high levels of human effort. Tackling the problem with a hybrid verification methodology that combines model checking and ITP is a well- known approach, but still involves significant human effort at the ITP level. In this work, we demonstrate a modernized methodology in which AI is staged to complete the mathemat- ical level of proof. We illustrate our approach by proving the correctness of a floating-point square root hardware design.",
+      "authors": [
+        "Ashraf Alam",
+        "Louis-Emile Ploix",
+        "Thomas Melham"
+      ],
+      "categories": [
+        "cs.AR",
+        "cs.LO"
+      ],
+      "primary_category": "cs.AR",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42169",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42170",
+      "version": 1,
+      "title": "Bootstrapping Lattice Yang-Mills Theory in Hamiltonian Formalism",
+      "abstract": "We develop a systematic bootstrap framework for lattice Yang-Mills theory in the Hamiltonian formalism. Working directly on the infinite spatial lattice without truncating the local Hilbert space, we combine Hamiltonian loop equations and Gauss-law constraints with positivity conditions, including ground-state and spatial reflection positivity. A key ingredient is a set of reduction identities that leave only loop operators with an even number of electric-field insertions as independent bootstrap variables. We benchmark the method against exactly solvable single-plaquette models, obtaining high-precision results for both ground-state and lowest excited-state energies. For (2+1)-dimensional U(1) and SU(2) lattice gauge theories, we obtain rigorous lower and upper bounds on the ground-state energy density--with tight lower bounds across all couplings--as well as upper bounds on the nearest-neighbor static-charge potential and the mass gap. The framework extends naturally to higher dimensions and general gauge groups.",
+      "authors": [
+        "Xizhe Liu",
+        "Changqi Wu",
+        "Gang Yang"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-lat"
+      ],
+      "primary_category": "hep-th",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42170",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42171",
+      "version": 1,
+      "title": "A transferable map from local structure to the Kohn Sham potential",
+      "abstract": "By exploiting the local nature of chemical bonding, we learn a transferable map from structure to the Kohn--Sham potential, using the electron densities of small systems as training data. A neural network determines each bond's contribution to the potential from its local geometry. A single diagonalization of the resulting Kohn--Sham Hamiltonian then yields the electron density of the entire system. We train this structure-to-potential (S2P) map on small hydrocarbons and apply it to predict the electron densities of larger ones, achieving lower mean error than any of seven widely used density functionals.",
+      "authors": [
+        "Liang Fu"
+      ],
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.dis-nn"
+      ],
+      "primary_category": "cond-mat.mtrl-sci",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42171",
+      "topics": [
+        "computer-ai"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42172",
+      "version": 1,
+      "title": "State Independence in Web API Testing: Patterns and Implications for LLM-Based Test Generation",
+      "abstract": "State-independent integration tests do not rely on persistent state left by prior executions, other tests, or external processes, which makes them more reliable, reproducible, and maintainable. Although managing persistent state is especially important for API integration tests, little is known about how developers achieve state independence in practice. We present an empirical study of persistent state management in API-level integration tests across 62 open-source web API applications. To enable the study, we develop \\tool, an LLM-assisted, human-in-the-loop framework that identifies API integration tests, assesses their state independence, and classifies the patterns used to manage persistent test data. On a manually verified dataset, \\tool achieves 99.7\\% accuracy in identifying integration tests and 92--99.7\\% accuracy across state-management labels. Results show that API integration tests are widespread: 42.5\\% of API tests exercise both the service and persistence layers, and 90\\% of applications contain such tests. Of these tests, 99\\% are fully state independent, typically through minimal state manipulation, test-local data setup, and centralized cleanup. Conversely, a SOTA coding agent adopts a narrower, mock-centric strategy: 47.2\\% of generated tests establish state through mocking or stubbing, and 80.7\\% require no cleanup. Generated tests also reach about half the line coverage of developer-written tests and exercise far less persistence code. These findings suggest that coding agents achieve strong isolation but may underexercise real service--persistence interactions unless generation objectives explicitly balance state independence with integration depth. Our work provides the first large-scale characterization of persistent state management in web API integration tests, and offers insights for generating reliable, independently executable tests with coding agents.",
+      "authors": [
+        "Ruikai Huang",
+        "Saurabh Sinha",
+        "Rangeet Pan",
+        "Tyler Stennett",
+        "Alessandro Orso"
+      ],
+      "categories": [
+        "cs.SE"
+      ],
+      "primary_category": "cs.SE",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42172",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42173",
+      "version": 1,
+      "title": "Modeling Household-Level Effects of Demand Response in District-Heated Multi-Apartment Buildings",
+      "abstract": "Through demand response, district heating operators can reduce costs by using buildings as thermal storage. The effect of this lever on different types of households, and the fair sharing of cost savings, are not yet well understood. This paper develops a framework that couples a resistance-capacitance model of a multi-apartment building, verified against EnergyPlus, with the supply cost of the operator and the comfort and daily routines of its residents. We use it to simulate a municipal building with 16 apartments in Vienna, before and after renovation, with time-use diaries of 990 households. The operator can cap the supply temperature at the substation, or use smart valve heads to shed or shift load. Over two of the coldest weeks of 2026, shifting reduces the heat cost the most, by 16% in the original and 47% in the renovated building. After renovation, however, the cap alone avoids 56% of the heat used during events, compared with 11% before, without smart valve heads. We then share the cost reduction with residents through two tariffs and two rebates. On a flat tariff, working singles lose the least comfort under shedding but save about 30% more than retired couples. A dynamic tariff reduces this gap to 10% or less, and only a rebate in proportion to comfort loss reverses it. We conclude that a dynamic tariff combined with such a comfort rebate is the fairest way to share the savings.",
+      "authors": [
+        "Reda El Makroum",
+        "Lukas Kranzl"
+      ],
+      "categories": [
+        "eess.SY",
+        "cs.SY"
+      ],
+      "primary_category": "eess.SY",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42173",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42174",
+      "version": 1,
+      "title": "Lightweight Causal Temporal Modeling for Online Phase and Step Recognition in Robot-Assisted Radical Prostatectomy",
+      "abstract": "Robot-assisted radical prostatectomy (RARP) is a prolonged and complex surgical procedure comprising multiple surgical phases and fine-grained operative steps. Online recognition of these workflow states can provide essential procedural context for intraoperative assistance and surgical robot task awareness. However, existing approaches often incur substantial computational costs, rely on future observations, or focus on a single level of workflow granularity. These limitations hinder their application to continuous intraoperative monitoring. To address these challenges, we propose a lightweight, strictly causal framework for joint phase and step recognition in RARP. The framework combines frame-level features extracted by a frozen visual encoder with learnable elapsed-time embeddings to capture visual and temporal cues. A shared two-layer unidirectional gated recurrent unit models temporal dependencies using only current and past observations, with two task-specific classification heads jointly predicting surgical phases and operative steps. On the GraSP dataset, the proposed framework achieved 76.93% mAP and 66.55% F1 for phase recognition, and 48.56% mAP and 41.20% F1 for step recognition. With 25.47 million parameters, the framework achieved an average end-to-end inference latency of 41.44 ms per frame and a peak GPU memory usage of 118.49 MiB on an NVIDIA IGX Orin edge platform equipped with a single RTX A6000 GPU. These results demonstrate the feasibility of lightweight, strictly causal surgical workflow monitoring at both phase and step levels in RARP.",
+      "authors": [
+        "Weirong Wang",
+        "Mengni Xu",
+        "Fan Zhang",
+        "Gonghui Li",
+        "Jianjun Gu",
+        "Bo Pan"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42174",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42175",
+      "version": 1,
+      "title": "Semiclassical localization near singular gauge orbits: An interplay of algebraic, differential and spectral geometry",
+      "abstract": "We study exterior Dirichlet localization for bosonic Yang--Mills matrix Hamiltonians with $b$ matrices and $k$ colours ($b,k\\ge2$). The ground energy has a linear leading term with coefficient $2(b-1)\\sqrt{k(k-1)}$, an Airy correction and the ground energy of the unresolved colour block. For two colours we compute the wall-dependent inverse-square correction and, for $b\\ge3$, identify the complete odd ground space through maximal minors and an exact dimension shift. For six matrices the transverse angular tensors generate an incidence algebra. Its graded multiplicities admit two polarized geometries in a specified class of Fano fivefolds; the ambiguity extends to odd dimensions, and multiplication resolves it. For products of a projective plane and a cubic threefold, twenty calibrated intensities provide local coordinates near the marked Fermat cubic. We recover incidence multiplication from a driven transition and use a tangent rotation measurement to select the required representations in shrinking energy windows. Radial excitations obstruct uniform selection by energy alone.",
+      "authors": [
+        "Danail Brezov"
+      ],
+      "categories": [
+        "hep-th",
+        "math.SP"
+      ],
+      "primary_category": "hep-th",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42175",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42176",
+      "version": 1,
+      "title": "On the use of LASSO for predictive regressions for excess returns",
+      "abstract": "The Least Absolute Shrinkage and Selection Operator (LASSO) is a popular tool for high-dimensional regression problems that preserves interpretability of the fitted models. Financial predictors for stock returns exhibit, however, specific empirical features such as high and unknown degrees of persistence and cross-sectional dependence. Through spurious correlation effects, these features can cause inferential problems that may affect the LASSO's predictive and parameter recovery performance. We therefore study the behavior of various LASSO variants in the presence of many possibly persistent regressors, while capturing further relevant empirical features such as weak regression signal and model sparsity. In simulations as well as an empirical illustration to the Goyal et al. (2024) equity premium dataset, we find that the LASSO-based approaches are surprisingly robust to the above-mentioned features when compared to benchmarks such as OLS and Random Forests. We also find, however, that more flexible approaches that go beyond a pure $L_1$ penalty, such as the Elastic Net or Bayesian horseshoe priors, can yield substantial gains in both predictive performance and parameter recovery.",
+      "authors": [
+        "Svenja Jedhoff",
+        "Paul-Christian Bürkner",
+        "Matei Demetrescu",
+        "Andreas Groll",
+        "Christoph Hanck"
+      ],
+      "categories": [
+        "stat.ME"
+      ],
+      "primary_category": "stat.ME",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42176",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42177",
+      "version": 1,
+      "title": "Native Binary Linear Slicing for 4-Input Garbled Gates",
+      "abstract": "We present the first native binary $(4,15)$ linear-slicing construction for $4$-input gates over $\\mathbb{F}_2$. A novel $7+7+1$ structure connects two seven-slot blocks, each handling two output slices, through a single bridge slot. At $λ=128$, both variants use a $480$-bit main table and $15$ evaluation hashes, each requiring one fixed-key AES-128 call. Our universal hidden $4$-LUT, $\\mathsf{G}_{\\mathrm{hid}}$, supports all $2^{16}$ truth tables in $572$ bits. Compared with Liu and Wei's $(8,30)$ construction (ePrint 2026/2200), it reduces communication by $31.5\\%$ and halves the number of evaluation hashes. $\\mathsf{G}_{\\mathrm{pub}}$ requires only $561$ bits for hidden gates with public truth-table parity and public $4$-$\\mathsf{AND}$. We prove circuit-level privacy and obliviousness under a shared $Δ$ in both the programmable random-oracle and ideal-permutation models. On ARMv8-AES, our C11 implementation achieves $46.7$--$52.3$\\,ns per evaluation and $108.6$--$129.3$\\,ns per garbling. Under WAN delays, $\\mathsf{G}_{\\mathrm{hid}}$ accelerates hidden AES-128 by $1.25\\times$--$9.7\\times$ for single blocks and $1.44\\times$--$2.34\\times$ for $16$-block streams over three competing constructions. Finally, we characterize two-layer decompositions of public odd-weight $4$-LUTs and establish three unconditional lower bounds for acyclic linear slicing. For public $k$-$\\mathsf{AND}$, our bound $r/s\\ge(2^k-1)/k$ is tight at $k=4$, where our construction attains $15/4$.",
+      "authors": [
+        "Tianpei Lu",
+        "Shengchen Ling",
+        "Cong Wang"
+      ],
+      "categories": [
+        "cs.CR"
+      ],
+      "primary_category": "cs.CR",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42177",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42178",
+      "version": 1,
+      "title": "Barium Stars in Gaia DR4",
+      "abstract": "Barium stars provide important laboratories for studying binary mass transfer and the associated nucleosynthesis. Understanding their formation and evolution requires a detailed characterization of their binary properties, yet direct measurements of orbital inclinations remain challenging. Using Gaia DR4 multi-epoch astrometric and radial velocity (RV) measurements, a sample of 1140 barium stars is investigated, yielding 148 high-significance orbital solutions. Simultaneous astrometric and RV fitting provides the first direct astrometric measurements of orbital inclinations for a large sample of barium-star binaries, with component masses derived from the joint fits. Among these systems, five emerge as candidates for barium-star binaries hosting massive white dwarfs or neutron stars, while 12 lie above the conservative Ba/S envelope in the orbital period--eccentricity diagram, potentially pointing to non-canonical evolutionary pathways for Ba stars. For the 148 systems, the compact-object-to-Ba-star mass-ratio distribution peaks at $\\sim$0.46, with a 68\\% interval of $\\sim$0.31--0.62. The inclination-corrected mass function and compact-object mass distributions peak at $\\sim$0.07 and $\\sim$0.63 $M_{\\odot}$, respectively, with 68\\% intervals of $\\sim$0.03--0.12 and $\\sim$0.53--0.91 $M_{\\odot}$. These results establish a new astrometric basis for characterizing barium-star binaries and investigating binary evolution.",
+      "authors": [
+        "Xiuhui Chen",
+        "Dejian Liu",
+        "Xianjin Shen",
+        "Ying-jie Li",
+        "Zehao Lin",
+        "Jingjing Li"
+      ],
+      "categories": [
+        "astro-ph.SR"
+      ],
+      "primary_category": "astro-ph.SR",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42178",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42179",
+      "version": 1,
+      "title": "Geometry of Kähler--Finsler Manifolds",
+      "abstract": "In this paper, we prove that every smooth strongly pseudoconvex Kähler--Finsler metric is a Kähler--Berwald metric. We also obtain that a strongly pseudoconvex Kähler--Berwald metric with constant nonzero holomorphic sectional curvature is Hermitian. Moreover, we classify complete simply connected Kähler--Finsler manifolds with constant holomorphic sectional curvature. Furthermore, for a smooth strongly pseudoconvex Kähler--Berwald metric $F$, we construct a compatible Kähler metric $h$ whose Chern connection agrees with the complex Rund connection of $F$. We compare the Kobayashi curvatures and holomorphic sectional curvatures of $F$ and $h$. If the Kobayashi curvature of $F$ is strictly positive or strictly negative at one point, then $F$ is Hermitian on the connected component containing that point. We also prove that a compact connected Kähler--Finsler manifold of complex dimension at least two with positive orthogonal Kobayashi curvature is biholomorphic to complex projective space. By comparing holomorphic sectional curvatures, we show that a compact connected Kähler--Finsler manifold with positive holomorphic sectional curvature is projective and rationally connected. Finally, for a compact connected Kähler--Finsler manifold $(M,F)$ with nonnegative Kobayashi curvature, we describe its universal cover $(\\widetilde M,\\widetilde F)$. We use holonomy invariants to classify the Kähler--Berwald metrics on $\\widetilde M$ that are compatible with the lifted Kähler metric $\\widetilde h$.",
+      "authors": [
+        "Jinling Li",
+        "Chunhui Qiu"
+      ],
+      "categories": [
+        "math.DG"
+      ],
+      "primary_category": "math.DG",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42179",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42180",
+      "version": 1,
+      "title": "Turbulent gas cloud cores in first star-forming minihalos from high-resolution cosmological zoom-in simulations",
+      "abstract": "Context. Understanding the development of turbulence in primordial gas clouds within minihalos is important for first-star formation, as turbulence plays a key role in angular momentum transport and magnetic field amplification. Aims. We investigate how turbulence develops in gas clouds within minihalos as they evolve toward runaway collapse and how it influences their dynamical properties, including rotation. Methods. We perform cosmological zoom-in simulations of two minihalos with distinct merger histories, varying the number of cells per Jeans length to assess the resolution dependence. Results. In sufficiently resolved simulations, turbulence naturally arises from accretion shocks and develops rapidly following the onset of runaway collapse. Turbulence efficiently transports angular momentum out of the gas cloud core, preventing centrifugal support from significantly slowing its collapse or deforming it into a disk-like structure. In contrast, insufficiently resolved simulations can artificially produce rapidly rotating cores. Regardless of the merger history, initially transonic or supersonic turbulence decays toward a subsonic saturation level with a turbulent Mach number of $\\mathcal{M}_{\\mathrm{turb}}\\simeq 0.2$--$0.3$, as the collapse proceeds on a timescale longer than the free-fall time. Conclusions. These results suggest that passing through a phase of subsonic turbulence without dynamically significant rotation is a generic feature of primordial gas cloud collapse. Such a turbulent environment provides favorable conditions for rapid magnetic field amplification, which may have significant implications for first-star formation.",
+      "authors": [
+        "Kenji Eric Sadanari",
+        "Kazuyuki Sugimura"
+      ],
+      "categories": [
+        "astro-ph.GA"
+      ],
+      "primary_category": "astro-ph.GA",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42180",
+      "topics": [
+        "astrophysics"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42181",
+      "version": 1,
+      "title": "Hardware Cliffs and the Limits of State Exposure: Serving Multi-Turn LLM Agents under Connect-and-Manage Power Envelopes",
+      "abstract": "Can a multi-turn large language model (LLM) service deliver a promised power reduction without shifting demand into recovery or sacrificing completed work? We present a measurement-driven framework for auditing power flexibility in stateful LLM serving across four contract dimensions: metering boundary, compliance window, recovery budget, and service obligation. Hardware measurements reveal two limitations of peak power as a proxy for deliverable flexibility. First, restricting key-value (KV) cache capacity increases energy per completed agent by factors of 2.40-2.87 on RTX 6000 Ada and 2.15 on H800 NVL, despite zero scheduler preemptions on Ada. Cache hit rates collapse at model-dependent occupancy levels, challenging universal KV safety thresholds. Second, staggering two GPU replicas by half a cycle reduces the 95th percentile of 500 ms power by 60.8 W on average across ten paired workloads, yet increases above-cap energy in 15 s windows in three. A separate throttling action satisfies the event power cap but incurs a 536.7 J recovery rebound against a 250 J budget. A complementary 250 MW site simulation shows that one policy meets its admission target by accepting 24 additional synthetic workflow cohorts while rejecting 120.12 MWh more lifetime demand. Across six blind hardware action families, our audit identifies all three deliverable actions without false approvals and saves 150 GPU-seconds relative to exhaustive probing. A simple heuristic matches these decisions without probing. Extending the recovery window from 15 to 30 s under the same budget invalidates two approvals. These findings demonstrate that lower peak power alone does not establish deliverable flexibility. Credible power commitments require joint accounting of execution efficiency, temporal compliance, recovery rebound, and service outcomes.",
+      "authors": [
+        "Jiaheng Huang",
+        "Dingfeng Wang",
+        "Huck Boon Soon"
+      ],
+      "categories": [
+        "eess.SY",
+        "cs.DC",
+        "cs.PF",
+        "cs.SY"
+      ],
+      "primary_category": "eess.SY",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42181",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42182",
+      "version": 1,
+      "title": "A Quantum-Accelerated Grassmannian Framework for Data Analysis",
+      "abstract": "Grassmannian representations take data analysis beyond Euclidean space: each data object is encoded as a linear subspace, a point on the Grassmannian, and objects are compared through the geometry of this curved space. When the subspaces are built from spectral invariants of persistent Laplacians, this requires the smallest positive eigenvalue of every Laplacian in a filtration, a large number of sparse eigenvalue problems. We propose QuantumGrassTop, a hybrid framework that delegates these problems to a quantum algorithm and keeps all other steps classical. Quantum eigenvalue algorithms usually target the smallest eigenvalue of a matrix, but for a persistent Laplacian of order zero this is always zero, not the one needed. For these Laplacians, we show that adding a low-rank matrix, at negligible classical cost, makes the required eigenvalue the smallest one, and that each problem separates into blocks given by the connected components. On 16,353 viral genomes, we show that this eigenvalue is an effective feature for classification and determine how accurately it must be computed. In an ideal classical simulation on the same genomes, a quantum algorithm based on singular value transformation reaches this accuracy and leaves the classification essentially unchanged. Its number of queries grows more slowly with the matrix size than the operation counts of the classical solvers. A synthetic example, the detection of a pore in three-dimensional point clouds, uses persistent Laplacians of order one. Under a nominal cost model, the quantum computation is estimated to be cheaper than the classical solvers we tried for most of these clouds. These results indicate where quantum computation could accelerate the construction of Grassmannian representations.",
+      "authors": [
+        "Xiang Xiang Wang",
+        "Hsuan-Cheng Wu",
+        "Xiantao Li",
+        "Guo-Wei Wei"
+      ],
+      "categories": [
+        "quant-ph",
+        "cs.NA",
+        "math.AT",
+        "math.NA"
+      ],
+      "primary_category": "quant-ph",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42182",
+      "topics": [
+        "genomics",
+        "quantum-computing"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42183",
+      "version": 1,
+      "title": "Tunable Narrowband Terahertz Generation Overcoming the Carrier-Relaxation Limit in Monolayer Hexagonal Boron Nitride",
+      "abstract": "In crystals, rapid carrier relaxation balances photocurrent injection within a few $T_1$ and extinguishes the radiation, which has long prevented dense media from exploiting their high carrier density for terahertz (THz) generation. Here we show that a small frequency offset $δω=2ω_1-ω_2$ between the two colors removes this limit, establishing a quantitative link between $δω$ and $T_1$---two factors previously treated independently. Solving the semiconductor Bloch equations in the Wannier gauge for monolayer hexagonal boron nitride, we find that the frequency offset rotates the interference phase at the beat frequency, so that injection and relaxation never reach balance. The resulting emission is a single narrow line locked to $δω$, continuously tunable over tens of terahertz. The yield follows a high-pass law and recovers $97.5\\%$ of its saturation value already at a $1$-THz frequency offset for $T_1=1$~ps. A short $T_1$ is thereby converted from a limitation into an asset: it recycles the photoexcited carriers within a long pulse of moderate intensity and becomes a prerequisite for efficient, nondestructive, quasi-monochromatic emission. The same mechanism enables coherent control of the THz waveform and yields an all-optical protocol for extracting $T_1$, establishing long-pulse phase modulation as a route to THz generation in crystals.",
+      "authors": [
+        "Jia-Cheng Zhang",
+        "Ling-Jie Lyu"
+      ],
+      "categories": [
+        "physics.optics"
+      ],
+      "primary_category": "physics.optics",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42183",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42184",
+      "version": 1,
+      "title": "Adaptive Semantic Token Communication for Image Transmission with Generative Completion",
+      "abstract": "Semantic communication enables efficient image transmission over resource-constrained wireless links by prioritizing information that is important for reconstruction. Existing discrete methods for semantic communication typically encode each image as a fixed-size two-dimensional discrete token grid. Such spatially coupled grids provide no explicit semantic ordering. Thus, token errors or losses can significantly degrade reconstruction quality. Moreover, reconstruction-only training tends to emphasize local textures rather than global semantics. Alternatively, cross-modal generative methods can work at extremely low rates, but the modality conversion may reduce fidelity to the source image. To address these limitations, we propose Semantic Token Adaptive Communication (STAC). STAC encodes each image into a one-dimensional sequence of discrete tokens. DINOv2-aligned supervision and random tail-token dropping encourage early tokens to retain global semantics, while later tokens refine local details. A lightweight selector determines the number of transmitted tokens from the image content and available channel payload. When only a few tokens can be transmitted, a conditional variational flow-matching model completes the missing tokens in the shared codebook space using the received tokens as conditioning evidence, without cross-modal conversion. Experiments on ImageNet show that, in the most extreme setting, STAC transmits only two tokens, corresponding to a 3-byte source-token payload, and achieves a PSNR of 22.28~dB, a 7.29~dB gain over direct decoding. It also outperforms One-D-Piece by 6.63~dB at eight tokens.",
+      "authors": [
+        "Zhiyuan Xi",
+        "Kun Zhu",
+        "Yuanyuan Xu"
+      ],
+      "categories": [
+        "cs.NI"
+      ],
+      "primary_category": "cs.NI",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42184",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42185",
+      "version": 1,
+      "title": "A priori bounds and multiplicity for singular concave convex problems involving fully nonlinear elliptic operators with superlinear gradient term",
+      "abstract": "This article deals with non-existence, existence and multiplicity of positive solution to \\begin{equation*} \\left\\{ \\begin{aligned} -F(D^2u,Du,u,x)+b(x)|Du|^s&= θu^{-q}+u^r && \\text{in } Ω,\\\\ u &>0 && \\text{in } Ω,\\\\ u &=0 && \\text{on } \\partialΩ, \\end{aligned} \\right. \\end{equation*} where $0<q<1<r$, $θ>0$, $1<r<r_{*}$, $Ω\\subset\\mathbb{R}^N$ is a bounded $C^2$ domain with $N\\geq 2.$ Our approach is based on the uniform a prior estimate and Leary Schauder degree theory. Similar problem in the setting of Laplace operator, that is, $-F(x,u,Du,D^2u)+b(x)|Du|^s=-Δu$ has been considered by Haitao \\cite{Haitao2003}. But Haitao approach is based on the sub and supersolution and variational methods. However, our operator is of non-variational form and contains singular nonlinearity. We have followed the Gidas-Nirengerg \\cite{GS} blow-up approach combined with weak Harnack inequality (to deal with singular term) to get the limiting equation. We have proved the existence of $θ^{*}$ such that for $0<θ<θ^{*}$ the above problem has at least two solution. For $θ=θ^{*}$ it has one positive solution while for $θ>θ^{*}$ has no solution.\\\\ A blow-up framework for singular fully nonlinear elliptic equations with superlinear gradient absorption, including the critical scaling regime, in which the singular term is controlled through truncation and weak Harnack inequalities.",
+      "authors": [
+        "Amit Kumar Acharya",
+        "Ram Baran Verma"
+      ],
+      "categories": [
+        "math.AP"
+      ],
+      "primary_category": "math.AP",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42185",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42186",
+      "version": 1,
+      "title": "On the classification of rigid LCD codes",
+      "abstract": "A linear complementary dual (LCD) code is rigid if every monomially equivalent code is also LCD. We classify rigid Hermitian LCD codes over $\\mathbb{F}_{q^2}$ for all prime powers $q$. For $q=2$, every Hermitian LCD code is rigid. For $q>2$, the rigid Hermitian LCD codes are precisely the coordinate subspaces. We use orthogonal projection matrices to classify rigid Hermitian LCD codes and to show how to rescale any non-coordinate Hermitian LCD code to an equivalent code with one-dimensional hull. We give bounds on the maximum attainable Hermitian hull dimension and on the minimum number of coordinates that must be rescaled to attain a prescribed hull dimension. We obtain analogous results in the Euclidean case for even $q\\ge4$, extending earlier results of Chen and of Bhowmick, Dalai and Mesnager. As an application, we obtain new qutrit entanglement-assisted quantum error-correcting codes that improve on the corresponding entries in Grassl's table.",
+      "authors": [
+        "Kanat Abdukhalikov",
+        "Duy Ho"
+      ],
+      "categories": [
+        "cs.IT",
+        "math.IT"
+      ],
+      "primary_category": "cs.IT",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42186",
+      "topics": [
+        "entanglement-steering",
+        "error-correction"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42187",
+      "version": 1,
+      "title": "Global well-posedness and optimal decay rates for the three-dimensional compressible viscoelastic two-fluid system",
+      "abstract": "We establish global existence, uniqueness, and optimal decay rates for solutions to the three-dimensional compressible viscoelastic two-fluid system with small initial data. The viscosity coefficients of the two fluids need not be equal. Our proof combines time-weighted energy estimates with estimates in negative-order Sobolev and Besov spaces. If the initial perturbation, including the initial electric field, belongs to $\\dot{H}^{-s}$ for $0\\leq s<3/2$ or to $\\dot{B}^{-s}_{2,\\infty}$ for $0<s\\leq 3/2$, we obtain the optimal $L^2$ decay rate $(1+t)^{-\\frac{\\ell+s}{2}}$ for spatial derivatives of order $0\\leq \\ell\\leq N-1$ of the solution perturbation, where $N$ is the order of Sobolev regularity of the initial data. The corresponding derivatives of the density difference decay at the faster rate $(1+t)^{-\\frac{\\ell+s+1}{2}}$ for $0\\leq \\ell\\leq N-2$. If $s\\geq1$, these estimates extend to $\\ell=N$ and $\\ell=N-1$, respectively.",
+      "authors": [
+        "Yong Wang",
+        "Wenpei Wu"
+      ],
+      "categories": [
+        "math.AP"
+      ],
+      "primary_category": "math.AP",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42187",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42188",
+      "version": 1,
+      "title": "Canonical Subgroups and Perfectoid Shimura Varieties",
+      "abstract": "We develop a group-theoretic analogue of the theory of canonical subgroups which works uniformly for integral canonical models of Shimura varieties with hyperspecial level, with bounds on the radius of overconvergence in terms of group-theoretic Hasse invariants. This is achieved using prismatic Dieudonné theory. We apply this to prove that all minimally compactified Shimura varieties at infinite level are perfectoid spaces for sufficiently large primes, including those of exceptional type.",
+      "authors": [
+        "Ayan Nath"
+      ],
+      "categories": [
+        "math.NT",
+        "math.AG"
+      ],
+      "primary_category": "math.NT",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42188",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42189",
+      "version": 1,
+      "title": "On the Difficulty of Linearizing the Allen-Cahn Equation for Quantum Acceleration",
+      "abstract": "Linearization is one of the main methods for efficiently simulating nonlinear systems on a quantum computer. By embedding the original state variables in a higher-dimensional space, linearization allows us to represent the time evolution as linear dynamics while retaining the nonlinearity of the original system. Although simulations of nonlinear systems by linearization have met with some success, it has been reported that, for certain equations or under certain conditions, linearization fails to reproduce the original nonlinear dynamics accurately. In this study, we show that, under a wide range of conditions, simulating the Allen-Cahn equation by linearization requires a space whose dimension grows at least exponentially with the number of original state variables or the prediction horizon. In particular, we found that the same result holds even when we seek to predict only the expectation value of the variable at each grid point, without requiring the full state to be reproduced. Since such exponential growth in dimension may hinder quantum acceleration, our results suggest that, to simulate the Allen-Cahn equation efficiently on a quantum computer, it is necessary to develop new quantum algorithms that go beyond the framework of conventional linearization methods.",
+      "authors": [
+        "Katsuhiro Endo"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "primary_category": "quant-ph",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42189",
+      "topics": [
+        "quantum-computing"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42190",
+      "version": 1,
+      "title": "EL-shellability and Lusztig $K$-classes",
+      "abstract": "For $v$ in a finite Weyl group, let $P_v$ be the inclusion poset of Bruhat intervals $[a,b]$ with $b\\leq a*v$, where $*$ denotes the Demazure product. For each connected component $P$ of $P_v$, we construct a downward EL-labeling of $P\\sqcup\\{\\widehat{0},\\widehat{1}\\}$. We use these labelings to prove a conjecture of Knutson, Sanchez, and Sherman-Bennett on the normalized coface coefficients. These coefficients vanish on exterior faces and equal $(-1)^k$ on interior faces of codimension $k$. This gives an explicit $K$-class formula for regular semisimple Lusztig varieties.",
+      "authors": [
+        "Zhuowei Lin",
+        "Jiaji Liu",
+        "Sophie C. C. Sun"
+      ],
+      "categories": [
+        "math.CO"
+      ],
+      "primary_category": "math.CO",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42190",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42191",
+      "version": 1,
+      "title": "AGE: Agentic Gaussian Editing in 3D Scenarios",
+      "abstract": "3D Gaussian editing has recently attracted increasing attention with the rapid adoption of 3D Gaussian Splatting (3DGS). However, most existing approaches assume static user intent and rely on fixed execution pipelines. By treating editing as a one-shot operation, these methods are fundamentally limited due to the lack of interactive feedback loops, insufficient 3D spatial reasoning, and poor generalization across diverse tasks. We present AGE, a multi-agent framework for continual and flexible 3D Gaussian editing that reformulates the task as a longhorizon decision-making process. Instead of executing edits in a single pass, AGE decomposes complex user goals through a dedicated planning agent and progressively applies modular editing skills. To enable reliable multi-turn interaction, we introduce a structured memory mechanism that records editing histories, perceptual feedback, and prior decisions, allowing the system to maintain long-term coherence, prevent destructive modifications, and support backtracking. We further integrate 3D perceptual analysis into both the planning and reflection agents, explicitly grounding decisions in geometric and structural cues rather than relying solely on 2D understanding. Extensive experiments demonstrate that AGE achieves robust, controllable, and coherent editing across diverse and challenging tasks, significantly outperforming existing pipeline-based approaches.",
+      "authors": [
+        "Hao Qin",
+        "Tesi Lin",
+        "Mingwei Wei",
+        "Yukai Sun",
+        "Mengxu Lu",
+        "Ming Kong",
+        "Qiang Zhu"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42191",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42192",
+      "version": 1,
+      "title": "Enhancing Learned Relevance Eviction with Temporal Optimization and Semantic Decision Models",
+      "abstract": "Long-horizon agents must decide which records to retain under a fixed storage budget before future queries are known. We extend Learned Relevance Eviction (LRE) by neutralizing its fitted log-length term, reallocating the token budget through temporal record exchanges, and using semantic decision scores from partial session views to adjust local rankings. At 20% WordPiece capacity on SubtleMemory, Length + Temporal LRE preserves 87 complete evidence sets of 1,522 versus 55 for Adapted Original LRE (+58.18% relative). Exploratory broad Jev fusion ($α=0.75$) preserves 85 (+54.55% against the same baseline). At the prespecified weight ($α=0.50$), broad Jev increases complete sets returned by bounded hybrid retrieval from 32 to 57 of 1,522 (+78.13%) and short-evidence preservation from 31 to 88 of 599 sessions (+183.87%) relative to Length-Neutralized LRE. Shortest-First and Observable Length Control preserve more complete sets than either extension on SubtleMemory, and the matched Jev-Gemini comparison remains inconclusive. Rankings vary by dataset. On the previously exposed LoCoMo development histories, length neutralization alone raises history-macro complete retention from 34.05% to 39.14% (+5.09 percentage points). These results characterize annotated evidence retention and retrieval accessibility. Downstream answer accuracy remains unmeasured.",
+      "authors": [
+        "Bahadır Tatar",
+        "Cevat Şener",
+        "Selahattin Çamiçi",
+        "Murat Özdemir",
+        "Yasin Çakır"
+      ],
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ],
+      "primary_category": "cs.IR",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42192",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42193",
+      "version": 1,
+      "title": "History-Dependent Event Attribution in Chinese Family Health Handoffs: A Paired Evaluation of Relational Lookup and Structured Indexing",
+      "abstract": "A health summary can copy a measurement exactly and file it under the wrong person. We test this distinction in Chinese family health handoffs. In a 48-prompt pilot, a single word in the correction identified every intended person. We then constructed 24 fictional scenarios in which earlier messages connect an archive label to a person through up to three reversible mappings. Removing any required mapping leaves identical inputs with opposite answers. We evaluated 1,152 prompts on each of two hosted models. Both solved all 96 matched pairs requiring one lookup. With three lookups, DeepSeek Flash solved 21 pairs and DeepSeek V4 Pro solved 13. Across the 384 three-link summaries, 383 preserved the event text after normalization, but only 205 assigned its identifier correctly. Requesting a four-label index before the handoff raised paired success to 96 and 90, respectively. These results show why record evaluation should check attribution separately from copying. The experiment tests a controlled filing convention and cannot establish clinical safety.",
+      "authors": [
+        "Bing Wu",
+        "Ruiqi Gao"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "primary_category": "cs.CL",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42193",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.42194",
+      "version": 1,
+      "title": "Pressure-induced superconductivity in the Shurikagome compound Dy2-xTi6+xBi9",
+      "abstract": "We report the discovery of pressure-induced superconductivity in a shurikagome lattice compound Dy2-xTi6+xBi9. The superconducting transition in resistance with a maxium TC of about 7 K is observed under pressures up to 28 GPa. However, the Ginzburg Landau (GL) fits to the field-dependent resistive transitions reveal two distinct upper critical fields. The smaller upper critical field may stem from the pressure-induced superconductivity of Bi impurity phase. The larger one substantially exceeds that of the Bi impurity, suggesting a possible intrinsic bulk superconductivity induced by pressure in Dy2-xTi6+xBi9. The mechanism of bulk superconductivity of the shurikagome lattice compound is worth further investigation.",
+      "authors": [
+        "Zewei Wang",
+        "Shu-Xiang Li",
+        "Sheng Xu",
+        "Yueyang Wu",
+        "Haoran Bai",
+        "Tianhao Li",
+        "Zheng Li",
+        "Jun-Jian Mi",
+        "Qian Tao",
+        "Guanghan Cao",
+        "Zhu-An Xu"
+      ],
+      "categories": [
+        "cond-mat.supr-con"
+      ],
+      "primary_category": "cond-mat.supr-con",
+      "published": "2026-12-25T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-29T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.42194",
+      "topics": [
+        "cond-mat"
+      ],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
     }
