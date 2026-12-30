@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:32:01.985962+00:00",
+  "generated_at": "2026-12-30T19:26:43.898085+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -23751,7 +23751,7 @@
       "id": "2612.45813",
       "version": 1,
       "title": "Localizable primal and ultraweak RVPINNs for diffusion-advection-reaction equations",
-      "abstract": "We develop primal and ultraweak robust variational physics-informed neural network formulations for stationary diffusion-advection-reaction equations. A single network approximates the scalar field and its diffusive flux through separate outputs. In the primal formulation, the flux supplies the normal trace on the mesh skeleton. In the ultraweak formulation, both fields enter as volume unknowns and induce their own traces. For coefficient-weighted broken test spaces, we derive elementwise bounds for the residual left unresolved by polynomial tests. Combined with a local bound for weak enforcement of Dirichlet conditions, these yield a posteriori reliability estimates for the weighted scalar gradient and volume-flux errors under exact integration, with mesh-independent constants that may depend on the PDE coefficients. An orthogonal decomposition of the ultraweak constitutive residual allows us to combine its resolved contribution and the computable bound for its unresolved part into a single constitutive penalty, leaving only local scalar Riesz solves.Both resulting training objectives require only first spatial derivatives of the network outputs. Two-dimensional numerical experiments assess their performance on smooth solutions, an advective outflow layer, and a fitted material interface, illustrating the advantage of independent flux approximation at the interface and the benefits and limitations of test-mesh refinement under fixed CPU budgets. On a selected multiscale Poisson problem, both variational losses also yield lower median field errors than neural first-order least squares at a common training budget.",
+      "abstract": "We develop primal and ultraweak robust variational physics-informed neural network formulations for stationary diffusion-advection-reaction equations. A single network approximates the scalar field and its diffusive flux through separate outputs. In the primal formulation, the flux supplies the normal trace on the mesh skeleton. In the ultraweak formulation, both fields enter as volume unknowns and induce their own traces. For coefficient-weighted broken test spaces, we derive elementwise bounds for the residual left unresolved by polynomial tests. Combined with a local bound for weak enforcement of Dirichlet conditions, these yield a posteriori reliability estimates for the weighted scalar gradient and volume-flux errors under exact integration, with mesh-independent constants that may depend on the PDE coefficients. An orthogonal decomposition of the ultraweak constitutive residual allows us to combine its resolved contribution and the computable bound for its unresolved part into a single constitutive penalty, leaving only local scalar Riesz solves. Both resulting training objectives require only first spatial derivatives of the network outputs. Two-dimensional numerical experiments assess their performance on smooth solutions, an advective outflow layer, and a fitted material interface, illustrating the advantage of independent flux approximation at the interface and the benefits and limitations of test-mesh refinement under fixed CPU budgets. On a selected multiscale Poisson problem, both variational losses also yield lower median field errors than neural first-order least squares at a common training budget.",
       "authors": [
         "Francisca Álvarez",
         "Paulina Sepúlveda",
@@ -55641,6 +55641,79 @@
       "doi": ""
     },
     {
+      "id": "2612.44433",
+      "version": 1,
+      "title": "Giant Piezo-Shear in Layered Ferroelectric In2Se3 and driven electronic instabilities",
+      "abstract": "Shear-driven ferroelastic phase transitions offer pathways to ultra-low-power, adaptive electronic functionalities, but require materials platforms that combine strong electromechanical coupling with polymorphism, CMOS integrability, and scalability. Conventional perovskite ferroic oxides exhibit large responses, yet are limited by integration challenges and the degradation of ferroic order at reduced dimensions, motivating the search for alternative ferroelastic semiconducting platforms. Here we show that alpha-In2Se3, a layered ferroelectric (and ferroelastic) semiconductor, exhibits the highest piezoelectric shear coefficient (d15 = 2800 pm/V) among various material systems, surpassing even the giant responses shown by Pb-based relaxor ferroelectrics. This large response enables efficient conversion of modest in-plane electric fields (7 kV/cm) into a large shear response (eigenstrain = 0.5%), driving reversible martensitic phase transitions. In transistor geometries, the transition produces gate-tunable electronic instabilities, i.e., negative differential resistance in output characteristics, accompanied by correlated electromechanical instabilities. Electron microscopy reveals that, at the atomic scale, interlayer sliding, moire pattern formation, and intralayer shear, mechanisms specific to layered materials and fundamentally different from those in conventional ferroics, act as precursors to the transition. These results establish alpha-In2Se3 as a unique ferroelastic semiconducting platform that harnesses field-coupled, shear-induced phase transitions toward multifunctional, energy-efficient, adaptive, and neuromorphic devices.",
+      "authors": [
+        "Jishnu Ghosh",
+        "Binoy Krishna De",
+        "Shubham Parate",
+        "Anshuman Patra",
+        "Arup Basak",
+        "Shreyas Agarwal",
+        "Vivek Dey",
+        "Krishnendu Mukhopadhyay",
+        "Abhinav Agarwal",
+        "Gopesh Kumar Gupta",
+        "Kenji Watanabe",
+        "Takashi Taniguchi",
+        "Ritesh Agarwal",
+        "Digbijoy Nath",
+        "Pavan Nukala"
+      ],
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "primary_category": "cond-mat.mtrl-sci",
+      "published": "2026-12-28T08:02:47Z",
+      "updated": "2026-12-28T08:02:47Z",
+      "link": "https://arxiv.org/abs/2612.44433",
+      "topics": [
+        "many-body"
+      ],
+      "doi": ""
+    },
+    {
+      "id": "2612.44432",
+      "version": 1,
+      "title": "Universality of the critical two-dimensional KPZ field for asymmetric growth equations",
+      "abstract": "We study the critical window of the planar Kardar-Parisi-Zhang equation with a smooth uniformly convex growth law and a noise covariance that may change sign. Earlier work required an even law whose averaged quartic Hessian is scalar. We remove both symmetry assumptions and resolve the open problem of anisotropic quartic terms. In a frame moving with a deterministic velocity, given by the derivative of a finite-time pressure, the normalized masses and the centered heights converge jointly to the critical stochastic heat flow and its renormalized logarithm, for measurable initial data. The critical parameter is shifted by $4π\\operatorname{tr}\\mathsf B$, where $\\mathsf B$ is the quartic Hessian averaged over the free slope covariance. Its trace-free part has no effect, and the cubic term changes the velocity alone, through a martingale cancellation. The velocity depends on the law away from the origin, and the fourth derivative at the origin determines the parameter.",
+      "authors": [
+        "My Ha Le",
+        "Luong Minh Doan",
+        "Tuan Ngoc Do"
+      ],
+      "categories": [
+        "math.PR",
+        "math-ph"
+      ],
+      "primary_category": "math.PR",
+      "published": "2026-12-28T08:02:45Z",
+      "updated": "2026-12-28T08:02:45Z",
+      "link": "https://arxiv.org/abs/2612.44432",
+      "topics": [],
+      "doi": ""
+    },
+    {
+      "id": "2612.44431",
+      "version": 1,
+      "title": "Strong Completeness of Causal and Chronological Future Modal Logics in Minkowski Spacetime",
+      "abstract": "We extend the weak completeness results of Goldblatt (1980) and Shapirovsky--Shehtman (2003) to strong completeness of $S4.2$ and $OI.2$ with respect to $(\\mathbb{R}^n,\\le)$ and $(\\mathbb{R}^n,<)$, respectively, for all $n\\geq2$. Here, $\\le$ and $<$ are the reflexive causal and irreflexive chronological future relations in $n$-dimensional Minkowski spacetime. Can reasoning about an event's possible futures distinguish spacetime dimensions given infinitely many premises? With countably infinitely many propositional variables, the answer is \"No\": each relation brings the same local consequences in every dimension $n\\geq2$. The proofs of both theorems use the branching structure of a two-dimensional future cone to pull truth back from a countable model to spacetime.",
+      "authors": [
+        "Shu Suzuki"
+      ],
+      "categories": [
+        "math.LO"
+      ],
+      "primary_category": "math.LO",
+      "published": "2026-12-28T07:59:45Z",
+      "updated": "2026-12-28T07:59:45Z",
+      "link": "https://arxiv.org/abs/2612.44431",
+      "topics": [],
+      "doi": ""
+    },
+    {
       "id": "2612.44430",
       "version": 1,
       "title": "Enoch-Muse: A Testbed for Longitudinal Studies of Persistent Multi-Agent Interaction",
@@ -74809,6 +74882,26 @@
       "metadata_source": "arXiv OAI-PMH"
     },
     {
+      "id": "2612.45040",
+      "version": 1,
+      "title": "AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control",
+      "abstract": "Scaling generalist vision-language-action (VLA) foundation models to diverse robots and long-horizon real-world tasks requires more than raw data volume. Existing policies remain constrained by noisy, unaligned multi-source trajectories that cap pretraining quality, closed language-only interfaces isolated from planning agents, and stateless or linearly growing history mechanisms that break down over extended horizons. We propose AlphaBrain 2.0, an embodied foundation model pairing a vision-language backbone with a geometry-aware flow-matching action expert via two-stage pretraining. First, to raise the pretraining ceiling, an end-to-end data pipeline cleans, finely annotates, and aligns heterogeneous robot, handheld, egocentric, and simulation demonstrations into a unified cross-embodiment state-action space with statistics-guided mixing. Second, to scale alongside frontier foundation models and planning agents, Harness-friendly conditioning natively accepts diverse prompts (subtask instructions, spatial goals, and visual subgoals) for hierarchical collaboration and asynchronous intervention. Third, we introduce SynapMem, a decoupled fast-weight episodic memory that compresses interaction history into a fixed-size state for ultra-long-horizon memory at strictly $O(1)$ per-step cost, paired with online uncertainty monitoring for safe execution. Fine-tuned from a single pretrained checkpoint without architectural changes, AlphaBrain 2.0 achieves state-of-the-art manipulation performance, ranking first on RoboTwin 2.0 (93.2%), RoboCasa365 (64.7%), and RoboDojo (46.8% success, 50.87 score) as of December 23, 2026. It also reaches 98.3% on LIBERO and 77.50% mean success on real-world AlphaBot 2 tasks, while SynapMem lifts closed-loop success under partial observability to 2.43x over a memoryless baseline at flat runtime cost.",
+      "authors": [
+        "AI2 Robotics XLab Team"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-28T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-30T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.45040",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
       "id": "2612.45394",
       "version": 1,
       "title": "Resummed Power Corrections in Deeply Virtual Compton Scattering with Nuclei",
@@ -82774,26 +82867,6 @@
       "metadata_source": "arXiv OAI-PMH"
     },
     {
-      "id": "2612.45040",
-      "version": 1,
-      "title": "AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control",
-      "abstract": "Scaling generalist vision-language-action (VLA) foundation models to diverse robots and long-horizon real-world tasks requires more than raw data volume. Existing policies remain constrained by noisy, unaligned multi-source trajectories that cap pretraining quality, closed language-only interfaces isolated from planning agents, and stateless or linearly growing history mechanisms that break down over extended horizons. We propose AlphaBrain 2.0, an embodied foundation model pairing a vision-language backbone with a geometry-aware flow-matching action expert via two-stage pretraining. First, to raise the pretraining ceiling, an end-to-end data pipeline cleans, finely annotates, and aligns heterogeneous robot, handheld, egocentric, and simulation demonstrations into a unified cross-embodiment state-action space with statistics-guided mixing. Second, to scale alongside frontier foundation models and planning agents, Harness-friendly conditioning natively accepts diverse prompts (subtask instructions, spatial goals, and visual subgoals) for hierarchical collaboration and asynchronous intervention. Third, we introduce SynapMem, a decoupled fast-weight episodic memory that compresses interaction history into a fixed-size state for ultra-long-horizon memory at strictly $O(1)$ per-step cost, paired with online uncertainty monitoring for safe execution. Fine-tuned from a single pretrained checkpoint without architectural changes, AlphaBrain 2.0 achieves state-of-the-art manipulation performance, ranking first on RoboTwin 2.0 (93.2%), RoboCasa365 (64.7%), and RoboDojo (46.8% success, 50.87 score) as of December 23, 2026. It also reaches 98.3% on LIBERO and 77.50% mean success on real-world AlphaBot 2 tasks, while SynapMem lifts closed-loop success under partial observability to 2.43x over a memoryless baseline at flat runtime cost.",
-      "authors": [
-        "AI2 Robotics XLab Team"
-      ],
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.45040",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
       "id": "2612.45039",
       "version": 1,
       "title": "Assessing Embodiment of an Ankle Exoskeleton: Can Wearable Robotic Assistance Preserve Agency?",
@@ -83404,75 +83477,6 @@
       "published_date_precision": "day",
       "updated": "2026-12-29T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.45012",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.45011",
-      "version": 1,
-      "title": "Collective Modes of Expert Differentiation in Mixture-of-Experts Models",
-      "abstract": "An important problem in the theory of deep learning is to relate the microscopic origin of a collective instability to its growth rate and observable signatures. In mixtures of experts, the router distributes the training signal among the experts, whose outputs in turn influence the router gradient. We show that this feedback can amplify differences between initially identical experts even when the experts and the router are separately stable. For gradient descent with a fixed learning rate and preconditioner in each sector, the expert and router response times along a single critical mode add to set the time scale of growth and relaxation as its restoring force vanishes. Permutation symmetry can hide this growth from the combined output to first order. With the mean expert and router parameters fixed, we construct two tasks with identical parameter trajectories and full-batch mean losses along a split into two equal groups but different numbers of unstable groups. We trace this difference to a cubic interaction that vanishes along the split and derive its coefficient from the training signal at duplication. If this coefficient is fixed and nonzero, its sign selects the unstable group near onset for a given direction of separation. Measurements in a replicated language-model layer support the additive law and confirm the predicted selection. In a pretrained sparse layer, a scalar approximation to the coupling accurately predicts measured short-term distances between trajectories yet admits learning rates that a directional curvature test rules out for the linearized update at the checkpoint.",
-      "authors": [
-        "Xinyu Zhang"
-      ],
-      "categories": [
-        "cond-mat.dis-nn",
-        "cs.LG"
-      ],
-      "primary_category": "cond-mat.dis-nn",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.45011",
-      "topics": [
-        "computer-ai"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.45010",
-      "version": 1,
-      "title": "Trainable Symmetric Stochastic Denoisers for Convergent Image Reconstruction",
-      "abstract": "Deep denoisers can deliver high-quality reconstructions in iterative imaging methods, but establishing convergence of the resulting iterations remains challenging. Such guarantees typically require global properties such as nonexpansiveness, which are difficult to enforce for nonlinear denoisers. Linear denoisers offer a more tractable alternative, as their spectral properties can be analyzed and controlled directly, but often compromise with reconstruction quality due to limited expressive power. In this paper, we show that we can maintain the theoretical advantages of the linear denoisers without any compromise with the reconstruction quality. For this, we propose DSG-SSD and Metro-SSD, two trainable linear denoisers that differ in a normalization scheme. We show that using a DRUNet feature extractor and a multi-head attention predictor to predict affinity of the pixels of a given reference image, we can match or outperform existing state-of-the-art nonlinear baselines in iterative reconstructions.",
-      "authors": [
-        "Trishit Mukherjee",
-        "Arghya Sinha",
-        "Kunal N. Chaudhury"
-      ],
-      "categories": [
-        "eess.IV",
-        "cs.CV"
-      ],
-      "primary_category": "eess.IV",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.45010",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.45009",
-      "version": 1,
-      "title": "RTS-Bench for Measuring Repeatability and Transfer After First Success in Open-Weight LLMs",
-      "abstract": "How much does a note saved at first success help a frozen language model solve the problem again or handle a variant? RTS-Bench clears history before each trial and randomizes memory interventions at the same solved checkpoint. Task-specific notes improve five-trial repeatability over length-matched shuffled notes on two Qwen models; the pooled Phi-4-mini estimate is inconclusive. On a shared roster, neither Qwen model shows a Holm-adjusted advantage over shuffle for failure-only Reflexion, frozen-bank ExpeL, or A-MEM with within-task updates, and ExpeL lowers Qwen4 end-to-end retention relative to stateless search. On Qwen4's pooled solved math pairs, rewritten and scrubbed notes yield larger single-trial gains on originals than variants in exploratory comparisons with shuffle and clear. In a pre-registered synthetic rule-invalidation stress-test with zero blind recovery, Phi-4-mini shows Holm-adjusted stale-rule overrides over clear and a rule-validity interaction, attenuating toward ceiling on stronger models. A single passing probe can admit harmful notes. Strict paired gating raises the ratio of favorable to unfavorable acceptance rates but rejects most favorable cases; with two probes per arm, an online tie rule costs four probes per solved task without a reliable pooled gain over keeping all notes.",
-      "authors": [
-        "Zhenyu Peng",
-        "Tingting Wang",
-        "Xingxuan Zhang",
-        "Yuanyi Zheng"
-      ],
-      "categories": [
-        "cs.AI"
-      ],
-      "primary_category": "cs.AI",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.45009",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
