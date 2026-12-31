@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:26:43.898085+00:00",
+  "generated_at": "2026-12-31T00:40:05.177090+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -54879,6 +54879,72 @@
       "metadata_source": "arXiv OAI-PMH"
     },
     {
+      "id": "2612.40919",
+      "version": 1,
+      "title": "The James constant and a Liouville theorem for the Navier-Stokes equations",
+      "abstract": "We use the James constant to quantify angular cancellation in the Navier-Stokes nonlinearity and establish two classes of Liouville criteria without assuming axisymmetry. Following Gao and Lau [2], the James constant of a Banach space $X$ is defined by $$ J(X)=\\sup _{\\|x\\|=\\|y\\|=1} \\min \\{\\|x+y\\|,\\|x-y\\|\\} . $$ Motivated by the duality results in [7,8], we associate normed planes with angular fluctuations and the full velocity field. Let $u$ be a bounded weak solution of the three-dimensional Navier-Stokes equations on $\\mathbb{R}^3 \\times(-\\infty, 0)$ with viscosity $v>0$ satisfying $|u| \\leq C / r$, where $r$ denotes the distance to a fixed axis. We prove that $u \\equiv$ 0 if, for some integer $N \\geq \\max \\{66,2+2 C / v\\}$, almost every circle with nonzero fluctuation satisfies $$ J\\left(X_{u, π/ N}\\right)=J\\left(X_{u, π/ N}^*\\right)>2 \\cos \\fracπ{2 N} . $$ In particular, equivariance under a single rotation through $π/ N$ suffices. In the axisymmetric case, this criterion reduces to the Liouville theorem of Koch, Nadirashvili, Seregin and Šverák [1, Theorem 5.3]. The threshold is sharp for the angular Fourier estimate. Without any decay assumption, we also prove vanishing if almost every nonzero circular profile $U$ of the full velocity admits a real $N \\geq \\max \\left\\{66,2+7 r\\|U\\|_{\\infty} /(5 v)\\right\\}$ with $J\\left(\\widetilde{X}_{u, π/ N}\\right) \\geq \\sqrt{3}$. This proof is independent of the axisymmetric theorem. Combining Gowers norms with the James constant, we control the projected quadratic stress for arbitrarily many consecutive harmonics. If the energy-normalized mixed box norm is maximal on almost every nonzero circle, then $J\\left(\\widetilde{X}_{u, h}\\right)=\\sqrt{3-\\cos h}$ there for every $h$.",
+      "authors": [
+        "Qi Liu"
+      ],
+      "categories": [
+        "math.FA"
+      ],
+      "primary_category": "math.FA",
+      "published": "2026-12-29T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-30T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.40919",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.40716",
+      "version": 1,
+      "title": "The maximum of the $I_{3322}$ Bell inequality up to local dimension eleven is $1/4$",
+      "abstract": "The $I_{3322}$ inequality is the simplest bipartite Bell inequality after CHSH, and its maximal quantum value is not attained in finite dimension. Let $β_k$ be its maximum when both local dimensions are at most $k$. Pauwels proved $β_2=1/4$ and left $k\\ge 3$ open. We prove that $β_k=1/4$ for $2\\le k\\le11$ and $β_k>1/4$ for $k\\ge12$, as numerical results of Pál and Vértesi suggested. So a value above $1/4$ certifies Schmidt number at least twelve, and twelve is the best possible. More generally, if the first two measurements of one party are projective and have at most four two-dimensional Jordan blocks, then $I_{3322}\\le1/4$ in any finite dimension, for every state and for all other measurements; with five blocks this holds if the first two measurements of both parties are projective and no Jordan angle of the other party is larger than all those of this one. The proof uses a matrix weight that depends on the third observable of one party through the solution of a linear matrix equation. It leaves inequalities in two real parameters, one for each party, which follow from a certificate that two independent programs check in integer arithmetic. For qutrits there is a simpler proof, also with a certificate, and the strategies with value $1/4$ are exactly the known one-parameter family on a maximally entangled pair of qubits. By another exact certificate, open chains with at most eleven Schmidt coefficients have value at most $1/4-10^{-4}$. For projective first two measurements, $I_{3322}\\le1/4$ also holds in any finite dimension when $\\|A_1-A_2\\|\\le0.6196$ or $\\|B_1-B_2\\|\\le0.6196$ in operator norm (in the two-qubit strategy these norms are $1/2$), when $\\|A_1-A_2\\|$ and $\\|B_1-B_2\\|$ are at most $0.855$, and when no Jordan angle of one party is between $24.6^\\circ$ and $32^\\circ$. The last two conditions are nearly sharp.",
+      "authors": [
+        "Maurizio Falconi"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "primary_category": "quant-ph",
+      "published": "2026-12-29T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-30T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.40716",
+      "topics": [
+        "foundations",
+        "entanglement-steering"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.40203",
+      "version": 1,
+      "title": "Global Complexity of Quasi-Newton Method for Linear Equality Constrained Problem",
+      "abstract": "Recent advances in quasi-Newton methods have established explicit non-asymptotic global convergence rates for unconstrained optimization, while analogous guarantees for constrained optimization remain largely unexplored. In this paper, we propose a BFGS-type quasi-Newton method with an inexact line search for linear equality-constrained optimization (BFGS LECO). The proposed method operates directly on the constrained problem, uses only first-order gradient information, and requires only matrix-vector multiplications at each iteration, avoiding explicit Hessian computations and linear system solves. We establish explicit non-asymptotic global linear and superlinear convergence rates under gradient Lipschitz continuity, strong convexity of the KKT matrix, and Hessian Lipschitz continuity. We further extend our analysis to self-concordant objective functions. To the best of our knowledge, these results provide the first explicit non-asymptotic global superlinear convergence guarantees for a quasi-Newton method in constrained convex optimization. Numerical experiments corroborate our theoretical findings.",
+      "authors": [
+        "Qiujiang Jin",
+        "Hang Yu"
+      ],
+      "categories": [
+        "math.OC",
+        "cs.NA",
+        "math.NA"
+      ],
+      "primary_category": "math.OC",
+      "published": "2026-12-29T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-30T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.40203",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
       "id": "2612.45358",
       "version": 2,
       "title": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
@@ -83411,72 +83477,6 @@
       "published_date_precision": "day",
       "updated": "2026-12-29T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.45016",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.45014",
-      "version": 1,
-      "title": "Ruri v2 and v3: Scaling Synthetic Training Data for Japanese Text Embeddings",
-      "abstract": "We report the development of Ruri v2 and v3, general-purpose Japanese text embedding models. For Ruri v2, we found that merging two models independently pre-trained on different datasets improved retrieval performance. For Ruri v3, we generated search queries from Japanese Web documents and translated English text pairs into Japanese. Together with existing datasets, these data yielded approximately 216 million pairs for contrastive pre- training. We also employed ModernBERT-Ja to extend the maximum input length from 512 to 8,192 tokens. On the 16 datasets of the Japanese Massive Text Embedding Benchmark (JMTEB) used in this study, Ruri v3 310M achieved an average score of 77.24. Even the smallest model, Ruri v3 30M, achieved a score comparable to that of Ruri v2 large (74.51 vs. 74.55).",
-      "authors": [
-        "Hayato Tsukagoshi",
-        "Ryohei Sasano"
-      ],
-      "categories": [
-        "cs.CL"
-      ],
-      "primary_category": "cs.CL",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.45014",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.45013",
-      "version": 1,
-      "title": "Ruling Out Constant-Factor Approximations for Hitting Lines and Point Guarding",
-      "abstract": "Hitting Lines, its dual Point Line Cover, and Point Guarding are fundamental problems in computational geometry. A longstanding question is whether any of them admits a polynomial-time constant-factor approximation. We show that for each of the three problems and every fixed constant $ρ\\ge 1$, approximating the optimum within a factor of $ρ$ is strongly NP-hard.",
-      "authors": [
-        "Rathish Das",
-        "Hao Sun",
-        "Shallu Tomer"
-      ],
-      "categories": [
-        "cs.CG"
-      ],
-      "primary_category": "cs.CG",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.45013",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.45012",
-      "version": 1,
-      "title": "Computability and Complexity in Value Distribution Theory",
-      "abstract": "We construct polynomial-time computable entire functions with non-computable order, zero exponent of convergence, finite limit on the positive real axis, or deficiency at zero. We obtain similar results for computable Blaschke products, constructing examples with prescribed non-computable values of boundary zero exponent and the logarithmic order of the derivative. From the latter, we also derive a construction of a computable meromorphic function with infinitely many poles and a prescribed non-computable order in the plane.",
-      "authors": [
-        "Qiandu He",
-        "Zhiqiang Li",
-        "Chengliang Tan",
-        "Michael Yampolsky"
-      ],
-      "categories": [
-        "math.CV"
-      ],
-      "primary_category": "math.CV",
-      "published": "2026-12-28T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-29T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.45012",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
