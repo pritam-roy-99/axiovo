@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:53:13.778219+00:00",
+  "generated_at": "2027-01-01T09:40:23.601930+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -28577,11 +28577,13 @@
         "cs.CL"
       ],
       "primary_category": "cs.LG",
-      "published": "2026-12-30T05:51:59Z",
-      "updated": "2026-12-30T05:51:59Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47817",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47816",
@@ -28596,11 +28598,13 @@
         "math.RA"
       ],
       "primary_category": "math.RA",
-      "published": "2026-12-30T05:51:36Z",
-      "updated": "2026-12-30T05:51:36Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47816",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47815",
@@ -28614,11 +28618,13 @@
         "math.RA"
       ],
       "primary_category": "math.RA",
-      "published": "2026-12-30T05:50:07Z",
-      "updated": "2026-12-30T05:50:07Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47815",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47814",
@@ -28650,11 +28656,13 @@
         "cs.AI"
       ],
       "primary_category": "cs.AI",
-      "published": "2026-12-30T05:49:31Z",
-      "updated": "2026-12-30T05:49:31Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47814",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47813",
@@ -28669,13 +28677,15 @@
         "math.AP"
       ],
       "primary_category": "math.AP",
-      "published": "2026-12-30T05:49:10Z",
-      "updated": "2026-12-30T05:49:10Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47813",
       "topics": [
         "open-systems"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47812",
@@ -28692,13 +28702,15 @@
         "quant-ph"
       ],
       "primary_category": "cond-mat.stat-mech",
-      "published": "2026-12-30T05:47:28Z",
-      "updated": "2026-12-30T05:47:28Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47812",
       "topics": [
         "open-systems"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47811",
@@ -28712,11 +28724,13 @@
         "math.AP"
       ],
       "primary_category": "math.AP",
-      "published": "2026-12-30T05:46:48Z",
-      "updated": "2026-12-30T05:46:48Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47811",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47810",
@@ -28733,11 +28747,13 @@
         "cs.MA"
       ],
       "primary_category": "cs.LG",
-      "published": "2026-12-30T05:46:00Z",
-      "updated": "2026-12-30T05:46:00Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47810",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47809",
@@ -28753,11 +28769,13 @@
         "math.AP"
       ],
       "primary_category": "math.DG",
-      "published": "2026-12-30T05:45:55Z",
-      "updated": "2026-12-30T05:45:55Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47809",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47808",
@@ -28773,11 +28791,13 @@
         "math.HO"
       ],
       "primary_category": "math.LO",
-      "published": "2026-12-30T05:44:41Z",
-      "updated": "2026-12-30T05:44:41Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47808",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47807",
@@ -28792,11 +28812,13 @@
         "math.DG"
       ],
       "primary_category": "math.DG",
-      "published": "2026-12-30T05:41:52Z",
-      "updated": "2026-12-30T05:41:52Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47807",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47806",
@@ -40141,6 +40163,150 @@
       "published_date_precision": "day",
       "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2411.18235",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2611.14214",
+      "version": 1,
+      "title": "Classical phase unwrapping enables large-time-step unitary quantum Krylov subspace diagonalization",
+      "abstract": "Unitary quantum Krylov subspace diagonalization (UQKSD) obtains molecular energies from real-time evolution, with shallower circuits than quantum phase estimation and without the Pauli-term sampling of variational methods. Its time step $τ$, however, faces a tension. A small $τ$ makes the overlap matrix ill-conditioned. We show that, with noisy measurements and a fixed total evolution time, decreasing $τ$ beyond a certain point adds Krylov vectors but no accuracy, and makes the energy strongly sensitive to the thresholding cutoff. This point lies a few Krylov vectors above $TΔE_{ref}/2π$, where $T$ is the total evolution time and $ΔE_{ref}$ the energy range of the eigenstates in the reference state. A large $τ$ improves the conditioning and makes the energy less sensitive to the cutoff, but the energies are then known only modulo $2π/τ$, so UQKSD has so far been restricted to small $τ$. We present Classical Unwrapping for Resolving Eigenvalues (CURE-QKSD), a classical method that recovers the missing multiples of $2π/τ$ without changing the UQKSD circuits. It narrows the possible energies with a window set by classical estimates and picks the correct one with UQKSD runs at different time steps. In noiseless tests on six molecules with 12-20 qubits, CURE-QKSD recovers the missing multiple correctly for every targeted energy, and resolves two H$_2$O states 38 mHa apart with 67 Krylov vectors, where an unaliased time step would need at least 562 for the same evolution time. With noise, it reaches chemical accuracy at aliased time steps with at most one additional run, where the uncorrected energies are off by 0.7-115 Ha. The number of runs grows only logarithmically with the width of the energy window. CURE-QKSD thus removes the restriction to small time steps, so UQKSD can reach a given evolution time with a small, well-conditioned Krylov basis.",
+      "authors": [
+        "Tushar Kumar Jain",
+        "Rahul Maitra",
+        "Nicholas J. Mayhall"
+      ],
+      "categories": [
+        "quant-ph",
+        "physics.chem-ph"
+      ],
+      "primary_category": "quant-ph",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2611.14214",
+      "topics": [
+        "metrology"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2610.05025",
+      "version": 1,
+      "title": "Triggering Generalist Reasoning via Predictive Uncertainty for Dual-System VLA",
+      "abstract": "Dual-system Vision-Language-Action (VLA) models improve real-time robotic control by pairing a slow, reasoning-capable generalist with a fast specialist action expert. However, existing methods invoke the generalist at a fixed frequency, ignoring the fact that decision-making complexity varies throughout a rollout. This static strategy wastes computation in easy phases and can delay renewed reasoning when the scene changes unexpectedly. We propose TUD (Triggering generalist reasoning via predictive Uncertainty for Dual-system VLA), an adaptive inference framework that selectively skips unnecessary generalist calls. TUD measures the cross-step dispersion of action re-predictions at the upcoming chunk slot under the cached generalist context, as a predictive uncertainty signal. This signal captures how much the future action plan shifts as new observations arrive and is computed from forwards the architecture already runs, requiring neither manual phase labels nor an auxiliary uncertainty model. On VLA-Arena, it achieves a higher success rate at matched call budgets than alternative uncertainty baselines while maintaining low wall-clock overhead, and more consistently separates successful from failed rollouts. Also, TUD finds a more favorable cost-success trade-off than non-adaptive baselines, tracing an entire operating curve as a single threshold is varied, and substantially reduces VLM calls at matched success rate. The same trade-off appears in our real-robot experiments, where TUD cuts generalist calls by 75% relative to the strongest fixed-interval baseline while achieving an even higher success rate. Our results suggest that predictive uncertainty provides a practical criterion for adaptive reasoning in efficient VLA control.",
+      "authors": [
+        "Hyemin Yang",
+        "Wooseong Jeong",
+        "Giwon Lee",
+        "Kuk-Jin Yoon"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2610.05025",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2605.12061",
+      "version": 1,
+      "title": "SAGE: A Self-Evolving Agentic Graph-Memory Engine for Structure-Aware Associative Memory",
+      "abstract": "Long-term memory is becoming a central bottleneck for language agents. Existing RAG and GraphRAG systems largely treat memory graphs as static retrieval middleware, which limits their ability to recover complete evidence chains from partial cues, exploit reusable graph-structural roles, and improve the memory itself through downstream feedback. We introduce SAGE, a Self-evolving Agentic Graph-memory Engine that models graph memory as a dynamic long-term memory substrate. SAGE couples two roles: a memory writer that incrementally constructs structured graph memory from interaction histories, and a Graph Foundation Model-based memory reader to perform retrieval and provide feedback to the memory writer. We provide rigorous theoretical analyses supporting the effectiveness of carefully designed architectural components and the framework. Across multi-hop QA, open-domain transfer, and long-term agent memory, SAGE achieves the best overall rank on multi-hop QA after two self-evolution rounds, delivers millisecond-level retrieval latency, and generalizes strongly under zero-shot open-domain transfer. As a drop-in retrieval backend for MemOS, Memobase, and Zep, it boosts LongMemEval accuracy by 7.4 to 9.8 points after one evolution round while consistently improving Memory QA correctness and reducing hallucination on HaluMem. Our code is available at https://anonymous.4open.science/r/Unified-Representation-A9D9/.",
+      "authors": [
+        "Juntong Wang",
+        "Haoyue Zhao",
+        "guanghui Pan",
+        "Xiyuan Wang",
+        "Yanbo Wang",
+        "Qiyan Deng",
+        "Muhan Zhang"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2605.12061",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2602.16702",
+      "version": 1,
+      "title": "Grounding-Aware Principles for Multi-Route Reasoning in Vision-Language Agents",
+      "abstract": "Vision-language (VL) agents increasingly combine extended reasoning with external visual tools. Yet, in fixed-image tasks, long traces can drift from the image as generated text accumulates, while a model given incorrect tool outputs may build its subsequent reasoning on those errors. These limitations raise the question of how inference-time computation can improve reasoning while allowing agents to use visual tools without blindly trusting them. To address this question, we propose Grounding-Aware Principles (GAP), a training-free method that evolves compact reasoning principles rather than simply extending a single reasoning chain. Each principle guides the VL model to generate multiple independent routes from the image and prompt. A frozen grounding tool provides object IDs, which GAP uses to check grounded-object reference validity. GAP scores each principle using four signals: grounded-object reference validity, population-level answer consensus, within-principle route diversity, and representative-answer uncertainty. Across the evaluated object-hallucination benchmarks, GAP improves HallusionBench and AMBER-d. Broader evaluations spanning reasoning, knowledge, OCR, documents, diagrams, and real-world imagery show that GAP remains competitive across general VL capabilities. Cross-architecture and model-scale experiments provide evidence that the principle-selection mechanism transfers beyond a single backbone, while controlled ablations support the contributions of both multi-route exploration and evolutionary selection. Under parallel execution, GAP reduces serial latency relative to sequential reasoning. Together, these results suggest that scaling over grounding-aware principles can preserve visual evidence more effectively than simply extending a single reasoning chain.",
+      "authors": [
+        "Mingjia Shi",
+        "Yinhan He",
+        "Yaochen Zhu",
+        "Cassie Dong",
+        "Jundong Li"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2602.16702",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2512.08287",
+      "version": 1,
+      "title": "Ultrafast light-induced formation of a metastable hidden state in bismuth vanadate",
+      "abstract": "Bismuth vanadate (BiVO$_4$) is a key photocatalyst for solar fuel applications, yet fundamental questions remain regarding the nature of photogenerated polaronic states and the lattice dynamics that govern its light-to-chemical pathways. Here, we use femtosecond optical pump-X-ray probe measurements to track the photoinduced electronic and structural dynamics in BiVO$_4$ across multiple length and time scales. Transient X-ray absorption spectroscopy captures sub-picosecond electron localization within VO$_4$ tetrahedra, consistent with small polaron formation, whereas time-resolved X-ray diffraction reveals a slower, multi-picosecond lattice reorganization into a hidden photoexcited state that is structurally distinct from both the monoclinic ground state and the high-temperature tetragonal phase. Supported by density functional theory, we show that hole-lattice interactions dynamically reduce the ground state monoclinic distortion, stabilizing the hidden state. Our results demonstrate that electron- and hole-lattice coupling jointly shape the excited state landscape, with implications for carrier transport, interfacial energetics, and light-to-chemical energy conversion pathways.",
+      "authors": [
+        "Viktoria F. Kunzelmann",
+        "Verena Streibel",
+        "Philip Schwinghammer",
+        "Philipp Kollenz",
+        "Burak Guzelturk",
+        "Franziska S. Hegner",
+        "Lissa Eyre",
+        "Frederico P. Delgado",
+        "Tsedenia A. Zewdie",
+        "Markus W. Heindl",
+        "Danyellen D. Monteiro Galindo",
+        "Daniel Sandner",
+        "Guanda Zhou",
+        "Elise Sirotti",
+        "Stanislav Bodnar",
+        "Yifeng Jiang",
+        "Yohei Uemura",
+        "Tobias Eklund",
+        "Frederico Lima",
+        "Xinchao Huang",
+        "Doriana Vinci",
+        "Fernando Ardana Lamas",
+        "Peter Zalden",
+        "Hristo Iglev",
+        "David A. Egger",
+        "Felix Deschler",
+        "Ian D. Sharp"
+      ],
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "primary_category": "cond-mat.mtrl-sci",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2512.08287",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
@@ -81217,116 +81383,6 @@
       "published_date_precision": "day",
       "updated": "2026-12-30T00:00:00Z",
       "link": "https://arxiv.org/abs/2611.11019",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.08836",
-      "version": 1,
-      "title": "Random Harmonics and LP Integrality Gaps for Polynomial Optimization on the Sphere",
-      "abstract": "How well can one linear program bound the maximum absolute value of a polynomial in $n$ variables on the unit sphere? Suppose we choose $M$ inequalities on the moments before seeing the polynomial. For fixed polynomial degree $d$ and moment degree $q$, the smallest worst-case integrality gap is $Θ_{d,q}(n^{(d-1)/2}/\\sqrt{\\log M})$ for $C_{d,q}\\log n\\le \\log M\\le n$. We attain the upper bound with an explicit list of squares of degree-$(q/2)$ forms with integer coefficients. We start by enumerating short integer vectors on pairs of blocks of $O_{d,q}(\\log M)$ coordinates each. The lower bound allows any inequalities valid for all distributions on the sphere. Here $P$ is homogeneous of even degree $d\\ge2$ and $q\\le n$ is a positive multiple of $2d$. Subject to the sphere identities and the $M$ inequalities, we maximize the value the moments assign to $P^{q/d}$ and take the $d/q$ power of the answer. Can we use fewer inequalities if we allow extra variables? Before seeing $P$, fix a polyhedron with $M$ inequalities and a map from the sphere into it. The affine objective must agree with $P^{q/d}$ on the lifted points. Degree-$q$ sum-of-squares (SoS) gives a factor of $O_d((n/q)^{d/2-1})$. For fixed $K>0$, achieving a factor $K(n/q)^{d/2-1}$ on at least half the inputs requires $\\log(2M)=Ω_{d,K}(q(n/q)^{1/(d+1)})$. For the original moment variables we get $\\log(2M)=Ω_{d,K}(n)$. Both bounds hold as $q$ grows, for a random unit spherical harmonic or a tensor with independent standard Gaussian entries. For $d\\ge4$, our goal is an integrality gap matching the SoS guarantee. We prove two estimates towards this goal. For every unit spherical harmonic $P$ of degree $d$, the degree-$q$ harmonic part of $P^{q/d}$ has squared $L^2$ norm at least $(q/d)!\\exp(-O(q^2/n))$. For a random unit harmonic, we compute the covariance of this projection.",
-      "authors": [
-        "Mrinalkanti Ghosh"
-      ],
-      "categories": [
-        "cs.CC"
-      ],
-      "primary_category": "cs.CC",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.08836",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.08406",
-      "version": 1,
-      "title": "Exotic smooth structures on complex projective spaces",
-      "abstract": "We prove that every complex projective space $\\mathbb{CP}^n$ with $n\\geq4$ admits an exotic smooth structure. Using the Hurewicz image in topological modular forms and certain $β$-families at the primes $2$ and $3$, we construct stable cohomotopy classes on $\\mathbb{CP}^n$. We establish a criterion in terms of the Atiyah-Hirzebruch filtration and use it to show that these classes represent nonzero elements of the concordance group of $\\mathbb{CP}^n$. For each such $n\\geq4$, there exists an exotic $\\mathbb{CP}^n$ whose cotangent bundle, equipped with its canonical symplectic form, is almost symplectomorphic but not symplectomorphic to $T^*\\mathbb{CP}^n$. More precisely, this exotic $\\mathbb{CP}^n$ admits no Lagrangian embedding into $T^*\\mathbb{CP}^n$.",
-      "authors": [
-        "Yueshi Hou",
-        "Hana Jia Kong",
-        "Zhouli Xu"
-      ],
-      "categories": [
-        "math.AT"
-      ],
-      "primary_category": "math.AT",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.08406",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.08128",
-      "version": 1,
-      "title": "FreeOcc: Decoupling Ego-Motion for Efficient 4D Occupancy Forecasting via Continuous Flow Matching",
-      "abstract": "Current 4D occupancy world models use heavy cross-attention or deep recurrence to disentangle ego-motion from scene dynamics. This requires significant computational capacity. However, this effort is largely redundant since the ego-vehicle's intended future motion is provided by the downstream motion planner. We present FreeOcc, a lightweight continuous-time world model that introduces explicit $SE(2)$ geometric decoupling into a conditional flow-matching framework. By mathematically factoring out self-motion, we create a purely dynamic feature space. This space supports attention-free temporal fusion and allows physics-constrained ODEs to operate strictly on residual agent kinematics. To maximize deployment efficiency, FreeOcc introduces an uncertainty-aware blending mechanism. This routes well-observed voxels to a single-pass decoder, reserving the ODE solver exclusively for ambiguous, high-uncertainty regions. Requiring only 28.3M parameters-roughly 40% of comparable models-our optimal ensemble mode (FreeOcc-E) runs at 27 FPS. On nuScenes, FreeOcc achieves state-of-the-art forecasting performance with a 0.47 m Near Field Chamfer Distance (NFCD) and 32.1% mIoU. Furthermore, the model transfers zero-shot to SemanticKITTI. It also proves highly robust, retaining 92.8% of its ideal mIoU under significant sensor packet loss and timestamp jitter.",
-      "authors": [
-        "Zeping Zhang",
-        "Zhuoya Zhao",
-        "Samy Metari",
-        "Robert Laganière"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.08128",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.06322",
-      "version": 1,
-      "title": "Brownian gyrator model with stochastic resetting",
-      "abstract": "The Brownian gyrator (BG) model provides a minimal yet experimentally relevant example of a system operating far from thermodynamic equilibrium, sustaining steady currents with nonzero vorticity and exhibiting stochastic rotational motion along elliptical orbits. In this paper, we study the response of the BG to a fundamentally non-equilibrium perturbation -- stochastic resetting at a constant rate -- either to a fixed point in the plane or to a randomly selected point on a circle. We determine analytically and numerically the steady-state position probability density function (PDF), together with its marginals and moments, which exhibit a resetting-induced non-monotonic dependence on the resetting rate. We also characterize the associated local probability currents and vorticity fields. Furthermore, we investigate the dependence of the mean angular momentum and mean angular velocity on the resetting rate, and numerically analyze the PDFs of these observables. This analysis fully quantifies the complex behavior arising from the competition between two non-equilibrium mechanisms with distinct spatial symmetries.",
-      "authors": [
-        "Satya N. Majumdar",
-        "Gregory Schehr",
-        "Pascal Viot",
-        "Gleb Oshanin"
-      ],
-      "categories": [
-        "cond-mat.stat-mech"
-      ],
-      "primary_category": "cond-mat.stat-mech",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.06322",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2611.06030",
-      "version": 1,
-      "title": "Bernstein-Sato Root Criteria and the Strong Monodromy Conjecture of Determinantal Ideals",
-      "abstract": "We give a sufficient condition for a negative rational number to be a root of the Bernstein-Sato polynomial of an ideal. It requires a family of polynomial solutions to a system of partial differential equations. For homogeneous generators of degree $d$ in $n$ variables, the criterion gives the roots $-(n+q)/d$, $q=0,...,d-1$, whenever the Jacobian matrix of the generators has rank $n$ at some point. We apply this result to the ideal of non-maximal $r \\times r$ minors of a generic matrix and obtain a list of roots of its Bernstein-Sato polynomial. We prove that this list contains all the roots and determine their multiplicities. As a corollary, we prove the strong monodromy conjecture with multiplicities for general determinantal ideals. Keywords. Bernstein-Sato polynomial, determinantal ideal, root multiplicity, strong monodromy conjecture.",
-      "authors": [
-        "Yifan Chen",
-        "Huaiqing Zuo"
-      ],
-      "categories": [
-        "math.AG",
-        "math.AC"
-      ],
-      "primary_category": "math.AG",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2611.06030",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
