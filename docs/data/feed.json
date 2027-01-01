@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:43:09.406400+00:00",
+  "generated_at": "2027-01-01T02:06:35.923486+00:00",
   "source": "official arXiv OAI-PMH and verified submission-date Atom batches, with category fallback",
   "index_scope": "all-category recent OAI harvest (partial if incomplete) and independently verified full submission-day shards; older history remains partial",
   "refresh_methods": [
@@ -22464,7 +22464,7 @@
       "authors": [
         "Adrian Wüllner",
         "Christoph Hofmeister",
-        "Mr. Luis Massny"
+        "Luis Massny"
       ],
       "categories": [
         "cs.IT",
@@ -29650,11 +29650,13 @@
         "cs.CY"
       ],
       "primary_category": "cs.CY",
-      "published": "2026-12-30T05:07:40Z",
-      "updated": "2026-12-30T05:07:40Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47770",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47769",
@@ -29671,11 +29673,13 @@
         "stat.ML"
       ],
       "primary_category": "stat.ME",
-      "published": "2026-12-30T05:07:01Z",
-      "updated": "2026-12-30T05:07:01Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47769",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47768",
@@ -29694,11 +29698,13 @@
         "cs.CV"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-12-30T05:06:56Z",
-      "updated": "2026-12-30T05:06:56Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47768",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47767",
@@ -29711,14 +29717,17 @@
         "Will Pazner"
       ],
       "categories": [
-        "math.NA"
+        "math.NA",
+        "cs.NA"
       ],
       "primary_category": "math.NA",
-      "published": "2026-12-30T05:06:49Z",
-      "updated": "2026-12-30T05:06:49Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47767",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47766",
@@ -29738,11 +29747,13 @@
         "astro-ph.GA"
       ],
       "primary_category": "astro-ph.SR",
-      "published": "2026-12-30T05:05:29Z",
-      "updated": "2026-12-30T05:05:29Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47766",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47765",
@@ -29758,11 +29769,13 @@
         "math.RA"
       ],
       "primary_category": "math.RT",
-      "published": "2026-12-30T05:05:09Z",
-      "updated": "2026-12-30T05:05:09Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47765",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47764",
@@ -29780,11 +29793,13 @@
         "cs.CV"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-12-30T05:05:05Z",
-      "updated": "2026-12-30T05:05:05Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47764",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47763",
@@ -29802,11 +29817,13 @@
         "cs.AI"
       ],
       "primary_category": "cs.AI",
-      "published": "2026-12-30T05:04:38Z",
-      "updated": "2026-12-30T05:04:38Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47763",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47762",
@@ -29829,11 +29846,13 @@
         "cs.CV"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-12-30T05:04:24Z",
-      "updated": "2026-12-30T05:04:24Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47762",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47761",
@@ -29847,13 +29866,15 @@
         "cond-mat.stat-mech"
       ],
       "primary_category": "cond-mat.stat-mech",
-      "published": "2026-12-30T05:03:21Z",
-      "updated": "2026-12-30T05:03:21Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47761",
       "topics": [
         "open-systems"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47760",
@@ -29875,11 +29896,13 @@
         "cs.RO"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-12-30T05:02:59Z",
-      "updated": "2026-12-30T05:02:59Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47760",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47759",
@@ -29900,11 +29923,13 @@
         "cs.DB"
       ],
       "primary_category": "cs.AI",
-      "published": "2026-12-30T05:02:53Z",
-      "updated": "2026-12-30T05:02:53Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47759",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47758",
@@ -29919,11 +29944,13 @@
         "math.AC"
       ],
       "primary_category": "math.AG",
-      "published": "2026-12-30T05:00:53Z",
-      "updated": "2026-12-30T05:00:53Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47758",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47757",
@@ -29946,11 +29973,13 @@
         "cs.LG"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-12-30T04:58:07Z",
-      "updated": "2026-12-30T04:58:07Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47757",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47756",
@@ -29964,13 +29993,15 @@
         "quant-ph"
       ],
       "primary_category": "quant-ph",
-      "published": "2026-12-30T04:56:12Z",
-      "updated": "2026-12-30T04:56:12Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47756",
       "topics": [
         "entanglement-steering"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47755",
@@ -29984,14 +30015,17 @@
         "Amiya Kumar Pani"
       ],
       "categories": [
-        "math.NA"
+        "math.NA",
+        "cs.NA"
       ],
       "primary_category": "math.NA",
-      "published": "2026-12-30T04:55:26Z",
-      "updated": "2026-12-30T04:55:26Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47755",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47754",
@@ -30005,11 +30039,13 @@
         "math.CO"
       ],
       "primary_category": "math.CO",
-      "published": "2026-12-30T04:53:44Z",
-      "updated": "2026-12-30T04:53:44Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47754",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47753",
@@ -30028,11 +30064,13 @@
         "cs.RO"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-12-30T04:51:37Z",
-      "updated": "2026-12-30T04:51:37Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47753",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47752",
@@ -30048,11 +30086,13 @@
         "cs.RO"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-12-30T04:48:26Z",
-      "updated": "2026-12-30T04:48:26Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47752",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47751",
@@ -30070,11 +30110,13 @@
         "cs.CV"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-12-30T04:48:00Z",
-      "updated": "2026-12-30T04:48:00Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47751",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47750",
@@ -30090,11 +30132,13 @@
         "physics.chem-ph"
       ],
       "primary_category": "physics.chem-ph",
-      "published": "2026-12-30T04:46:52Z",
-      "updated": "2026-12-30T04:46:52Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47750",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47749",
@@ -30109,11 +30153,13 @@
         "cond-mat.other"
       ],
       "primary_category": "cond-mat.other",
-      "published": "2026-12-30T04:45:21Z",
-      "updated": "2026-12-30T04:45:21Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47749",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47748",
@@ -30127,17 +30173,20 @@
       ],
       "categories": [
         "cs.IT",
+        "math.IT",
         "quant-ph"
       ],
       "primary_category": "cs.IT",
-      "published": "2026-12-30T04:44:20Z",
-      "updated": "2026-12-30T04:44:20Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47748",
       "topics": [
         "error-correction",
         "computer-ai"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47747",
@@ -30153,11 +30202,13 @@
         "cs.MA"
       ],
       "primary_category": "cs.AI",
-      "published": "2026-12-30T04:43:46Z",
-      "updated": "2026-12-30T04:43:46Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47747",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47746",
@@ -30174,11 +30225,13 @@
         "cs.LG"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-12-30T04:42:56Z",
-      "updated": "2026-12-30T04:42:56Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47746",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47745",
@@ -30196,11 +30249,13 @@
         "cs.AI"
       ],
       "primary_category": "cs.RO",
-      "published": "2026-12-30T04:42:49Z",
-      "updated": "2026-12-30T04:42:49Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47745",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47744",
@@ -30217,11 +30272,13 @@
         "physics.comp-ph"
       ],
       "primary_category": "physics.atom-ph",
-      "published": "2026-12-30T04:41:49Z",
-      "updated": "2026-12-30T04:41:49Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47744",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47743",
@@ -30235,11 +30292,13 @@
         "cs.CV"
       ],
       "primary_category": "cs.CV",
-      "published": "2026-12-30T04:39:01Z",
-      "updated": "2026-12-30T04:39:01Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47743",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47742",
@@ -30255,11 +30314,13 @@
         "cs.CR"
       ],
       "primary_category": "cs.CR",
-      "published": "2026-12-30T04:36:43Z",
-      "updated": "2026-12-30T04:36:43Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47742",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47741",
@@ -30276,11 +30337,13 @@
         "cond-mat.mes-hall"
       ],
       "primary_category": "cond-mat.mes-hall",
-      "published": "2026-12-30T04:36:10Z",
-      "updated": "2026-12-30T04:36:10Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47741",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47740",
@@ -30299,11 +30362,13 @@
         "cs.MS"
       ],
       "primary_category": "cs.NE",
-      "published": "2026-12-30T04:35:18Z",
-      "updated": "2026-12-30T04:35:18Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47740",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47739",
@@ -30318,11 +30383,13 @@
         "math.AC"
       ],
       "primary_category": "math.AC",
-      "published": "2026-12-30T04:34:41Z",
-      "updated": "2026-12-30T04:34:41Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47739",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47738",
@@ -30338,11 +30405,13 @@
         "math.GT"
       ],
       "primary_category": "math.CO",
-      "published": "2026-12-30T04:34:02Z",
-      "updated": "2026-12-30T04:34:02Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47738",
       "topics": [],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47737",
@@ -30358,13 +30427,15 @@
         "cs.LG"
       ],
       "primary_category": "cs.LG",
-      "published": "2026-12-30T04:33:43Z",
-      "updated": "2026-12-30T04:33:43Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47737",
       "topics": [
         "computer-ai"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2612.47736",
@@ -30379,13 +30450,15 @@
         "cond-mat.quant-gas"
       ],
       "primary_category": "cond-mat.stat-mech",
-      "published": "2026-12-30T04:33:26Z",
-      "updated": "2026-12-30T04:33:26Z",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.47736",
       "topics": [
         "entanglement-steering"
       ],
-      "doi": ""
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
     },
     {
       "id": "2610.32325",
@@ -39230,6 +39303,378 @@
       "published_date_precision": "day",
       "updated": "2026-12-31T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.38166",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.40640",
+      "version": 1,
+      "title": "ACE Music v1 Flash: Loop Is All You Need for SOTA Music Generation",
+      "abstract": "We present ACE Music v1 Flash, a text-to-song model that (1) stays small enough for consumer devices without giving up model depth, and (2) streams audio long before the full song is generated. To achieve (1), we use a looped Transformer that, given a user prompt, writes a song plan, an optional ABC score (melody and chords in text notation) and 25 Hz semantic music tokens. By reusing its eight middle layers, a Transformer with only 1.95B parameters executes 32 layers per token at its default depth, and training over a learned distribution of loop counts lets one checkpoint run at one, two or three loops. To our knowledge, this is the first looped Transformer for song generation. For (2), a flow-matching diffusion Transformer trained only on whole songs renders overlapping windows of the token stream as it arrives, and a speculative drafter shortens the wait for the first window. Across two benchmarks, ACE Music v1 Flash outperforms YuE2, the strongest open baseline, overall: of 18 paired comparisons, it is significantly ahead on six, level on nine and behind on three. On an H100 its first audio is ready about eight times sooner. Without score planning, it starts streaming within about seven seconds of a request on consumer hardware such as an RTX 3080 Ti or an M5 Max laptop. The code, the model weights and the demo are available at https://acemusic.ai/acemusic-v1-flash/.",
+      "authors": [
+        "Junmin Gong",
+        "Junyan Jiang",
+        "Shengyuan Xu",
+        "Sen Wang",
+        "Yulin Song",
+        "Wenxiao Zhao",
+        "Jing Guo",
+        "Ruibin Yuan"
+      ],
+      "categories": [
+        "cs.SD"
+      ],
+      "primary_category": "cs.SD",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.40640",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.33723",
+      "version": 1,
+      "title": "Multiplexer: Shaping Web Agents as Standing Information Needs Evolve",
+      "abstract": "Many knowledge tasks call for standing, periodic monitoring of continuously updated web sources. Existing monitoring tools and LLM-based agents can reduce this recurring effort by collecting information on users' behalf. However, keeping delegated monitoring aligned with users' evolving interests remains cumbersome: users have limited support for turning judgments made while browsing into configuration changes, previewing their effects before execution, and applying relevant changes across source-specific agents. We introduce Multiplexer, an agentic browser for configuring web agents on the pages they monitor. Multiplexer represents each web agent with a Parametric Agent Specification (PAS), a structured instruction that specifies its monitoring behavior in six agentic tokens. Users edit these tokens through direct manipulation, natural-language commands, or interactions with page items, and preview which items the agent covers. A within-subjects study (N=12) showed that Multiplexer enabled more accurate and efficient configuration than a prompt-based baseline, better supporting pre-execution verification and cross-agent coordination.",
+      "authors": [
+        "Xiang Li",
+        "Yanna Lin",
+        "Yun Wang",
+        "Jian Zhao"
+      ],
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "primary_category": "cs.HC",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.33723",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.15165",
+      "version": 1,
+      "title": "Evaluation of nnU-Net for FCD II Lesion Segmentation in FLAIR MRI",
+      "abstract": "Epilepsy is one of the most common neurological disorders worldwide. Focal Cortical Dysplasia (FCD) is a major cause of drug-resistant epilepsy, often presenting as subtle lesions on MRI scans. While deep learning shows promise for automated FCD segmentation, existing methods achieved limited performance and used inconsistent dataset splits that prevent reproducible comparison. In this study, we propose an nnU-Net-based approach for automated FCD segmentation using the Bonn FCD Type II dataset. To improve model performance, our proposed approach employs oversampling of underrepresented FCD Type II radiological features and uses extensive augmentation during the training phase. We achieved an average validation Pseudo Dice of 0.56 compared to 0.45 in prior work, demonstrating significant performance improvement. This work provides the first complete evaluation on the dataset's standard train/test split, reporting both validation and test set performance to establish a reproducible benchmark for future method comparison. By providing both improved segmentation performance and a standardized evaluation framework, our work advances automated FCD segmentation toward better presurgical evaluation and improved outcomes for patients with drug-resistant epilepsy.",
+      "authors": [
+        "Yassien Tawfik",
+        "Mazen Marwan",
+        "Mohamed Yasser",
+        "Nancy Mahmoud",
+        "Madonna Mosaad",
+        "Mahmoud Salman",
+        "Tamer Basha",
+        "Aya Khalaf"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.15165",
+      "topics": [
+        "computer-ai"
+      ],
+      "doi": "10.1109/EMBC60369.2026.11837185",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.06863",
+      "version": 1,
+      "title": "DGPType: A Lean-Verified Assumption Checker for Statistical Data-Generating Processes",
+      "abstract": "The guarantees of a statistical procedure hold only under assumptions on the data-generating process (DGP): finite moments, overlap of propensity scores, independent clusters, or a well-defined target parameter. Simulation studies routinely compose DGPs whose assumptions nobody checks. We present DGPType, a static checker for compositional DGPs written in Python. Given a DGP and a contract, a checker written in Lean 4 returns CERTIFIED, REFUTED, UNKNOWN, or INVALID for a malformed AST. Assumption contracts state what a method's theorem requires of the DGP: support and overlap, moment and tail bounds, (conditional) independence, exchangeability and cluster structure, distributional laws, and regularity conditions. Target contracts state which population quantity an estimator aims at: a regression coefficient vector, an average treatment effect, or a policy value. We prove in Lean, against a measure-theoretic semantics built in Mathlib, that CERTIFIED implies the contract and REFUTED implies its negation; the theorems assume only the verdict and depend only on Lean's standard axioms. For eight row designs, we compile finite sampling plans and prove in Lean that their ideal execution preserves the joint law of all rows. On a 390-specification benchmark labelled independently of the checker, DGPType decides 260 of the 354 well-formed queries, answers UNKNOWN on the other 94, rejects all 36 malformed inputs, and makes no unsound verdict. A sound per-primitive baseline certifies 26 of the 194 valid specifications, against its 157; an unsound one makes 40 wrong verdicts. On eleven designs from ten published simulation studies (20 checks), it certifies 15 and refutes 5, with no unsound verdict. We also encode two designs from public software, a Cox design whose hazards need not be proportional and a regression whose declared effect is not identified; the checker flags both.",
+      "authors": [
+        "Lei Yang",
+        "Fei Jiang",
+        "Tianyu Ding",
+        "Yi Wang"
+      ],
+      "categories": [
+        "stat.ME",
+        "cs.LO",
+        "cs.PL",
+        "stat.CO"
+      ],
+      "primary_category": "stat.ME",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.06863",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.06817",
+      "version": 1,
+      "title": "Temperature relaxation between two ion species of comparable mass: molecular dynamics from weak to strong coupling",
+      "abstract": "We use molecular dynamics (MD) to determine how the mass ratio and the choice of the initially hotter species affect the temperature relaxation between two ion species of equal charge and number density. The ions interact through the bare Coulomb potential in a uniform neutralizing background. We study mass ratios of 1, 2, 4, and 16 at coupling strengths Gamma = 0.1, 0.5, and 2.5, with an initial temperature ratio of 2 and either species initially hotter. The relaxation time, defined as the time integral of the normalized temperature difference, is shorter than that of the effective potential theory (EPT) evaluated without the modified-Enskog factor: the ratio of the two decreases from 0.83 to 0.95 at Gamma = 0.1 to 0.47 to 0.64 at Gamma = 2.5 and is smallest at mass ratios 1 and 2. At all three couplings, the relaxation is slower when the lighter species is initially hotter, and at mass ratios 2 and 4 EPT underestimates this asymmetry. At Gamma = 0.1, where a description by binary collisions is valid, we compare MD with a Boltzmann calculation whose collision strength is taken from a separate MD measurement of the friction between the species. In this calculation, the deformation of the velocity distributions lengthens the relaxation. MD relaxes faster than the calculation; the difference has the size and the dependence on the mass ratio of a first-order estimate of dynamic screening, and the MD times lie within 7% of those of the same calculation with Maxwellian distributions. At Gamma = 2.5, the relaxation is not exponential and is accompanied by an exchange between kinetic and potential energy. A table and an interpolation formula give the relaxation time in physical units, with an estimated accuracy of 10 to 15% within their range of applicability.",
+      "authors": [
+        "Jawon Jo",
+        "Jeong-Young Ji",
+        "Min Uk Lee"
+      ],
+      "categories": [
+        "physics.plasm-ph"
+      ],
+      "primary_category": "physics.plasm-ph",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.06817",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2610.13285",
+      "version": 1,
+      "title": "BoundaryEvo: Data-Model Co-Evolution at the Capability Boundary for Long-Chain Reasoning Distillation",
+      "abstract": "Distilling long-chain reasoning trajectories from large teachers can improve small language models, yet fixed training sets overlook how the utility of each example changes as the student evolves. Under limited supervision budgets, identifying informative examples is particularly challenging when the student is initially weak. To address these challenges, our key idea is to first establish the basic reasoning capability and then adapt the training data to the evolving capability boundary of the student. We propose BoundaryEvo, a two-stage data--model co-evolution framework. In Capability Priming, we directly distill a small set of teacher-generated long reasoning trajectories without using a separate model to judge and filter them, allowing the student to acquire an initial reasoning capability before capability-aware data selection. In Capability-Boundary Co-Evolution, we repeatedly select questions that the current student has not mastered, but the expert can reliably solve, and update the training data as the student evolves. With only 1,000 training examples, BoundaryEvo consistently outperforms static and dynamic data selection baselines across 11 reasoning benchmarks, raising the original Qwen3.5-4B accuracy from 62.9 to 75.3 on IMO-AnswerBench and from 27.0 to 46.0 on AMO-Bench. The code and data will be made publicly available.",
+      "authors": [
+        "Jiaming Su",
+        "Suorong Yang",
+        "Xudong Li",
+        "Tengchao Yang",
+        "Fangchen Yu",
+        "Peng Ye"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "primary_category": "cs.AI",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2610.13285",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2608.28834",
+      "version": 1,
+      "title": "Production matrices and Riordan arrays for recursive, orthogonal, and $d$-orthogonal polynomial sequences",
+      "abstract": "Let $A$ be the coefficient matrix of a polynomial sequence $\\{P_n(x)\\}_{n\\ge 0}$ with $°P_n=n$, and let $S$ be the shift matrix. The matrix $J=ASA^{-1}$, which is the production matrix of $A^{-1}$, represents multiplication by $x$ in the basis $\\{P_n\\}$. It is tridiagonal for orthogonal polynomial sequences (OPS) and $(d+2)$-banded lower Hessenberg for $d$-orthogonal polynomial sequences ($d$-OPS), and the leading columns of $A^{-1}$ contain the moments. This known representation holds for every OPS and $d$-OPS. We study how it interacts with two special structures: recurrences whose coefficients are polynomials in $x$ independent of $n$, and coefficient matrices that are Riordan arrays. For a recursive polynomial sequence of arbitrary order $\\ell$ whose generating function is in lowest terms, we prove that the coefficient matrix is a proper Riordan array $(g,f)$ if and only if the recurrence coefficients are affine in $x$, the numerator of the generating function is independent of $x$, and two nondegeneracy conditions hold; $g$ and $f$ are given explicitly. We derive evaluation, derivative, diagonal-sum, inversion, and connection formulas. For the generalized Gegenbauer--Humbert polynomials $P_n^{λ,C,y}(x)$ we give the coefficient matrix, its inverse, and the moments for all $λ>0$, and we show that, for $Cy\\neq0$, a Riordan coefficient matrix occurs, even after renormalization, only for $λ=1$. Finally, we show that a recursive polynomial sequence with a Riordan coefficient matrix and reduced generating function can be $d$-orthogonal only if $x$ occurs in the leading recurrence coefficient alone, and we determine $d$ from the recurrence and the initial values.",
+      "authors": [
+        "Tian-Xiao He"
+      ],
+      "categories": [
+        "math.CO"
+      ],
+      "primary_category": "math.CO",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2608.28834",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2608.09210",
+      "version": 1,
+      "title": "Tight Lower Bounds for Online Vertex Cover under Vertex Arrivals",
+      "abstract": "For online vertex cover under vertex arrivals, we prove tight competitive ratios of $c^*\\approx 1.901$ for fractional algorithms and $2$ for randomized integral algorithms. Both lower bounds hold even if the graph is bipartite. For fractional covers, we construct prefixes that can be extended to make either side a minimum cover. To extend a prefix, we compare vertex weights with thresholds derived from the allocation functions of Wang and Wong. For integral covers, the algorithm must cover two components before learning their relative orientation. Repeatedly merging components in random orientations forces the algorithm to select nearly every vertex in expectation.",
+      "authors": [
+        "Tianhang Lu",
+        "Han Xiao",
+        "Qizhi Fang"
+      ],
+      "categories": [
+        "cs.DS",
+        "cs.GT",
+        "math.OC"
+      ],
+      "primary_category": "cs.DS",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2608.09210",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2605.28889",
+      "version": 1,
+      "title": "From Context Distillation to Latent Memory Management: Selecting and Activating Distilled Memories",
+      "abstract": "Context distillation internalizes documents into model parameters so queries can be answered without prompting with the text. While prior work focuses on writing a single document into memory, deploying a collection of memories introduces two decisions: which memory to select and whether to activate it. We formulate this as latent memory management and introduce cache-compatible context distillation, which stores documents as independent LoRA adapters operating on a shared query-prefix KV cache from the frozen base model. Without recomputing the query prefix, external retrieval forms a candidate set, internal routing selects one candidate, and Self-Gating decides whether to activate it or fall back to the base model. Across NarrativeQA, SQuAD, and LongBench, routing consistently outperforms top-1 retrieval, Self-Gating largely preserves context-agnostic accuracy alongside document-specific QA, and the same selection mechanism improves latent-token memories. Finally, our caching pipeline cuts construction time by up to $8.4\\times$, peak memory by $4.1\\times$, and training FLOPs by $21.9\\times$ with minimal online overhead.",
+      "authors": [
+        "Ziyang Zheng",
+        "Zeju Li",
+        "Xiangyu Wen",
+        "Jianyuan Zhong",
+        "Junhua Huang",
+        "Lei Chen",
+        "Mingxuan Yuan",
+        "Qiang Xu"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "primary_category": "cs.LG",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2605.28889",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2605.15141",
+      "version": 1,
+      "title": "Causal Forcing++: Scalable Few-Step Autoregressive Diffusion Distillation for Real-Time Interactive Video Generation",
+      "abstract": "Real-time interactive video generation requires low-latency, streaming, and controllable rollout. Existing autoregressive (AR) diffusion distillation methods have achieved strong results in the chunk-wise 4-step regime by distilling bidirectional base models into few-step AR students, but they remain limited by coarse response granularity and non-negligible sampling latency. In this paper, we study a more aggressive setting: frame-wise autoregression with only 1--2 sampling steps. In this regime, we identify the initialization of a few-step AR student as the key bottleneck: existing strategies are either target-misaligned, incapable of few-step generation, or too costly to scale. We propose \\textbf{Causal Forcing++}, a principled and scalable pipeline that uses \\emph{causal consistency distillation} (causal CD) for few-step AR initialization. The core idea is that causal CD learns the same AR-conditional flow map as causal ODE distillation, but obtains supervision from a single online teacher ODE step between adjacent timesteps, avoiding the need to precompute and store full PF-ODE trajectories. This makes the initialization both more efficient and easier to optimize. The resulting pipeline, \\ours, surpasses the SOTA 4-step chunk-wise Causal Forcing under the \\textit{\\textbf{frame-wise 2-step setting}} by 0.1 in VBench Total, 0.3 in VBench Quality, and 0.335 in VisionReward, while reducing first-frame latency by 50\\% and Stage 2 training cost by $\\sim$$4\\times$. We further extend the pipeline to action-conditioned world model generation in the spirit of Genie3. Project Page: https://github.com/thu-ml/Causal-Forcing and https://github.com/shengshu-ai/minWM .",
+      "authors": [
+        "Min Zhao",
+        "Hongzhou Zhu",
+        "Kaiwen Zheng",
+        "Zihan Zhou",
+        "Bokai Yan",
+        "Xinyuan Li",
+        "Xiao Yang",
+        "Chongxuan Li",
+        "Jun Zhu"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "primary_category": "cs.CV",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2605.15141",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2604.12052",
+      "version": 1,
+      "title": "The Performance Limit Induced by Nonminimum-Phase Zeros in Heterogeneous Multi-Converter Systems",
+      "abstract": "As grid strength decreases in multi-converter power systems integrating renewable generation, converter dynamic performance plays an increasingly critical role in governing system stability. Enhancing controllers can improve system dynamic behavior, but the attainable performance is fundamentally constrained by the network and the operating point. This paper investigates these performance limits from a zero-dynamics perspective. It is shown that nonminimum-phase zeros induced by the network Jacobian constitute an important source of bandwidth and robustness limits in multi-converter systems. The relevant nonminimum-phase zeros can be computed from the reduced susceptance matrix and the steady-state operating point, without requiring proprietary converter models. Furthermore, the dominant nonminimum-phase zero is linked to a Bode integral lower bound on the complementary sensitivity peak under low-frequency loop-shaping conditions, leading to a scalar index that characterizes the performance limit. Based on this characterization, zero reshaping is achieved by equipping a grid-following converter with voltage droop control or adopting a grid-forming converter with terminal voltage regulation, thereby enlarging the feasible performance region. The proposed formulation also connects zero-based performance limits to grid strength theory by extending the generalized operational short-circuit ratio to phasor operating points with voltage-angle spread and reactive power exchange. Case studies on 9-bus and 39-bus multi-converter systems validate the zero characterization and demonstrate its effectiveness in assessing and improving converter dynamic performance.",
+      "authors": [
+        "Ailixier Yaermaimaiti",
+        "Jiaxin Wang",
+        "Yunjie Gu",
+        "Huanhai Xin"
+      ],
+      "categories": [
+        "eess.SY",
+        "cs.SY"
+      ],
+      "primary_category": "eess.SY",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2604.12052",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2603.14809",
+      "version": 1,
+      "title": "A Unified Calibration Framework for Coordinate and Kinematic Parameters in Dual-Arm Robots",
+      "abstract": "Precise collaboration in vision-based dual-arm robot systems requires accurate calibration. Recent dual-robot calibration methods have achieved strong performance by simultaneously solving multiple coordinate transformations. However, these methods either treat kinematic errors as implicit noise or handle them through component-wise error modeling, resulting in non-negligible accumulated errors. In this paper, we present a novel framework for unified calibration of the coordinate transformations and kinematic parameters in both robot arms. Our key idea is to unify all the tightly coupled parameters within a single Lie-algebraic formulation. To this end, we construct a consolidated error model grounded in the product-of-exponentials formula, which integrates all coordinate and kinematic parameters uniformly in twist form. Based on this model, we derive a closed-form analytical Jacobian via Lie derivatives to propagate parameter sensitivities consistently across both arms. The resulting full-chain Jacobian enables simultaneous refinement of all parameters via standard iterative solvers, preserving angular--translational and cross-arm couplings in every update. We also provide a supporting identifiability analysis that characterizes the intrinsic unanchored frame ambiguity alongside practical excitation conditions. Besides, to initialize the bilinearly coupled dual-arm coordinates, we develop a certifiably correct solver based on a Kronecker-lifted semidefinite relaxation. This solver offers an a posteriori suboptimality certificate for the coordinate-only subproblem and empirically provides a reliable starting point for joint optimization. Both simulation and real-world experiments validate the superior accuracy of our approach over previous baselines. Meanwhile, our certifiable initialization consistently outperforms coordinate-only baselines.",
+      "authors": [
+        "Tianyu Huang",
+        "Bohan Yang",
+        "Bin Li",
+        "Jinhu Dong",
+        "Wenpan Li",
+        "Haoang Li",
+        "Wenlong Li",
+        "Yun-Hui Liu"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2603.14809",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2601.20254",
+      "version": 1,
+      "title": "Wavelet Tree Ensembles for Triangulable Manifolds",
+      "abstract": "We develop unbalanced Haar (UH) wavelet tree ensembles for regression on triangulable manifolds supplied with admissible geodesic triangulations. Given data sampled on such a manifold, we construct UH wavelet trees whose atoms are supported on geodesic triangles and form an orthonormal system in $L^2(μ_n)$, where $μ_n$ is the empirical measure on the sample. The trees on the occupied root cells together form one weak learner at each boosting stage. Our construction extends classical UH wavelet trees from regular Euclidean grids to these triangulated domains while preserving three key properties: (i) orthogonality and exact reconstruction of the unshrunk tree fit at the sampled locations, (ii) recursive, data-driven partitions adapted to the geometry of the manifold via geodesic triangulations, and (iii) compatibility with optimization-based and Bayesian ensemble building. In Euclidean settings, the framework reduces to standard UH wavelet tree regression and provides a baseline for comparison. In a matched benchmark of 14 methods, our wavelet boosting method, which randomly rotates the spherical mesh at each stage, had the lowest mean test MSE in 14 of 27 simulation settings. It ranked among the top three in 11 of 16 observed-data settings, including one first-place finish. For completeness, we also report results on image denoising on regular grids. We develop a Bayesian formulation of UH wavelet tree ensembles for posterior averaging and uncertainty quantification. Our implementation is available at http://www.github.com/hrluo/WaveletTrees",
+      "authors": [
+        "Hengrui Luo",
+        "Akira Horiguchi",
+        "Li Ma"
+      ],
+      "categories": [
+        "stat.ME"
+      ],
+      "primary_category": "stat.ME",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2601.20254",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2506.21904",
+      "version": 1,
+      "title": "On the uniqueness of Yangians",
+      "abstract": "Let $\\mathfrak{g}$ be a simple Lie algebra over the complex numbers, and let $\\mathfrak{g}[u]$ denote its polynomial current algebra. In the mid-1980s, Drinfeld introduced the Yangian of $\\mathfrak{g}$ as the unique solution to a quantization problem for a natural Lie bialgebra structure on $\\mathfrak{g}[u]$. More precisely, Theorem 2 of [Dokl. Akad. Nauk SSSR 283 (1985), no. 5, 1060-1064] asserts that $\\mathfrak{g}[u]$ admits a unique homogeneous quantization, the Yangian of $\\mathfrak{g}$, which is described explicitly via generators and relations, starting from a copy of $\\mathfrak{g}$ and its adjoint representation. Although the representation theory of Yangians has since undergone substantial development, a complete proof of Drinfeld's theorem has not appeared. In this article, we present a proof of the assertion that $\\mathfrak{g}[u]$ admits at most one homogeneous quantization. Our argument combines cohomological and computational methods, and outputs a presentation of any such quantization using Drinfeld's generators and a reduced set of defining relations.",
+      "authors": [
+        "Sachin Gautam",
+        "Curtis Wendlandt",
+        "Siwei Xu"
+      ],
+      "categories": [
+        "math.QA",
+        "math-ph",
+        "math.MP",
+        "math.RT"
+      ],
+      "primary_category": "math.QA",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2506.21904",
+      "topics": [],
+      "doi": "10.1007/s10468-026-10434-0",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2411.09290",
+      "version": 1,
+      "title": "Scalar curvature rigidity of parabolically convex domains in hyperbolic spaces",
+      "abstract": "For a parabolically convex domain $M\\subseteq \\mathbb{H}^n$, $n\\ge 3$, we prove that if $f:(N,\\bar g)\\to (M,g_1)$ has nonzero degree, where $N$ is spin with scalar curvature $R_N\\ge -n(n-1)$, and if $f|_{\\partial N}$ does not increase the distance and the mean curvature, then $N$ is hyperbolic and $\\partial N$ is isometric to $\\partial M$. Moreover, if $f$ is area-nonincreasing, then $f$ itself is an isometry. This is a partial generalization of Lott's result \\cite{lott2021index} to negative lower bounds of scalar curvature.",
+      "authors": [
+        "Chengzhang Sun"
+      ],
+      "categories": [
+        "math.DG"
+      ],
+      "primary_category": "math.DG",
+      "published": "2026-12-30T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2411.09290",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
@@ -50169,6 +50614,57 @@
       "metadata_source": "arXiv OAI-PMH"
     },
     {
+      "id": "2612.46425",
+      "version": 1,
+      "title": "First-Order Phase Transition to Perturbative Confinement Induced by Fundamental Quarks in Reflection-Twisted Two-Color QCD",
+      "abstract": "We insert a spatial reflection into the partition function of hot two-color QCD. In conventional QCD, dynamical fundamental quarks break center symmetry, and the Polyakov loop is no longer an exact order parameter. Here, by contrast, the Polyakov loop on the reflection plane is an exact order parameter, even for a single flavor of any mass. The corresponding symmetry is not center symmetry but a $\\mathbb{Z}_2$ symmetry that combines a center transformation with a second spatial reflection. Without quarks, the confined and deconfined phases on the plane are degenerate at one loop, and the quarks lift this degeneracy. The phase of the reflection acting on the quarks corresponds to an imaginary quark chemical potential. As it increases, the Roberge-Weiss transition between two deconfined phases occurs away from the plane. On the plane, the same transition is a first-order transition from deconfinement to perturbative confinement.",
+      "authors": [
+        "Rin Takada"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-ph"
+      ],
+      "primary_category": "hep-th",
+      "published": "2026-12-29T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.46425",
+      "topics": [
+        "many-body"
+      ],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
+      "id": "2612.45733",
+      "version": 1,
+      "title": "Can Self-Interacting Dark Matter Spikes Solve the Final Parsec Problem?",
+      "abstract": "A hard supermassive black hole binary stalls after emptying its stellar loss cone, but can shrink further by ejecting particles from a self-interacting dark matter spike. Each e-fold of hardening by three-body slingshots demands ejecting dark matter comparable to the binary mass. The spike must supply this mass per hardening time, but self-interactions replace only one spike mass per relaxation time. For example, in the hardening time predicted by Alonso-Álvarez et al. [Phys. Rev. Lett. 133, 021401 (2024)], they supply under 1% of the binary mass, too little to solve the final parsec problem.",
+      "authors": [
+        "Donghui Jeong",
+        "Juhan Kim",
+        "Jinn-Ouk Gong",
+        "Jeong-Gyu Kim",
+        "Ho Seong Hwang",
+        "Hyun Min Lee",
+        "Seong Chan Park"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "astro-ph.GA",
+        "hep-ph"
+      ],
+      "primary_category": "astro-ph.CO",
+      "published": "2026-12-29T00:00:00Z",
+      "published_date_precision": "day",
+      "updated": "2026-12-31T00:00:00Z",
+      "link": "https://arxiv.org/abs/2612.45733",
+      "topics": [],
+      "doi": "",
+      "metadata_source": "arXiv OAI-PMH"
+    },
+    {
       "id": "2612.43793",
       "version": 1,
       "title": "Condensation and Counting in Random $k$-SAT",
@@ -59149,28 +59645,6 @@
       "updated": "2026-12-30T00:00:00Z",
       "link": "https://arxiv.org/abs/2612.46426",
       "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2612.46425",
-      "version": 1,
-      "title": "First-Order Phase Transition to Perturbative Confinement Induced by Fundamental Quarks in Reflection-Twisted Two-Color QCD",
-      "abstract": "We insert a spatial reflection into the partition function of hot two-color QCD. In conventional QCD, dynamical fundamental quarks break center symmetry, and the Polyakov loop is no longer an exact order parameter. Here, by contrast, the Polyakov loop on the reflection plane is an exact order parameter, even for a single flavor of any mass. The corresponding symmetry is not center symmetry but a $\\mathbb{Z}_2$ symmetry that combines a center transformation with a second spatial reflection. Without quarks, the confined and deconfined phases on the plane are degenerate at one loop, and the quarks lift this degeneracy. The phase of the reflection acting on the quarks corresponds to an imaginary quark chemical potential. As it increases, the Roberge-Weiss transition between two deconfined phases occurs away from the plane. On the plane, the same transition is a first-order transition from deconfinement to perturbative confinement.",
-      "authors": [
-        "Rin Takada"
-      ],
-      "categories": [
-        "hep-th"
-      ],
-      "primary_category": "hep-th",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.46425",
-      "topics": [
-        "many-body"
-      ],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
     },
@@ -75096,33 +75570,6 @@
       "metadata_source": "arXiv OAI-PMH"
     },
     {
-      "id": "2612.45733",
-      "version": 1,
-      "title": "Can Self-Interacting Dark Matter Spikes Solve the Final Parsec Problem?",
-      "abstract": "A hard supermassive black hole binary stalls after emptying its stellar loss cone, but can shrink further by ejecting particles from a self-interacting dark matter spike. Each e-fold of hardening by three-body slingshots demands ejecting dark matter comparable to the binary mass. The spike must supply this mass per hardening time, but self-interactions replace only one spike mass per relaxation time. For example, in the hardening time predicted by Alonso-Álvarez et al. [Phys. Rev. Lett. 133, 021401 (2024)], they supply under 1% of the binary mass, too little to solve the final parsec problem.",
-      "authors": [
-        "Donghui Jeong",
-        "Juhan Kim",
-        "Jinn-Ouk Gong",
-        "Jeong-Gyu Kim",
-        "Ho Seong Hwang",
-        "Hyun Min Lee",
-        "Seong Chan Park"
-      ],
-      "categories": [
-        "astro-ph.CO",
-        "hep-ph"
-      ],
-      "primary_category": "astro-ph.CO",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2612.45733",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
       "id": "2612.45732",
       "version": 1,
       "title": "Learning From Its Own Critique: Dynamic Rich-Feedback Alignment in Multi-Turn Dialog",
@@ -80827,369 +81274,6 @@
       "published_date_precision": "day",
       "updated": "2026-12-30T00:00:00Z",
       "link": "https://arxiv.org/abs/2610.29051",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2610.26816",
-      "version": 1,
-      "title": "Real-Time Radar Semantic and Panoptic Scene Understanding",
-      "abstract": "Robust scene understanding under varying environmental conditions is essential for safe autonomous driving. While cameras and LiDAR degrade in adverse weather and poor lighting, Frequency-Modulated Continuous-Wave (FMCW) spinning radar provides dependable 360° perception at extended ranges with minimal compute cost. However, real-time FMCW radar scene understanding is challenging due to complex signal returns, limited temporal resolution, and scarce annotated datasets. We introduce StreamRPS, a novel framework for streaming FMCW radar panoptic segmentation, comprising an automated label-generation pipeline via LiDAR scene completion and a real-time streaming network for semantic and panoptic segmentation. Our encoder-decoder streaming architecture comprises a radar-specific hierarchical Transformer encoder and task-specific decoders for semantic or panoptic prediction. Our encoder introduces a stem to capture range-dependent signatures, anisotropic patch embeddings to preserve angular resolution, and axial polar attention to separately model the periodic azimuth and bounded range axes. We further introduce azimuth roll rotation augmentation to simulate ego-vehicle rotation during training. Comprehensive experiments on the SAX and Boreas datasets validate both our auto-labeling methodology and streaming segmentation network against established baselines. We outperform the strongest baseline by at least 1.4pp while processing sectors at over 400 FPS in a 4-sector streaming setting. We additionally provide manual annotations for 100 SAX radar scans, enabling independent evaluation of the entire framework.",
-      "authors": [
-        "Santosh Parit",
-        "Julia Hindel",
-        "Rohit Mohan",
-        "Georgi Pramatarov",
-        "Paul Newman",
-        "Daniele De Martini",
-        "Abhinav Valada"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2610.26816",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2610.26602",
-      "version": 1,
-      "title": "A new localization approach for Willmore flows: Asymptotic analysis for the Dirichlet problem",
-      "abstract": "We study the Willmore flow with Dirichlet boundary conditions by means of a new geometric localization approach. In contrast to previous work, we do not rely on localized energy estimates, but on uniformly controlled isothermal coordinates and localized parabolic a priori estimates. For genus-zero surfaces satisfying an explicit energy condition depending only on the prescribed boundary data, we prove global existence together with a dichotomy between smooth convergence to a compact Willmore surface and subconvergence to a noncompact Willmore surface. If the initial Willmore energy is at most $4π$, the noncompact alternative can be excluded, and we prove that this additional energy threshold is sharp. As an application, we obtain an existence criterion for the stationary Dirichlet Willmore problem.",
-      "authors": [
-        "Simon Blatt",
-        "Manuel Schlierf"
-      ],
-      "categories": [
-        "math.AP",
-        "math.DG"
-      ],
-      "primary_category": "math.AP",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2610.26602",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2610.26389",
-      "version": 1,
-      "title": "Rank Recursion for Macdonald Operators and Elliptic Ruijsenaars-Schneider Hamiltonians",
-      "abstract": "We decompose the action of the Macdonald operators of types $B_N$, $C_N$ and $D_N$ in terms of lower-rank and auxiliary operators. For the elliptic Ruijsenaars--Schneider Hamiltonians of type $A_{N-1}$, we obtain a rank recursion in every degree $1\\le a<N$. Upon taking the trigonometric limit, we recover the rank recursion in \\cite{DV26} term by term. We use level-one theta functions of type $A_{a+1}$ to describe all coefficients which depend on the set of variables we shift only through their sum. For generic parameters, we classify the commuting pairs of operators obtained by multiplying each shift by a meromorphic function of this sum. In particular, two Fourier coefficients of the one-parameter family we obtain commute if and only if their Fourier indices agree.",
-      "authors": [
-        "Hieu Trung Vu"
-      ],
-      "categories": [
-        "math.RT",
-        "math-ph",
-        "math.CO",
-        "math.MP"
-      ],
-      "primary_category": "math.RT",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2610.26389",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2610.26179",
-      "version": 1,
-      "title": "Learning Goal-Conditioned Subgoals through Frozen Hierarchical World Models",
-      "abstract": "Hierarchical Planning with Latent World Models (HWM) uses high-level search to generate subgoals for low-level action planning. We augment this pretrained hierarchy with a lightweight goal-conditioned head to guide action selection while reducing the computational cost of repeated high-level search. Given the current latent state and goal, the head produces a conditioning vector; the frozen high-level predictor uses this vector to generate a latent subgoal that guides the retained low-level planner in selecting actions. We train only the head through the frozen predictor on recorded trajectories, encouraging predicted intermediate states to match recorded states and the predicted endpoint to approach the goal. On four fixed simulated visual-control benchmarks, our planner improves the mean task success rate over HWM search by 19-36 percentage points on three benchmarks and matches it on the fourth. It also achieves higher mean success than two-level search with the Hierarchical Joint-Embedding Predictive Architecture (H-JEPA) on all four. With the released baseline search settings, batched timing runs show a reduction of more than two orders of magnitude in high-level solver time and 1.28-4.39x end-to-end speedups over HWM search.",
-      "authors": [
-        "Kaibo Xiang",
-        "Qingfeng Liu"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2610.26179",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2610.25605",
-      "version": 1,
-      "title": "PRISM: Prior Relational Information for Self-supervised Modeling to Enhance Solubility OOD Generalization",
-      "abstract": "Solubility depends on intermolecular interactions between solutes and solvents, and is central to drug discovery, chemical and materials process engineering. Its prediction requires out-of-distribution (OOD) generalization to unseen solutes, solvents, and solvent mixtures, where supervised methods suffer from data scarcity, and existing self-supervised methods do not explicitly learn chemically meaningful relations. Learning chemically meaningful relational information without labels can alleviate data scarcity and improve OOD generalization, but remains challenging. We introduce Prior Relational Information for Self-supervised Modeling (PRISM) and apply it to solubility OOD generalization. PRISM is a label-free pretraining framework that converts expert-defined chemical priors into relational teachers. For solubility prediction, it trains four encoders to preserve the population-level relational information from priors capturing hydrophobic, electrostatic, polarizability, and substructural effects, using Kullback-Leibler (KL) divergence to match distance-based neighborhood distributions during pretraining. Across scaffold, solute, and solvent OOD settings, PRISM matches or surpasses supervised and self-supervised baselines. Under mixed-solvent OOD, freezing the four PRISM encoders and training a lightweight fusion-and-composition head outperforms strong baselines and substantially reduces run-to-run variation. Ablations and control studies confirm that gains stem from chemically meaningful relational structures baked into the encoders by PRISM. We expect this strategy of turning relational priors into self-supervision signals to extend beyond solubility prediction to domains where chemically or biologically meaningful relational priors are available.",
-      "authors": [
-        "Xinyi Chen",
-        "Jiahuan Pang",
-        "Titus Chima",
-        "Paul Weng",
-        "Wendong Wang"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2610.25605",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2610.24926",
-      "version": 1,
-      "title": "Stable Signer V3: 4D Deformable Primitive Splatting Is All You Need for Sign Language Production",
-      "abstract": "We present Stable Signer V3, an interactive high-resolution sign language avatar system built on 4D Deformable Primitive Splatting. It addresses three limitations of existing avatars: restricted facial expression, inaccurate identity-specific body deformation, and loss of fine appearance details. Shared Face Primitive Splatting adds transferable superquadric primitives for richer expression control; Test-Time Body Primitive Splatting learns an identity-specific virtual muscle layer for more faithful motion; and Test-Time Tunneling Super-Resolution uses TunnelingNet to recover identity-specific high-resolution details. Both test-time modules are optimized once per signer identity; inference then runs entirely from the stored identity parameters. Together, they reduce facial geometry error by 71.4%, body-boundary error by 35.1% across ten identities, and high-resolution RGB reconstruction error by 24.2% on held-out evaluations, while retaining interactive streaming.",
-      "authors": [
-        "Sen Fang",
-        "Liwei Che",
-        "Dimitris N. Metaxas"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.CL",
-        "cs.GR"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2610.24926",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2610.24444",
-      "version": 1,
-      "title": "ECC3: a global model for evaporation-residue cross sections in the synthesis of superheavy nuclei",
-      "abstract": "We present ECC3, an efficient model for evaporation-residue (ER) cross sections in heavy-ion fusion reactions, from light systems to superheavy-element synthesis. The ER cross section is factorized into capture, described by the universal empirical coupled-channel (ECC2) model; compound-nucleus formation, described by the Zagrebaev-Greiner empirical Fermi function of the charge product; and survival against fission, obtained from a simplified HIVAP-type statistical-decay cascade. The capture sector is inherited unchanged from ECC2 and reproduces 348 measured capture excitation functions with a root-mean-square deviation (RMSD) of $0.29$ dex in $\\log_{10}σ$. A single set of model parameters for compound-nucleus formation and survival is fitted to 60 measured ER excitation functions, yielding a corresponding RMSD of 0.27. Approximately 95% of both the capture and ER systems are reproduced within a factor of four. Because the fitted parameters are constrained by light, medium-mass, and superheavy systems rather than anchored solely to the measured superheavy region, extrapolation to unmeasured reactions is well constrained. The model also resolves individual $xn$ channels. It reproduces the measured $3n - 5n$ excitation functions of $^{19}$F+$^{188}$Os and the systematic charge dependence of the maximum channel cross section for $^{48}$Ca-, $^{50}$Ti-, and $^{54}$Cr-induced reactions. For the three element-119 reactions $^{50}$Ti+$^{249}$Bk, $^{54}$Cr+$^{243}$Am, and $^{51}$V+$^{248}$Cm, it predicts $4n$ dominance, with maximum cross sections of 13.2 fb, 2.64 fb, and 1.56 fb, respectively.",
-      "authors": [
-        "N. Wang",
-        "Y. J. Duan",
-        "H. Yao"
-      ],
-      "categories": [
-        "nucl-th",
-        "nucl-ex"
-      ],
-      "primary_category": "nucl-th",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2610.24444",
-      "topics": [],
-      "doi": "10.1088/1674-1137/aed30c",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2610.24087",
-      "version": 1,
-      "title": "OR-License: Evaluating LLM Agents as Real-World Operations Research Practitioners",
-      "abstract": "Can large language model (LLM) agents deliver expert-level operations research (OR) solutions directly from original client materials, without prior expert reformulation? Existing OR benchmarks typically begin with self-contained descriptions or predefined optimization tasks, underrepresenting the translation of original business materials into professionally validated solutions. We introduce OR-License, an end-to-end benchmark of 31 instances across 10 industrial scenarios from paid OR engagements totaling USD 3.68 million. It preserves original requirements, input data, deliverable formats, and information boundaries after de-identification. To study information acquisition, we introduce ORSim, a controlled client simulator that discloses business facts without supplying OR expertise. Hidden evaluation checks feasibility and compares objective quality against original expert solutions accepted by clients before benchmark construction. Deployment-Adjusted Quality (DAQ) averages expert-relative quality across instances, assigning zero to infeasible deliveries. Across 11 frontier LLMs using coding-agent harnesses, several exceed the expert reference in conditional objective quality, but none matches its DAQ; the strongest primary Claude Code configuration achieves 88.39% strict feasibility and a DAQ of 0.87 against the expert reference of 1. Client information acquisition extends beyond clarification into solution development and validation, with some later stages showing higher confirmed issue-resolution proportions. Trajectory analysis identifies formulation and implementation failures, while task-equalized research-chain completion rates range from 24% to 45% across models on evaluable tasks. These findings motivate sustained information-gap resolution, faithful problem formulation, and evidence-linked self-improvement for reliable long-horizon agents.",
-      "authors": [
-        "Peisong Wang",
-        "Feixue Liu",
-        "Yize Meng",
-        "Bowen Liu",
-        "Ruoyu Chen",
-        "Gaoyang Dai",
-        "Xing He",
-        "Aiqian Li",
-        "Fengchi Yuan",
-        "Aochuan Chen",
-        "Chenyi Zi",
-        "Yuhan Li",
-        "Hongchuan Zeng",
-        "Yimo Yan",
-        "Nuo Chen",
-        "Jie Fu",
-        "Zuo-Jun Max Shen",
-        "Yong-Hong Kuo",
-        "Jia Li"
-      ],
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "primary_category": "cs.CL",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2610.24087",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2610.23924",
-      "version": 1,
-      "title": "Finite quantum gravity in locally conformally flat spacetime through covariant spectral regularization",
-      "abstract": "Pure gravity quantum gravity (pure gravity QG) is non-renormalizable at two and higher loop level. One of the main characteristics of objects occurring in QG is their Lorentz covariance. QG necessitates the analysis of a collection of Lorentz covariant terms of higher and higher order, which is not feasible using renormalization. This paper describes how the regularization technique known as covariant spectral regularization (CSR) can be used to analyze Lorentz covariant 4-tensor valued measures on Minkowski space. The graviton vacuum polarization tensor is cast as such a measure and CSR is used to obtain a well-defined and finite function representing this tensor. This is then used to compute the Feynman amplitudes for examples of one-loop, two-loop and $n$-loop graviton-graviton scattering in pure gravity QG. The CSR method results in functions (densities) representing divergent Feynman integrals without requiring renormalization or counterterms. Therefore, it can be used to analyze complicated multiloop QG Feynman diagrams without being crippled by a proliferation of counterterms, as is classical QG.",
-      "authors": [
-        "John Mashford"
-      ],
-      "categories": [
-        "physics.gen-ph"
-      ],
-      "primary_category": "physics.gen-ph",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2610.23924",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2610.23642",
-      "version": 1,
-      "title": "Diversity Without Labels: Task-Agnostic Coreset Selection Across Perception and Action",
-      "abstract": "While data collection for model training is relatively easy, curating high-quality datasets from large collections is inherently challenging. Coreset estimation methods address this problem by identifying the best data subsets to train models on. However, existing approaches often require proxy model training, extensive annotations, or task-specific tailoring. Unsupervised alternatives typically exploit geometric properties in foundation model feature spaces, but are limited to pairwise image-to-image comparisons or comparisons against a fixed subset. We introduce CoreDNA, an unsupervised, task-agnostic coreset estimation approach that pools neuron activations from vision foundation models into per-image and per-dataset distributions. By comparing each image's distribution to the dataset-level distribution, CoreDNA can capture both low-level visual structure and high-level semantic information across layers. We find that high-quality samples concentrate in the tails of the last layer's activation statistics, which we validate by relating them to training-based coreset methods. Building on these findings, we develop a computationally efficient selection mechanism to construct task-agnostic, high-quality coresets for selective annotation and model training. Across image classification, semantic segmentation, depth estimation, and imitation learning for end-to-end driving and mobile manipulation, CoreDNA is competitive with or ahead of strong baselines using a single fixed recipe. These results highlight the effectiveness of compact activation-based representations for data selection.",
-      "authors": [
-        "Julia Hindel",
-        "Benjamin Ramtoula",
-        "Kyuhwan Yeon",
-        "Nick Heppert",
-        "Paul Newman",
-        "Daniele De Martini",
-        "Abhinav Valada"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2610.23642",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2610.23333",
-      "version": 1,
-      "title": "Foreground Groups and Host-Galaxy Geometry in the Dispersion-Measure Scatter of Fast Radio Bursts",
-      "abstract": "Localized fast radio bursts (FRBs) show substantial scatter in dispersion measure (DM) about the mean cosmic DM-redshift relation, also known as the Macquart relation. Both foreground structure and host galaxies contribute to this scatter. In this work, we examine foreground tracers and host galaxy properties using a parent catalog of 136 localized FRBs with measured DMs and spectroscopic host redshifts. Among 77 FRBs within the Gfinder footprint, DM excess relative to a fixed Macquart mean increases with foreground group count excess, with a Spearman coefficient of 0.459. Adding the foreground term to a mean host baseline reduces the leave-one-out root mean square error (RMSE) and mean absolute error (MAE) in extragalactic DM by 13.4% and 9.5%, respectively. For 20 of these FRBs with optical host axis ratio measurements, adding a foreground term calibrated on the other 57 FRBs to the host shape model reduces the observer-frame leave-one-out RMSE from 76.3 to 63.0 pc cm$^{-3}$ and MAE from 54.2 to 47.5 pc cm$^{-3}$. The in-sample residual standard deviation in the host rest frame decreases by 20.8%. Idealized galaxy models based on the Milky Way electron density distribution produce DM changes with inclination comparable to the fitted amplitude under the adopted assumptions.",
-      "authors": [
-        "Jiale Wang",
-        "Taotao Fang"
-      ],
-      "categories": [
-        "astro-ph.CO"
-      ],
-      "primary_category": "astro-ph.CO",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2610.23333",
-      "topics": [
-        "astrophysics"
-      ],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2610.22960",
-      "version": 1,
-      "title": "DriftTTS: One-stage Single Step Text-to-Speech via Generative Drifting",
-      "abstract": "Text-to-speech models built on score matching and flow matching produce natural speech, but only by calling the decoder many times, which makes synthesis slow. Existing ways to cut the number of calls either distill from a multi-step teacher or add a stage on top of a pretrained model, leaving single-step TTS without a pretrained TTS model unexplored. We question whether pretraining a TTS model is necessary, and propose DriftTTS, which adopts generative drifting, an objective that moves iterative sampling from inference into training. Drifting assumes samples of fixed shape, whereas speech has variable length; we address this issue with segment drifting. On LJSpeech, DriftTTS matches the multi-step quality of Matcha-TTS and RapFlow-TTS in a single decoder call, while being faster. To our knowledge, this is the first application of generative drifting to text-to-speech.",
-      "authors": [
-        "Jaehyun Ahn",
-        "Dohyun Kim",
-        "Heeseung Kim"
-      ],
-      "categories": [
-        "cs.SD"
-      ],
-      "primary_category": "cs.SD",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2610.22960",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2610.22526",
-      "version": 1,
-      "title": "Literal Lock-In: Why Test Language Appears to Shift Literal Attraction in Typed Decision Models on Bengali Idioms",
-      "abstract": "In Bengali, to \"raise the neighborhood on one's head\" is to shout and disturb everyone nearby. We ask 13 decision models, which score options instead of generating text, what such idioms mean. The options are the right meaning, the literal reading, and two unrelated meanings. On average, the models choose the literal reading for 19.2% of 441 Bengali idioms; two native speakers do so for 1.7% of a random sample. When we replace each idiom with an English equivalent, such as \"make a scene\", and translate the options, the models' rate drops to 1.8%. Why is this \"literal lock-in\" more common in Bengali? The English questions may be easier: their literal option still comes from the Bengali idiom, and nothing in \"make a scene\" suggests raising a neighborhood. Yet offering the English idiom's own literal reading raises the rate only to 3.7%. Or the models may read Bengali poorly. Yet when the Bengali idioms are translated word for word into English, with the same translated options, the models still take 24.7% literally. An unfamiliar expression thus misleads the models even in English. Confidence hides the problem: among Bengali answers above the same threshold, 95% are correct without a literal option but only 87% with one. After fine-tuning on Bengali idioms with random wrong options, a small model reads 92.1% of unseen idioms literally, up from 55.0%. Adding literal readings to the training options lowers this to 7.7%, though the model may just learn to avoid them. Code and data: https://github.com/sakhadib/literal-lock-in",
-      "authors": [
-        "Adib Sakhawat",
-        "Syed Rifat Raiyan"
-      ],
-      "categories": [
-        "cs.CL"
-      ],
-      "primary_category": "cs.CL",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2610.22526",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2610.21527",
-      "version": 1,
-      "title": "Activation-Adjacent Layer Normalization: Effects on Approximation Power",
-      "abstract": "Layer normalization (LN) and root mean square normalization (RMSNorm) depend on their inputs and remain nonlinear at inference. Inserting either next to an activation may therefore change the function a network represents. We study when shallow activation-normalized (AN) and preactivation-normalized (PN) networks can approximate a prescribed width-$N$ one-hidden-layer MLP. Viewing RMSNorm as input-dependent scaling, we use width augmentation to locally linearize normalization on compact feature sets. For AN networks, a continuous activation with unbounded range allows width $N+1$, while every continuous nonconstant activation admits width $N+r$ with error $O_f(r^{-1})$. For PN networks with continuous activations, affine parameters or, without them, degree-one positive homogeneity recover width $N+1$; general continuous activations admit width $N+r$ with error tending to zero. The corresponding LN constructions achieve widths $N+2$ and $N+2r$, respectively. The $N+1$ RMSNorm and $N+2$ LN bounds are worst-case optimal for fixed ReLU in both modes and fixed tanh in affine PN mode. Applicable universal-approximation theorems for ordinary MLPs transfer to these normalized architectures. Numerical experiments recover the predicted approximation rates for both normalizations across all five settings and illustrate the shifted-ReLU finite-width obstruction.",
-      "authors": [
-        "Yunhao Ni",
-        "Yuxin Guo",
-        "Jie Luo",
-        "Wenjun Wu",
-        "Lei Huang"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2610.21527",
-      "topics": [],
-      "doi": "",
-      "metadata_source": "arXiv OAI-PMH"
-    },
-    {
-      "id": "2610.21480",
-      "version": 1,
-      "title": "Kolmogorov-Arnold Networks: Curse of Dimensionality and Structural Bias",
-      "abstract": "Kolmogorov-Arnold networks (KANs) have a dimension-independent approximation exponent when the target admits a sufficiently smooth representation by univariate edge functions. We ask whether this favorable scaling belongs to the architecture or to the assumed target class. For arbitrary-depth standard spline-KANs, we prove a worst-case lower bound on isotropic Sobolev balls: below a dimension-independent accuracy threshold, the required number of spline coefficients grows at least exponentially with input dimension. Existing composition-matched MLP results, by contrast, show that favorable exponents on low-arity targets are not exclusive to KANs. We also revisit empirical comparisons. On four scaling-law targets, spline-KAN approximants constructed from known decompositions transfer exactly to MLPs with the cubic ReLU activation $σ(x)=(\\max\\{0,x\\})^3$, although their full dense parameter counts are larger. In controlled ridge-profile scans, KANs have a strong advantage when each nonlinear component depends on one input coordinate. When a component couples multiple input coordinates, this advantage may narrow sharply. At tight budgets, interacting targets often favor MLPs. On random-label MNIST, adding a SiLU branch and progressive grid refinement substantially improves KAN fitting and narrows the gap to ReLU-MLPs. Together, these results locate favorable scaling in target structure and a compatible inductive bias, not a general KAN-specific escape from the curse of dimensionality.",
-      "authors": [
-        "Yunhao Ni",
-        "Yuxin Guo",
-        "Jie Luo",
-        "Wenjun Wu",
-        "Lei Huang"
-      ],
-      "categories": [
-        "cs.LG"
-      ],
-      "primary_category": "cs.LG",
-      "published": "2026-12-29T00:00:00Z",
-      "published_date_precision": "day",
-      "updated": "2026-12-30T00:00:00Z",
-      "link": "https://arxiv.org/abs/2610.21480",
       "topics": [],
       "doi": "",
       "metadata_source": "arXiv OAI-PMH"
